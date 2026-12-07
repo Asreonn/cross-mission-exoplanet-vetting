@@ -1,0 +1,15 @@
+{
+  "upload_type": "software",
+  "title": "Cross-mission exoplanet candidate vetting from catalog data: code, data snapshots and results",
+  "description": "Companion repository of the manuscript <i>A Cross-Mission Assessment of Catalog-Level Exoplanet Candidate Vetting Across Kepler, K2 and TESS</i> (Advances in Space Research, submitted). It contains the NASA Exoplanet Archive table snapshots, the data preparation code, the nested physical-host evaluation of the rank-blend vetting model (run 2026-12-07_catalog_v4_physical_host), the stored score vectors, every number, table and figure of the manuscript (manuscript/numbers.json) and the tests that recompute them. Code: MIT licence; derived tables and results: CC BY 4.0.",
+  "creators": [
+    {"name": "Yılmaz, Asrın Gökhan", "affiliation": "Isparta University of Applied Sciences, Department of Mechatronics Engineering"},
+    {"name": "Kumral, Cem Deniz", "affiliation": "Isparta University of Applied Sciences, Department of Computer Technologies"},
+    {"name": "Aksoy, Bekir", "affiliation": "Isparta University of Applied Sciences, Department of Mechatronics Engineering"},
+    {"name": "Ersoy, Mevlüt", "affiliation": "Süleyman Demirel University, Department of Computer Engineering"}
+  ],
+  "license": "MIT",
+  "keywords": ["exoplanets", "candidate vetting", "Kepler", "K2", "TESS", "machine learning",
+               "data leakage", "NASA Exoplanet Archive"],
+  "access_right": "open"
+}
