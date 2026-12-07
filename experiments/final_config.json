@@ -1,0 +1,14 @@
+{
+  "seeds": [
+    7,
+    42,
+    101,
+    314,
+    555,
+    1337,
+    2023,
+    2024
+  ],
+  "recipe": "rankmean(mean(lgbm31,xgb,cat,et) , C3C1=depth5+hardFNx5)",
+  "n": 10976
+}

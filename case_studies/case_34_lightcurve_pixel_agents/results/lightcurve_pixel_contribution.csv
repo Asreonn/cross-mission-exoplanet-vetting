@@ -1,0 +1,9 @@
+scope,configuration,n,roc_auc,recall_at_p99
+ALL,catalog_A8,10976,0.99106,0.7191
+ALL,full_A10,10976,0.99384,0.823
+Kepler,catalog_A8,7585,0.9973,0.9268
+Kepler,full_A10,7585,0.9977,0.9388
+K2,catalog_A8,829,0.995,0.9136
+K2,full_A10,829,0.9955,0.943
+TESS,catalog_A8,2562,0.9363,0.0876
+TESS,full_A10,2562,0.9637,0.4759

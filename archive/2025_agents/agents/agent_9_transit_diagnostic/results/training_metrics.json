@@ -1,0 +1,45 @@
+{
+  "oof_roc_auc": 0.6126775044099796,
+  "oof_accuracy": 0.5848214285714286,
+  "oof_f1": 0.026490066225165563,
+  "n_samples": 10976,
+  "n_folds": 5,
+  "input_dim": 323,
+  "class_weight": {
+    "0": 1.64,
+    "1": 1.0
+  },
+  "seed": 42,
+  "fold_histories": [
+    {
+      "fold": 1,
+      "epochs_ran": 16,
+      "best_val_loss": 0.6643897294998169,
+      "best_val_acc": 0.5815118551254272
+    },
+    {
+      "fold": 2,
+      "epochs_ran": 30,
+      "best_val_loss": 0.6459063291549683,
+      "best_val_acc": 0.5813211798667908
+    },
+    {
+      "fold": 3,
+      "epochs_ran": 30,
+      "best_val_loss": 0.6362432241439819,
+      "best_val_acc": 0.5977221131324768
+    },
+    {
+      "fold": 4,
+      "epochs_ran": 6,
+      "best_val_loss": 0.6695976257324219,
+      "best_val_acc": 0.5817767381668091
+    },
+    {
+      "fold": 5,
+      "epochs_ran": 13,
+      "best_val_loss": 0.6637734174728394,
+      "best_val_acc": 0.5817767381668091
+    }
+  ]
+}

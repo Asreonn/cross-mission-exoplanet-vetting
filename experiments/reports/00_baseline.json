@@ -1,0 +1,383 @@
+{
+  "canonical_run": "2026-09-17_catalog_v2",
+  "folds": "GroupKFold(5) on host_star_id",
+  "n_rows": 10976,
+  "features": [
+    "period",
+    "period_error",
+    "duration",
+    "depth",
+    "planet_radius",
+    "equilibrium_temp",
+    "insolation_flux",
+    "semi_major_axis",
+    "impact_parameter",
+    "rp_rs_ratio",
+    "a_rs_ratio",
+    "eccentricity",
+    "star_temp",
+    "star_logg",
+    "star_radius",
+    "star_mass",
+    "star_metallicity",
+    "star_density",
+    "j_magnitude",
+    "h_magnitude",
+    "k_magnitude",
+    "g_magnitude",
+    "r_magnitude",
+    "snr",
+    "distance",
+    "ttv_flag",
+    "num_planets_in_system",
+    "g_minus_r",
+    "j_minus_h",
+    "h_minus_k",
+    "impact_parameter_available",
+    "eccentricity_available",
+    "star_mass_available",
+    "star_metallicity_available",
+    "ttv_flag_available",
+    "snr_available",
+    "semi_major_axis_available",
+    "rp_rs_ratio_available",
+    "a_rs_ratio_available",
+    "star_density_available",
+    "log_period",
+    "log_depth",
+    "log_snr",
+    "transit_duty_cycle",
+    "log_transit_duty_cycle",
+    "depth_rprs_residual_abs",
+    "radius_rprs_residual_abs",
+    "impact_grazing_risk",
+    "impact_plausibility_margin",
+    "a_rs_plausibility_margin",
+    "stellar_density_duration_residual_abs",
+    "insolation_temp_residual_abs",
+    "planet_density_log",
+    "planet_density_plausible",
+    "g_minus_k",
+    "r_minus_k",
+    "j_minus_k",
+    "optical_ir_color_span",
+    "color_curvature_gr_jh",
+    "mean_optical_mag",
+    "mean_ir_mag",
+    "optical_ir_excess",
+    "log_distance",
+    "abs_g_proxy",
+    "abs_k_proxy",
+    "faint_distance_risk",
+    "log_period_error",
+    "relative_period_error_log",
+    "period_precision_score",
+    "snr_duration_ratio_log",
+    "snr_period_error_ratio_log",
+    "snr_duty_cycle_ratio_log",
+    "depth_snr_interaction_log",
+    "sys_sibling_count",
+    "sys_is_multi",
+    "sys_max_snr",
+    "sys_min_radius",
+    "sys_period_ratio_min",
+    "sys_period_ratio_max",
+    "sys_depth_std",
+    "sys_radius_range",
+    "sys_mean_depth",
+    "sys_mean_duration",
+    "sys_log_sibling_count",
+    "sys_period_ratio_min_log",
+    "sys_period_ratio_max_log",
+    "sys_snr_to_max",
+    "sys_depth_to_mean",
+    "sys_duration_to_mean",
+    "sys_radius_to_min",
+    "sys_period_rank_pct",
+    "agent_6_multi_system_count_evidence",
+    "agent_6_multi_system_ttv_evidence",
+    "agent_6_multi_system_singleton_risk",
+    "agent_1_orbital_periodicity_oof_probability",
+    "agent_2_transit_photometry_oof_probability",
+    "agent_3_host_star_oof_probability",
+    "agent_4_planet_plausibility_oof_probability",
+    "agent_5_contamination_oof_probability",
+    "agent_6_multi_system_oof_probability",
+    "agent_7_signal_quality_oof_probability",
+    "agent_8_false_positive_oof_probability",
+    "agent_6_multi_system_oof_centered_evidence",
+    "agent_6_multi_system_oof_uncertainty",
+    "agent_6_multi_system_oof_gated_evidence",
+    "agent_6_multi_system_singleton_oof_veto_risk",
+    "agent_8_false_positive_oof_risk",
+    "agent_8_false_positive_oof_confidence",
+    "agent_8_false_positive_oof_gated_evidence",
+    "agent_8_false_positive_oof_veto_risk"
+  ],
+  "results": [
+    {
+      "variant": "canonical_lightgbm_meta_110",
+      "note": "canonical meta config, 110 features, GroupKFold(5)",
+      "n_features": 110,
+      "seeds": [
+        42
+      ],
+      "metrics_mean_vector": [
+        {
+          "scope": "ALL",
+          "n": 10976,
+          "n_positive": 4592,
+          "roc_auc": 0.9807044969785089,
+          "pr_auc": 0.9728241251935913,
+          "best_f1": 0.9187974751257088,
+          "recall_at_p980": 0.664198606271777,
+          "recall_at_p990": 0.5252613240418118,
+          "recall_at_p995": 0.3935104529616725,
+          "p99_threshold": 0.9844474165962219,
+          "p99_tp": 2412,
+          "p99_fp": 24,
+          "p99_fn": 2180,
+          "p99_tn": 6360,
+          "roc_auc_ci": [
+            0.9788055332151688,
+            0.9828280151751528
+          ],
+          "pr_auc_ci": [
+            0.9692441239348967,
+            0.9763378535184797
+          ],
+          "recall_at_p990_ci": [
+            0.4396733845108475,
+            0.6192568482398604
+          ]
+        },
+        {
+          "scope": "Kepler",
+          "n": 7585,
+          "n_positive": 2746,
+          "roc_auc": 0.9861053978907417,
+          "pr_auc": 0.9752750152917227,
+          "best_f1": 0.9282331511839709,
+          "recall_at_p980": 0.7053896576839038,
+          "recall_at_p990": 0.5098324836125273,
+          "recall_at_p995": 0.3718135469774217,
+          "p99_threshold": 0.9906625429037755,
+          "p99_tp": 1400,
+          "p99_fp": 14,
+          "p99_fn": 1346,
+          "p99_tn": 4825,
+          "roc_auc_ci": [
+            0.9837089832521101,
+            0.9881294435461323
+          ],
+          "pr_auc_ci": [
+            0.9701418429122853,
+            0.9790870596810795
+          ],
+          "recall_at_p990_ci": [
+            0.38054197013414526,
+            0.6203566185657171
+          ]
+        },
+        {
+          "scope": "K2",
+          "n": 829,
+          "n_positive": 579,
+          "roc_auc": 0.9982867012089809,
+          "pr_auc": 0.9992470787060279,
+          "best_f1": 0.9888220120378332,
+          "recall_at_p980": 0.9930915371329879,
+          "recall_at_p990": 0.9671848013816926,
+          "recall_at_p995": 0.9585492227979274,
+          "p99_threshold": 0.8967343986651752,
+          "p99_tp": 560,
+          "p99_fp": 5,
+          "p99_fn": 19,
+          "p99_tn": 245,
+          "roc_auc_ci": [
+            0.9965853058259829,
+            0.9993600262627911
+          ],
+          "pr_auc_ci": [
+            0.9983672930179315,
+            0.9997305586667815
+          ],
+          "recall_at_p990_ci": [
+            0.9286567672447928,
+            0.9966500563015748
+          ]
+        },
+        {
+          "scope": "TESS",
+          "n": 2562,
+          "n_positive": 1267,
+          "roc_auc": 0.9407361809887461,
+          "pr_auc": 0.9379081232100825,
+          "best_f1": 0.8701298701298701,
+          "recall_at_p980": 0.39779005524861877,
+          "recall_at_p990": 0.27308602999210735,
+          "recall_at_p995": 0.1728492501973165,
+          "p99_threshold": 0.982673996627096,
+          "p99_tp": 346,
+          "p99_fp": 3,
+          "p99_fn": 921,
+          "p99_tn": 1292,
+          "roc_auc_ci": [
+            0.9318062486729932,
+            0.9493864494447795
+          ],
+          "pr_auc_ci": [
+            0.9260080786825311,
+            0.9499724763322601
+          ],
+          "recall_at_p990_ci": [
+            0.08587672807648786,
+            0.4188472122876331
+          ]
+        }
+      ],
+      "per_seed": [
+        [
+          {
+            "scope": "ALL",
+            "n": 10976,
+            "n_positive": 4592,
+            "roc_auc": 0.9807044969785089,
+            "pr_auc": 0.9728241251935913,
+            "best_f1": 0.9187974751257088,
+            "recall_at_p980": 0.664198606271777,
+            "recall_at_p990": 0.5252613240418118,
+            "recall_at_p995": 0.3935104529616725,
+            "p99_threshold": 0.9844474165962219,
+            "p99_tp": 2412,
+            "p99_fp": 24,
+            "p99_fn": 2180,
+            "p99_tn": 6360
+          },
+          {
+            "scope": "Kepler",
+            "n": 7585,
+            "n_positive": 2746,
+            "roc_auc": 0.9861053978907417,
+            "pr_auc": 0.9752750152917227,
+            "best_f1": 0.9282331511839709,
+            "recall_at_p980": 0.7053896576839038,
+            "recall_at_p990": 0.5098324836125273,
+            "recall_at_p995": 0.3718135469774217,
+            "p99_threshold": 0.9906625429037755,
+            "p99_tp": 1400,
+            "p99_fp": 14,
+            "p99_fn": 1346,
+            "p99_tn": 4825
+          },
+          {
+            "scope": "K2",
+            "n": 829,
+            "n_positive": 579,
+            "roc_auc": 0.9982867012089809,
+            "pr_auc": 0.9992470787060279,
+            "best_f1": 0.9888220120378332,
+            "recall_at_p980": 0.9930915371329879,
+            "recall_at_p990": 0.9671848013816926,
+            "recall_at_p995": 0.9585492227979274,
+            "p99_threshold": 0.8967343986651752,
+            "p99_tp": 560,
+            "p99_fp": 5,
+            "p99_fn": 19,
+            "p99_tn": 245
+          },
+          {
+            "scope": "TESS",
+            "n": 2562,
+            "n_positive": 1267,
+            "roc_auc": 0.9407361809887461,
+            "pr_auc": 0.9379081232100825,
+            "best_f1": 0.8701298701298701,
+            "recall_at_p980": 0.39779005524861877,
+            "recall_at_p990": 0.27308602999210735,
+            "recall_at_p995": 0.1728492501973165,
+            "p99_threshold": 0.982673996627096,
+            "p99_tp": 346,
+            "p99_fp": 3,
+            "p99_fn": 921,
+            "p99_tn": 1292
+          }
+        ]
+      ],
+      "seed_spread": {
+        "ALL.roc_auc": {
+          "mean": 0.9807044969785089,
+          "std": 0.0,
+          "min": 0.9807044969785089,
+          "max": 0.9807044969785089
+        },
+        "ALL.pr_auc": {
+          "mean": 0.9728241251935913,
+          "std": 0.0,
+          "min": 0.9728241251935913,
+          "max": 0.9728241251935913
+        },
+        "ALL.recall_at_p990": {
+          "mean": 0.5252613240418118,
+          "std": 0.0,
+          "min": 0.5252613240418118,
+          "max": 0.5252613240418118
+        },
+        "Kepler.roc_auc": {
+          "mean": 0.9861053978907417,
+          "std": 0.0,
+          "min": 0.9861053978907417,
+          "max": 0.9861053978907417
+        },
+        "Kepler.pr_auc": {
+          "mean": 0.9752750152917227,
+          "std": 0.0,
+          "min": 0.9752750152917227,
+          "max": 0.9752750152917227
+        },
+        "Kepler.recall_at_p990": {
+          "mean": 0.5098324836125273,
+          "std": 0.0,
+          "min": 0.5098324836125273,
+          "max": 0.5098324836125273
+        },
+        "K2.roc_auc": {
+          "mean": 0.9982867012089809,
+          "std": 0.0,
+          "min": 0.9982867012089809,
+          "max": 0.9982867012089809
+        },
+        "K2.pr_auc": {
+          "mean": 0.9992470787060279,
+          "std": 0.0,
+          "min": 0.9992470787060279,
+          "max": 0.9992470787060279
+        },
+        "K2.recall_at_p990": {
+          "mean": 0.9671848013816926,
+          "std": 0.0,
+          "min": 0.9671848013816926,
+          "max": 0.9671848013816926
+        },
+        "TESS.roc_auc": {
+          "mean": 0.9407361809887461,
+          "std": 0.0,
+          "min": 0.9407361809887461,
+          "max": 0.9407361809887461
+        },
+        "TESS.pr_auc": {
+          "mean": 0.9379081232100825,
+          "std": 0.0,
+          "min": 0.9379081232100825,
+          "max": 0.9379081232100825
+        },
+        "TESS.recall_at_p990": {
+          "mean": 0.27308602999210735,
+          "std": 0.0,
+          "min": 0.27308602999210735,
+          "max": 0.27308602999210735
+        }
+      }
+    }
+  ]
+}

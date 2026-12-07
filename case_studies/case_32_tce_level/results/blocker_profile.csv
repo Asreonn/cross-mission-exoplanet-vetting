@@ -1,0 +1,7 @@
+feature,blockers_median,other_negatives_median
+model SNR,25.5,8.221
+planet radius (Re),2.452,2.758
+period (days),15.262,40.209
+|centroid offset| / err,1.13,1.537
+ghost CAP statistic,14.38,2.147
+odd-even depth statistic,0.284,0.146

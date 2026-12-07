@@ -1,0 +1,16 @@
+# Python 3.12. Versions used for the paper.
+numpy==2.4.4
+pandas==2.2.2
+scipy==1.17.1
+scikit-learn==1.8.0
+lightgbm==4.6.0
+catboost==1.2.10
+xgboost==3.2.0
+joblib==1.5.3
+matplotlib==3.10.8
+pytest==9.0.2
+# only needed for the light-curve / pixel agents (A9, A10) and archive queries
+# tensorflow==2.21.0
+# astropy==7.2.0
+# astroquery==0.4.11
+# lightkurve==2.6.0

@@ -1,0 +1,47 @@
+{
+  "agent_name": "agent_6_multi_system",
+  "display_name": "\u00c7oklu Sistem Uzman\u0131",
+  "accuracy": 0.6207951070336392,
+  "precision": 0.0,
+  "recall": 0.0,
+  "f1_score": 0.0,
+  "roc_auc": 0.6569948752582234,
+  "avg_precision": 0.5466066560198192,
+  "cv_mean": 0.659170615893166,
+  "cv_std": 0.005853052196350345,
+  "confusion_matrix": [
+    [
+      1218,
+      0
+    ],
+    [
+      744,
+      0
+    ]
+  ],
+  "n_train_samples": 7847,
+  "n_test_samples": 1962,
+  "n_features": 3,
+  "train_time_seconds": 0.4257485866546631,
+  "training_date": "2025-10-14T23:08:42.865585",
+  "hyperparameters": {
+    "boosting_type": "gbdt",
+    "n_estimators": 2000,
+    "learning_rate": 0.01,
+    "max_depth": 12,
+    "num_leaves": 100,
+    "min_child_samples": 15,
+    "min_child_weight": 0.001,
+    "min_split_gain": 0.01,
+    "subsample": 0.85,
+    "subsample_freq": 1,
+    "colsample_bytree": 0.85,
+    "reg_alpha": 0.1,
+    "reg_lambda": 0.1,
+    "scale_pos_weight": 1.64,
+    "is_unbalance": false,
+    "n_jobs": -1,
+    "random_state": 42,
+    "verbose": -1
+  }
+}

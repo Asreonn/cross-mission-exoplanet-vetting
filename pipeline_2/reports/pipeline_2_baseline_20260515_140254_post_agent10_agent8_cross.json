@@ -1,0 +1,44 @@
+{
+  "timestamp": "20260515_140254",
+  "metrics_path": "<project>/pipeline_2/results/meta_model_metrics.csv",
+  "schema_path": "<project>/pipeline_2/results/meta_dataset_schema.json",
+  "best_by_roc_auc": {
+    "elapsed_seconds": 41.105,
+    "strategy": "best_f1_oof",
+    "split_strategy": "Tree OOF average",
+    "model": "mean_tree_meta",
+    "threshold": 0.4924939743011279,
+    "accuracy": 0.9586370262390672,
+    "precision": 0.9407754580315296,
+    "recall": 0.9616724738675958,
+    "f1": 0.9511091966401034,
+    "roc_auc": 0.9928462680001398,
+    "avg_precision": 0.9901785381513136,
+    "brier": 0.0312152170490653,
+    "tn": 6106,
+    "fp": 278,
+    "fn": 176,
+    "tp": 4416
+  },
+  "agents": [
+    "agent_1_orbital_periodicity",
+    "agent_2_transit_photometry",
+    "agent_3_host_star",
+    "agent_4_planet_plausibility",
+    "agent_5_contamination",
+    "agent_6_multi_system",
+    "agent_7_signal_quality",
+    "agent_8_false_positive",
+    "agent_9_transit_diagnostic",
+    "agent_10_centroid_pixel_contamination"
+  ],
+  "skipped_optional_agents": [],
+  "feature_counts": {
+    "engineered": 38,
+    "system_context": 18,
+    "domain_evidence": 6,
+    "external_prediction": 47,
+    "prediction_evidence": 14
+  },
+  "fold_metrics_available": true
+}

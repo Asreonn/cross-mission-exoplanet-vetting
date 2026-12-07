@@ -1,0 +1,4 @@
+source_mission,rows_total,rows_with_raw_lightcurve,raw_coverage_pct,rows_with_agent9_view,view_coverage_pct,unique_hosts_total,unique_hosts_with_raw_lightcurve
+K2,829,674,81.303,824,99.397,664,542
+Kepler,7585,7576,99.881,7585,100.0,6639,6632
+TESS,2562,0,0.0,2562,100.0,2433,0

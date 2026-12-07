@@ -1,0 +1,165 @@
+{
+  "split_strategy": "GroupKFold",
+  "folds": 5,
+  "tuned": false,
+  "optimize_metric": null,
+  "training_rows": 10705,
+  "neutral_missing_rows": 271,
+  "local_oof": {
+    "threshold": 0.4277147789843955,
+    "accuracy": 0.5427370387669314,
+    "precision": 0.480593325092707,
+    "recall": 0.8487229862475442,
+    "f1": 0.6136847920448267,
+    "roc_auc": 0.6599443916178359,
+    "avg_precision": 0.6031942601023926,
+    "brier": 0.2286314389980023,
+    "tn": 1922,
+    "fp": 4202,
+    "fn": 693,
+    "tp": 3888
+  },
+  "all_rows_oof": {
+    "threshold": 0.4277147789843955,
+    "accuracy": 0.5303389212827988,
+    "precision": 0.4663317784953953,
+    "recall": 0.8490853658536586,
+    "f1": 0.6020226974446075,
+    "roc_auc": 0.6528363591906596,
+    "avg_precision": 0.592988389932604,
+    "brier": 0.22915903375306257,
+    "tn": 1922,
+    "fp": 4462,
+    "fn": 693,
+    "tp": 3899
+  },
+  "fold_metrics": [
+    {
+      "fold": 1,
+      "threshold": 0.4522086054032919,
+      "accuracy": 0.5805698271835591,
+      "precision": 0.5068198133524767,
+      "recall": 0.7699018538713195,
+      "f1": 0.6112554112554113,
+      "roc_auc": 0.664209004212372,
+      "avg_precision": 0.6075510899968182,
+      "brier": 0.22929005763571897,
+      "tn": 537,
+      "fp": 687,
+      "fn": 211,
+      "tp": 706
+    },
+    {
+      "fold": 2,
+      "threshold": 0.4137120115183616,
+      "accuracy": 0.5310602522185894,
+      "precision": 0.4695193434935522,
+      "recall": 0.89,
+      "f1": 0.614735226400614,
+      "roc_auc": 0.6682581251678753,
+      "avg_precision": 0.6190398493513118,
+      "brier": 0.22586056778868305,
+      "tn": 336,
+      "fp": 905,
+      "fn": 99,
+      "tp": 801
+    },
+    {
+      "fold": 3,
+      "threshold": 0.3326671700048375,
+      "accuracy": 0.4773470340962167,
+      "precision": 0.4573529411764706,
+      "recall": 0.9873015873015873,
+      "f1": 0.6251256281407035,
+      "roc_auc": 0.6473739625913539,
+      "avg_precision": 0.5987891336690554,
+      "brier": 0.2312510405826885,
+      "tn": 89,
+      "fp": 1107,
+      "fn": 12,
+      "tp": 933
+    },
+    {
+      "fold": 4,
+      "threshold": 0.41711641295838364,
+      "accuracy": 0.5324614666043904,
+      "precision": 0.4722863741339492,
+      "recall": 0.9038674033149171,
+      "f1": 0.6204019719378081,
+      "roc_auc": 0.6535799853385542,
+      "avg_precision": 0.5869220458903678,
+      "brier": 0.2302689036464832,
+      "tn": 322,
+      "fp": 914,
+      "fn": 87,
+      "tp": 818
+    },
+    {
+      "fold": 5,
+      "threshold": 0.43156810837816423,
+      "accuracy": 0.546006539000467,
+      "precision": 0.4824242424242424,
+      "recall": 0.8708971553610503,
+      "f1": 0.6209048361934477,
+      "roc_auc": 0.6696016328452276,
+      "avg_precision": 0.6166628173166291,
+      "brier": 0.22648662533643776,
+      "tn": 373,
+      "fp": 854,
+      "fn": 118,
+      "tp": 796
+    }
+  ],
+  "tuning_results": [],
+  "selected_configs": [
+    {
+      "key": "lightgbm_default",
+      "model_name": "lightgbm",
+      "params": {},
+      "family": "lightgbm"
+    },
+    {
+      "key": "extra_trees_default",
+      "model_name": "extra_trees",
+      "params": {},
+      "family": "extra_trees"
+    },
+    {
+      "key": "logistic_default",
+      "model_name": "logistic",
+      "params": {},
+      "family": "logistic"
+    }
+  ],
+  "ensemble_weights": {
+    "lightgbm_default": 0.45,
+    "extra_trees_default": 0.35,
+    "logistic_default": 0.2
+  },
+  "feature_columns": [
+    "agent_10_has_local_centroid",
+    "agent_10_local_raw_fits_count",
+    "agent_10_crowdsap_mean",
+    "agent_10_flfrcsap_mean",
+    "agent_10_quality_bad_fraction",
+    "agent_10_in_transit_points",
+    "agent_10_centroid_shift_px",
+    "agent_10_centroid_shift_sigma",
+    "agent_10_centroid_scatter_px",
+    "agent_10_off_target_risk",
+    "agent_10_pixel_contamination_score",
+    "agent_10_centroid_consistency_score",
+    "agent_10_difference_image_confidence"
+  ],
+  "active_feature_columns": [
+    "agent_10_has_local_centroid",
+    "agent_10_local_raw_fits_count",
+    "agent_10_crowdsap_mean",
+    "agent_10_flfrcsap_mean",
+    "agent_10_in_transit_points",
+    "agent_10_off_target_risk",
+    "agent_10_pixel_contamination_score",
+    "agent_10_centroid_consistency_score",
+    "agent_10_difference_image_confidence"
+  ]
+}

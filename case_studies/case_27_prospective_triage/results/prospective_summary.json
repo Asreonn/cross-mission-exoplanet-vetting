@@ -1,0 +1,27 @@
+{
+  "snapshot_date": "2026-08-17",
+  "n_features": 106,
+  "deployable_oof_roc_auc": 0.9915,
+  "n_candidates": 8250,
+  "n_candidates_by_mission": {
+    "TESS": 4898,
+    "Kepler": 1978,
+    "K2": 1374
+  },
+  "n_high_priority": 1274,
+  "n_high_priority_by_mission": {
+    "TESS": 624,
+    "Kepler": 543,
+    "K2": 107
+  },
+  "n_very_high_confidence": 240,
+  "score_min": 0.000313,
+  "score_max": 0.99898,
+  "n_in_training_snapshot": 3,
+  "in_training_snapshot_names": [
+    "K01101.02",
+    "TOI-1239.01",
+    "TOI-6293.02"
+  ],
+  "label_conflicts_total": 0
+}

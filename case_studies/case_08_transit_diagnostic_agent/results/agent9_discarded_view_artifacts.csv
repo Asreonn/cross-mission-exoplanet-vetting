@@ -1,0 +1,17 @@
+row_index,host_star_id,source_mission,target,expected_host_star_id,expected_source_mission,expected_target,path,discard_reason
+40,11304958,Kepler,1,9579641,Kepler,1,<project>/raw_data/light_curves/agent9/views/row_000040_Kepler_11304958.npz,metadata_mismatch
+41,11391957,Kepler,1,11304958,Kepler,1,<project>/raw_data/light_curves/agent9/views/row_000041_Kepler_11391957.npz,metadata_mismatch
+42,11403044,Kepler,1,11391957,Kepler,1,<project>/raw_data/light_curves/agent9/views/row_000042_Kepler_11403044.npz,metadata_mismatch
+43,11414511,Kepler,1,11403044,Kepler,1,<project>/raw_data/light_curves/agent9/views/row_000043_Kepler_11414511.npz,metadata_mismatch
+44,11442465,Kepler,0,11414511,Kepler,1,<project>/raw_data/light_curves/agent9/views/row_000044_Kepler_11442465.npz,metadata_mismatch
+45,12110942,Kepler,1,11442465,Kepler,0,<project>/raw_data/light_curves/agent9/views/row_000045_Kepler_12110942.npz,metadata_mismatch
+46,12404086,Kepler,1,12110942,Kepler,1,<project>/raw_data/light_curves/agent9/views/row_000046_Kepler_12404086.npz,metadata_mismatch
+47,8395660,Kepler,1,12366084,Kepler,1,<project>/raw_data/light_curves/agent9/views/row_000047_Kepler_8395660.npz,metadata_mismatch
+61,8395660,Kepler,1,11960862,Kepler,1,<project>/raw_data/light_curves/agent9/views/row_000061_Kepler_8395660.npz,metadata_mismatch
+77,8395660,Kepler,1,2713049,Kepler,1,<project>/raw_data/light_curves/agent9/views/row_000077_Kepler_8395660.npz,metadata_mismatch
+86,8395660,Kepler,1,3351888,Kepler,1,<project>/raw_data/light_curves/agent9/views/row_000086_Kepler_8395660.npz,metadata_mismatch
+2861,10984090,Kepler,1,3217264,Kepler,1,<project>/raw_data/light_curves/agent9/views/row_002861_Kepler_10984090.npz,metadata_mismatch
+3575,10662202,Kepler,0,9897364,Kepler,1,<project>/raw_data/light_curves/agent9/views/row_003575_Kepler_10662202.npz,metadata_mismatch
+5686,10480982,Kepler,0,9141355,Kepler,1,<project>/raw_data/light_curves/agent9/views/row_005686_Kepler_10480982.npz,metadata_mismatch
+5700,10662202,Kepler,0,7352727,Kepler,0,<project>/raw_data/light_curves/agent9/views/row_005700_Kepler_10662202.npz,metadata_mismatch
+5725,10662202,Kepler,0,10158715,Kepler,0,<project>/raw_data/light_curves/agent9/views/row_005725_Kepler_10662202.npz,metadata_mismatch

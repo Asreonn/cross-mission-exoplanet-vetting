@@ -1,0 +1,5 @@
+scope,candidates,planets,false_positives,positive_rate,mission_native_host_ids
+ALL,10966,4582,6384,0.417837,9736
+Kepler,7585,2746,4839,0.362030,6639
+K2,819,569,250,0.694750,664
+TESS,2562,1267,1295,0.494536,2433

@@ -1,0 +1,21 @@
+{
+  "python": "python3.12",
+  "split": "group",
+  "folds": 5,
+  "agents": [
+    "agent_1_orbital_periodicity",
+    "agent_2_transit_photometry",
+    "agent_3_host_star",
+    "agent_4_planet_plausibility",
+    "agent_5_contamination",
+    "agent_6_multi_system",
+    "agent_7_signal_quality",
+    "agent_8_false_positive"
+  ],
+  "base_model": "LightGBM",
+  "meta_models": [
+    "mean_probability",
+    "logistic_meta",
+    "lightgbm_meta"
+  ]
+}

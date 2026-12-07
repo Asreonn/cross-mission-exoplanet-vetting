@@ -1,0 +1,528 @@
+{
+  "threshold_p99_seed42": 0.9844474165962219,
+  "top5_cut_neg": 0.6760980091432178,
+  "bot5_cut_pos": 0.3917477589635833,
+  "groups": {
+    "hard_neg_p99": {
+      "n": 24,
+      "mission_mix": {
+        "Kepler": 21,
+        "TESS": 3
+      }
+    },
+    "easy_neg": {
+      "n": 6360,
+      "mission_mix": {
+        "Kepler": 4818,
+        "TESS": 1292,
+        "K2": 250
+      }
+    },
+    "hard_neg_top5": {
+      "n": 320,
+      "mission_mix": {
+        "Kepler": 176,
+        "TESS": 137,
+        "K2": 7
+      }
+    },
+    "easy_neg_top5": {
+      "n": 6064,
+      "mission_mix": {
+        "Kepler": 4663,
+        "TESS": 1158,
+        "K2": 243
+      }
+    },
+    "hard_fn_p99": {
+      "n": 2180,
+      "mission_mix": {
+        "Kepler": 1146,
+        "TESS": 943,
+        "K2": 91
+      }
+    },
+    "easy_pos": {
+      "n": 2412,
+      "mission_mix": {
+        "Kepler": 1600,
+        "K2": 488,
+        "TESS": 324
+      }
+    },
+    "hard_fn_bot5": {
+      "n": 230,
+      "mission_mix": {
+        "Kepler": 128,
+        "TESS": 98,
+        "K2": 4
+      }
+    },
+    "easy_pos_bot5": {
+      "n": 4362,
+      "mission_mix": {
+        "Kepler": 2618,
+        "TESS": 1169,
+        "K2": 575
+      }
+    }
+  },
+  "separation": {
+    "hard_neg_p99": {
+      "vs": "easy_neg",
+      "top": [
+        {
+          "feature": "agent_1_orbital_periodicity_oof_probability",
+          "smd": 3.0388315387514613
+        },
+        {
+          "feature": "agent_7_signal_quality_oof_probability",
+          "smd": 2.9539571480261886
+        },
+        {
+          "feature": "agent_8_false_positive_oof_risk",
+          "smd": -2.866944491961662
+        },
+        {
+          "feature": "agent_8_false_positive_oof_probability",
+          "smd": 2.8669444919616613
+        },
+        {
+          "feature": "agent_4_planet_plausibility_oof_probability",
+          "smd": 2.7957232488286534
+        },
+        {
+          "feature": "agent_2_transit_photometry_oof_probability",
+          "smd": 2.659478741147169
+        },
+        {
+          "feature": "agent_8_false_positive_oof_gated_evidence",
+          "smd": 2.4500714132596766
+        },
+        {
+          "feature": "agent_3_host_star_oof_probability",
+          "smd": 1.753485281654424
+        },
+        {
+          "feature": "agent_5_contamination_oof_probability",
+          "smd": 1.364599217038859
+        },
+        {
+          "feature": "planet_density_plausible",
+          "smd": 1.2111874774803848
+        },
+        {
+          "feature": "planet_density_log",
+          "smd": 1.198220174578733
+        },
+        {
+          "feature": "agent_6_multi_system_oof_gated_evidence",
+          "smd": 1.1256038029342919
+        },
+        {
+          "feature": "agent_6_multi_system_oof_probability",
+          "smd": 1.0971571937817401
+        },
+        {
+          "feature": "agent_6_multi_system_oof_centered_evidence",
+          "smd": 1.0971571937817401
+        },
+        {
+          "feature": "agent_6_multi_system_oof_uncertainty",
+          "smd": -1.0732623648024302
+        }
+      ]
+    },
+    "hard_neg_top5": {
+      "vs": "easy_neg_top5",
+      "top": [
+        {
+          "feature": "agent_8_false_positive_oof_probability",
+          "smd": 2.5334108717392536
+        },
+        {
+          "feature": "agent_8_false_positive_oof_risk",
+          "smd": -2.5334108717392536
+        },
+        {
+          "feature": "agent_4_planet_plausibility_oof_probability",
+          "smd": 2.1963729577889564
+        },
+        {
+          "feature": "agent_2_transit_photometry_oof_probability",
+          "smd": 2.026144304752672
+        },
+        {
+          "feature": "agent_7_signal_quality_oof_probability",
+          "smd": 1.9906495100687225
+        },
+        {
+          "feature": "agent_1_orbital_periodicity_oof_probability",
+          "smd": 1.9154769164413015
+        },
+        {
+          "feature": "agent_8_false_positive_oof_gated_evidence",
+          "smd": 1.786880016308489
+        },
+        {
+          "feature": "agent_3_host_star_oof_probability",
+          "smd": 1.6333451755943078
+        },
+        {
+          "feature": "agent_5_contamination_oof_probability",
+          "smd": 1.1935808578780063
+        },
+        {
+          "feature": "planet_density_plausible",
+          "smd": 1.118183881235628
+        },
+        {
+          "feature": "planet_density_log",
+          "smd": 0.9063507747580121
+        },
+        {
+          "feature": "agent_8_false_positive_oof_confidence",
+          "smd": -0.7378593896963239
+        },
+        {
+          "feature": "depth_snr_interaction_log",
+          "smd": -0.7047217963830572
+        },
+        {
+          "feature": "agent_8_false_positive_oof_veto_risk",
+          "smd": -0.6861600914905587
+        },
+        {
+          "feature": "impact_grazing_risk",
+          "smd": -0.683846752915583
+        }
+      ]
+    },
+    "hard_fn_p99": {
+      "vs": "easy_pos",
+      "top": [
+        {
+          "feature": "agent_1_orbital_periodicity_oof_probability",
+          "smd": -1.5822768552580528
+        },
+        {
+          "feature": "agent_6_multi_system_oof_probability",
+          "smd": -1.5279663071460599
+        },
+        {
+          "feature": "agent_6_multi_system_oof_centered_evidence",
+          "smd": -1.5279663071460596
+        },
+        {
+          "feature": "agent_6_multi_system_singleton_oof_veto_risk",
+          "smd": 1.4531029689740993
+        },
+        {
+          "feature": "agent_6_multi_system_oof_gated_evidence",
+          "smd": -1.393633774365042
+        },
+        {
+          "feature": "sys_is_multi",
+          "smd": -1.3475918873568309
+        },
+        {
+          "feature": "agent_6_multi_system_singleton_risk",
+          "smd": 1.3475918873568309
+        },
+        {
+          "feature": "agent_6_multi_system_oof_uncertainty",
+          "smd": 1.2813171082148438
+        },
+        {
+          "feature": "agent_7_signal_quality_oof_probability",
+          "smd": -1.260776737697846
+        },
+        {
+          "feature": "agent_4_planet_plausibility_oof_probability",
+          "smd": -1.2507418502790848
+        },
+        {
+          "feature": "sys_log_sibling_count",
+          "smd": -1.22237507519373
+        },
+        {
+          "feature": "sys_period_ratio_max_log",
+          "smd": -1.1693324522202129
+        },
+        {
+          "feature": "sys_period_ratio_min_log",
+          "smd": -1.1510887959799792
+        },
+        {
+          "feature": "agent_6_multi_system_count_evidence",
+          "smd": -1.1224944779528543
+        },
+        {
+          "feature": "num_planets_in_system",
+          "smd": -1.0855907353656953
+        }
+      ]
+    },
+    "hard_fn_bot5": {
+      "vs": "easy_pos_bot5",
+      "top": [
+        {
+          "feature": "agent_4_planet_plausibility_oof_probability",
+          "smd": -1.7643074121218016
+        },
+        {
+          "feature": "agent_7_signal_quality_oof_probability",
+          "smd": -1.6620869041110378
+        },
+        {
+          "feature": "agent_1_orbital_periodicity_oof_probability",
+          "smd": -1.6299329951233075
+        },
+        {
+          "feature": "agent_8_false_positive_oof_probability",
+          "smd": -1.6091757904549664
+        },
+        {
+          "feature": "agent_8_false_positive_oof_risk",
+          "smd": 1.6091757904549646
+        },
+        {
+          "feature": "agent_2_transit_photometry_oof_probability",
+          "smd": -1.4285531547173458
+        },
+        {
+          "feature": "agent_8_false_positive_oof_gated_evidence",
+          "smd": -1.2411064292116083
+        },
+        {
+          "feature": "agent_3_host_star_oof_probability",
+          "smd": -1.1823858140036585
+        },
+        {
+          "feature": "agent_5_contamination_oof_probability",
+          "smd": -1.009422422099353
+        },
+        {
+          "feature": "agent_6_multi_system_oof_centered_evidence",
+          "smd": -0.9993510611880456
+        },
+        {
+          "feature": "agent_6_multi_system_oof_probability",
+          "smd": -0.9993510611880453
+        },
+        {
+          "feature": "agent_6_multi_system_singleton_oof_veto_risk",
+          "smd": 0.9486660664631477
+        },
+        {
+          "feature": "agent_6_multi_system_oof_gated_evidence",
+          "smd": -0.9295111879712618
+        },
+        {
+          "feature": "sys_is_multi",
+          "smd": -0.8974077090521672
+        },
+        {
+          "feature": "agent_6_multi_system_singleton_risk",
+          "smd": 0.8974077090521672
+        }
+      ]
+    }
+  },
+  "medians": {
+    "hard_neg_p99": {
+      "period": 11.5818091715,
+      "log_period": 2.5281412597559276,
+      "depth": 0.049589999999999995,
+      "log_depth": 0.048399591707648154,
+      "snr": 24.950000000000003,
+      "log_snr": 3.2551886905282963,
+      "duration": 4.16285905,
+      "log_transit_duty_cycle": 0.0119861827909213,
+      "planet_radius": 2.13814985,
+      "star_radius": 0.837,
+      "star_mass": 0.7995000000000001,
+      "num_planets_in_system": 1.0,
+      "sys_sibling_count": 1.0,
+      "star_temp": 5407.0,
+      "star_logg": 4.5045,
+      "distance": -1.0,
+      "equilibrium_temp": 628.0,
+      "insolation_flux": 37.655,
+      "impact_parameter": 0.151,
+      "rp_rs_ratio": 0.019486,
+      "a_rs_ratio": 23.005436500000002,
+      "eccentricity": 0.0,
+      "period_error": 7.7555e-05,
+      "relative_period_error_log": 3.6700197556587335e-06,
+      "impact_parameter_available": 1.0,
+      "eccentricity_available": 1.0,
+      "star_mass_available": 1.0,
+      "star_metallicity_available": 1.0,
+      "ttv_flag_available": 0.0,
+      "snr_available": 1.0,
+      "semi_major_axis_available": 1.0,
+      "rp_rs_ratio_available": 1.0,
+      "a_rs_ratio_available": 1.0,
+      "star_density_available": 1.0
+    },
+    "easy_neg": {
+      "period": 3.9570549149999996,
+      "log_period": 1.600811585947815,
+      "depth": 0.09530301625000001,
+      "log_depth": 0.0910310477325541,
+      "snr": 14.649999999999999,
+      "log_snr": 2.750465813304877,
+      "duration": 3.5346,
+      "log_transit_duty_cycle": 0.03511894232102275,
+      "planet_radius": 6.51454,
+      "star_radius": 1.0335,
+      "star_mass": 0.907,
+      "num_planets_in_system": 1.0,
+      "sys_sibling_count": 1.0,
+      "star_temp": 5838.0,
+      "star_logg": 4.363,
+      "distance": -1.0,
+      "equilibrium_temp": 1138.39740565,
+      "insolation_flux": 401.49,
+      "impact_parameter": 0.4114,
+      "rp_rs_ratio": 0.014929,
+      "a_rs_ratio": 3.35,
+      "eccentricity": 0.0,
+      "period_error": 1.1410000000000001e-05,
+      "relative_period_error_log": 3.9037161137364705e-06,
+      "impact_parameter_available": 1.0,
+      "eccentricity_available": 1.0,
+      "star_mass_available": 1.0,
+      "star_metallicity_available": 1.0,
+      "ttv_flag_available": 0.0,
+      "snr_available": 1.0,
+      "semi_major_axis_available": 1.0,
+      "rp_rs_ratio_available": 1.0,
+      "a_rs_ratio_available": 1.0,
+      "star_density_available": 1.0
+    },
+    "hard_fn_p99": {
+      "period": 5.7878349149999995,
+      "log_period": 1.9151318563961217,
+      "depth": 0.08342960212,
+      "log_depth": 0.08013154260409139,
+      "snr": 11.25,
+      "log_snr": 2.5055176070587915,
+      "duration": 3.0198612000000002,
+      "log_transit_duty_cycle": 0.0196819683124073,
+      "planet_radius": 2.87,
+      "star_radius": 0.97953,
+      "star_mass": 0.6944999999999999,
+      "num_planets_in_system": 1.0,
+      "sys_sibling_count": 1.0,
+      "star_temp": 5653.0,
+      "star_logg": 4.442,
+      "distance": -1.0,
+      "equilibrium_temp": 947.20445845,
+      "insolation_flux": 174.57076915,
+      "impact_parameter": 0.025,
+      "rp_rs_ratio": 0.0089085,
+      "a_rs_ratio": 4.591,
+      "eccentricity": 0.0,
+      "period_error": 3e-05,
+      "relative_period_error_log": 4.346660087900167e-06,
+      "impact_parameter_available": 1.0,
+      "eccentricity_available": 1.0,
+      "star_mass_available": 1.0,
+      "star_metallicity_available": 1.0,
+      "ttv_flag_available": 0.0,
+      "snr_available": 1.0,
+      "semi_major_axis_available": 1.0,
+      "rp_rs_ratio_available": 1.0,
+      "a_rs_ratio_available": 1.0,
+      "star_density_available": 1.0
+    },
+    "easy_pos": {
+      "period": 10.325494330000001,
+      "log_period": 2.4270555832533276,
+      "depth": 0.04885499999999995,
+      "log_depth": 0.047699092874934845,
+      "snr": 21.6,
+      "log_snr": 3.1179499062782403,
+      "duration": 3.09415,
+      "log_transit_duty_cycle": 0.01099581077762625,
+      "planet_radius": 2.33,
+      "star_radius": 0.9215,
+      "star_mass": 0.882,
+      "num_planets_in_system": 2.0,
+      "sys_sibling_count": 2.0,
+      "star_temp": 5523.5,
+      "star_logg": 4.459,
+      "distance": -1.0,
+      "equilibrium_temp": 697.0,
+      "insolation_flux": 42.475,
+      "impact_parameter": 0.2715,
+      "rp_rs_ratio": 0.020446,
+      "a_rs_ratio": 17.39,
+      "eccentricity": 0.0,
+      "period_error": 4.4635e-05,
+      "relative_period_error_log": 3.5527571326400562e-06,
+      "impact_parameter_available": 1.0,
+      "eccentricity_available": 1.0,
+      "star_mass_available": 1.0,
+      "star_metallicity_available": 1.0,
+      "ttv_flag_available": 0.0,
+      "snr_available": 1.0,
+      "semi_major_axis_available": 1.0,
+      "rp_rs_ratio_available": 1.0,
+      "a_rs_ratio_available": 1.0,
+      "star_density_available": 1.0
+    }
+  },
+  "seed_metrics": {
+    "42": {
+      "scope": "ALL",
+      "n": 10976,
+      "n_positive": 4592,
+      "roc_auc": 0.9807044969785089,
+      "pr_auc": 0.9728241251935913,
+      "best_f1": 0.9187974751257088,
+      "recall_at_p980": 0.664198606271777,
+      "recall_at_p990": 0.5252613240418118,
+      "recall_at_p995": 0.3935104529616725,
+      "p99_threshold": 0.9844474165962219,
+      "p99_tp": 2412,
+      "p99_fp": 24,
+      "p99_fn": 2180,
+      "p99_tn": 6360
+    },
+    "1337": {
+      "scope": "ALL",
+      "n": 10976,
+      "n_positive": 4592,
+      "roc_auc": 0.9807756884043735,
+      "pr_auc": 0.9728209119801671,
+      "best_f1": 0.9196782841823057,
+      "recall_at_p980": 0.6589721254355401,
+      "recall_at_p990": 0.5023954703832753,
+      "recall_at_p995": 0.3662891986062718,
+      "p99_threshold": 0.9872550558173362,
+      "p99_tp": 2307,
+      "p99_fp": 23,
+      "p99_fn": 2285,
+      "p99_tn": 6361
+    },
+    "2023": {
+      "scope": "ALL",
+      "n": 10976,
+      "n_positive": 4592,
+      "roc_auc": 0.9806899994432947,
+      "pr_auc": 0.9728889286267224,
+      "best_f1": 0.9179581662512193,
+      "recall_at_p980": 0.6729094076655052,
+      "recall_at_p990": 0.5261324041811847,
+      "recall_at_p995": 0.3743466898954704,
+      "p99_threshold": 0.9844135572374937,
+      "p99_tp": 2416,
+      "p99_fp": 24,
+      "p99_fn": 2176,
+      "p99_tn": 6360
+    }
+  }
+}

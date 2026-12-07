@@ -1,0 +1,8 @@
+{
+  "meta_oof": "<project>/case_studies/case_11_meta_hyperparameter_tuning/results/meta_tuning_oof_predictions.csv",
+  "target_recall": 0.95,
+  "target_precision": 0.9,
+  "final_strategy": "best_f1",
+  "bootstrap_iterations": 1000,
+  "bootstrap_seed": 42
+}

@@ -1,0 +1,62 @@
+{
+  "protocol": "cross-fitted threshold selection, grouped bootstrap by host star",
+  "n_bootstrap": 2000,
+  "delta_f1": {
+    "ALL": {
+      "scope": "ALL",
+      "delta_f1": 0.0004,
+      "ci_low": -0.002,
+      "ci_high": 0.0029,
+      "significant": false
+    },
+    "Kepler": {
+      "scope": "Kepler",
+      "delta_f1": 0.0003,
+      "ci_low": -0.0018,
+      "ci_high": 0.0026,
+      "significant": false
+    },
+    "K2": {
+      "scope": "K2",
+      "delta_f1": 0.0,
+      "ci_low": -0.0035,
+      "ci_high": 0.0035,
+      "significant": false
+    },
+    "TESS": {
+      "scope": "TESS",
+      "delta_f1": 0.0026,
+      "ci_low": -0.0044,
+      "ci_high": 0.0102,
+      "significant": false
+    }
+  },
+  "mcnemar": {
+    "ALL": {
+      "scope": "ALL",
+      "mission_aware_only_correct": 64,
+      "global_only_correct": 65,
+      "p_value": 1.0
+    },
+    "Kepler": {
+      "scope": "Kepler",
+      "mission_aware_only_correct": 20,
+      "global_only_correct": 16,
+      "p_value": 0.6177
+    },
+    "K2": {
+      "scope": "K2",
+      "mission_aware_only_correct": 2,
+      "global_only_correct": 2,
+      "p_value": 1.0
+    },
+    "TESS": {
+      "scope": "TESS",
+      "mission_aware_only_correct": 42,
+      "global_only_correct": 47,
+      "p_value": 0.6718
+    }
+  },
+  "tess_threshold_headroom": 0.007,
+  "hypothesis_supported": false
+}

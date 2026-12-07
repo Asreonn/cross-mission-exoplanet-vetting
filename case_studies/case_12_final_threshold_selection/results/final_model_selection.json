@@ -1,0 +1,328 @@
+{
+  "meta_oof": "<project>/case_studies/case_11_meta_hyperparameter_tuning/results/meta_tuning_oof_predictions.csv",
+  "selection_strategy": "best_f1",
+  "target_recall": 0.95,
+  "target_precision": 0.9,
+  "final": {
+    "score_column": "lightgbm_meta_all_oof",
+    "strategy": "best_f1",
+    "threshold_policy": "global",
+    "thresholds_json": "",
+    "threshold": 0.5457294677502006,
+    "accuracy": 0.9308798042613926,
+    "precision": 0.883897021706209,
+    "recall": 0.9413978494623656,
+    "f1": 0.9117417339234575,
+    "roc_auc": 0.9772323880362436,
+    "avg_precision": 0.9573320144108759,
+    "brier": 0.054037325380015835,
+    "ece": 0.019973894411382864,
+    "tn": 5629,
+    "fp": 460,
+    "fn": 218,
+    "tp": 3502
+  },
+  "agent_architectures": {
+    "grid": "paper",
+    "folds": 5,
+    "max_combinations": 40,
+    "seeds": [
+      42,
+      123,
+      2026
+    ],
+    "optimize_metric": "roc_auc",
+    "agents": {
+      "agent_1_orbital_periodicity": {
+        "model": "catboost",
+        "params": {
+          "depth": 8,
+          "iterations": 800,
+          "l2_leaf_reg": 3,
+          "learning_rate": 0.03
+        },
+        "features": [
+          "period",
+          "period_error",
+          "duration",
+          "semi_major_axis",
+          "eccentricity",
+          "eccentricity_available"
+        ],
+        "low_signal": false,
+        "role": "decision_evidence",
+        "metrics": {
+          "roc_auc": 0.8837910819263363,
+          "f1": 0.7617804154302671,
+          "precision": 0.6820403825717322,
+          "recall": 0.8626344086021506,
+          "threshold": 0.4728530195285597
+        }
+      },
+      "agent_2_transit_photometry": {
+        "model": "catboost",
+        "params": {
+          "depth": 8,
+          "iterations": 500,
+          "l2_leaf_reg": 6,
+          "learning_rate": 0.015
+        },
+        "features": [
+          "depth",
+          "impact_parameter",
+          "rp_rs_ratio",
+          "a_rs_ratio",
+          "impact_parameter_available",
+          "rp_rs_ratio_available",
+          "a_rs_ratio_available"
+        ],
+        "low_signal": false,
+        "role": "decision_evidence",
+        "metrics": {
+          "roc_auc": 0.8859069854505833,
+          "f1": 0.7524860670964922,
+          "precision": 0.6339532314490886,
+          "recall": 0.9255376344086022,
+          "threshold": 0.4752176761659849
+        }
+      },
+      "agent_3_host_star": {
+        "model": "catboost",
+        "params": {
+          "depth": 8,
+          "iterations": 800,
+          "l2_leaf_reg": 3,
+          "learning_rate": 0.015
+        },
+        "features": [
+          "star_temp",
+          "star_radius",
+          "star_logg",
+          "star_mass",
+          "star_density",
+          "star_metallicity",
+          "star_mass_available",
+          "star_metallicity_available",
+          "star_density_available"
+        ],
+        "low_signal": false,
+        "role": "decision_evidence",
+        "metrics": {
+          "roc_auc": 0.8439634224946448,
+          "f1": 0.7198480531813866,
+          "precision": 0.6445578231292517,
+          "recall": 0.8150537634408602,
+          "threshold": 0.4685672173502147
+        }
+      },
+      "agent_4_planet_plausibility": {
+        "model": "catboost",
+        "params": {
+          "depth": 8,
+          "iterations": 800,
+          "l2_leaf_reg": 3,
+          "learning_rate": 0.015
+        },
+        "features": [
+          "planet_radius",
+          "equilibrium_temp",
+          "insolation_flux"
+        ],
+        "low_signal": false,
+        "role": "decision_evidence",
+        "metrics": {
+          "roc_auc": 0.8848873210460605,
+          "f1": 0.7721666278799162,
+          "precision": 0.6807550266721378,
+          "recall": 0.8919354838709678,
+          "threshold": 0.47404306008642233
+        }
+      },
+      "agent_5_contamination": {
+        "model": "catboost",
+        "params": {
+          "depth": 8,
+          "iterations": 500,
+          "l2_leaf_reg": 6,
+          "learning_rate": 0.015
+        },
+        "features": [
+          "g_magnitude",
+          "r_magnitude",
+          "j_magnitude",
+          "h_magnitude",
+          "k_magnitude",
+          "g_minus_r",
+          "j_minus_h",
+          "h_minus_k",
+          "distance"
+        ],
+        "low_signal": true,
+        "role": "decision_evidence",
+        "metrics": {
+          "roc_auc": 0.6743423492389766,
+          "f1": 0.5891259463179629,
+          "precision": 0.4331983805668016,
+          "recall": 0.9204301075268817,
+          "threshold": 0.36726743823072194
+        }
+      },
+      "agent_6_multi_system": {
+        "model": "random_forest",
+        "params": {
+          "max_depth": null,
+          "max_features": "sqrt",
+          "min_samples_leaf": 4,
+          "n_estimators": 1200
+        },
+        "features": [
+          "num_planets_in_system",
+          "ttv_flag",
+          "ttv_flag_available"
+        ],
+        "low_signal": false,
+        "role": "multiplicity_evidence",
+        "metrics": {
+          "roc_auc": 0.6563015538331947,
+          "f1": 0.5499297804715796,
+          "precision": 0.3792435518401468,
+          "recall": 1.0,
+          "threshold": 0.39830685837523366
+        }
+      },
+      "agent_7_signal_quality": {
+        "model": "catboost",
+        "params": {
+          "depth": 6,
+          "iterations": 800,
+          "l2_leaf_reg": 3,
+          "learning_rate": 0.015
+        },
+        "features": [
+          "snr",
+          "snr_available",
+          "period_error"
+        ],
+        "low_signal": false,
+        "role": "decision_evidence",
+        "metrics": {
+          "roc_auc": 0.8015354896985044,
+          "f1": 0.6896627971254837,
+          "precision": 0.5857276995305164,
+          "recall": 0.8384408602150538,
+          "threshold": 0.47027363106864467
+        }
+      },
+      "agent_8_false_positive": {
+        "model": "logistic_regression",
+        "params": {
+          "C": 0.25,
+          "penalty": "l2"
+        },
+        "features": [
+          "fp_flag_co",
+          "fp_flag_ss",
+          "fp_flag_co_available",
+          "fp_flag_ss_available"
+        ],
+        "low_signal": false,
+        "role": "false_positive_risk_evidence",
+        "metrics": {
+          "roc_auc": 0.7961887468500398,
+          "f1": 0.7316590864148704,
+          "precision": 0.5786675007819831,
+          "recall": 0.9946236559139785,
+          "threshold": 0.622171126272972
+        }
+      }
+    }
+  },
+  "meta_architectures": {
+    "dataset": "<project>/case_studies/case_10_selected_agent_hyperparameter_tuning/results/tuned_agent_oof_predictions.csv",
+    "grid": "paper",
+    "folds": 5,
+    "max_combinations": 40,
+    "seeds": [
+      42,
+      123,
+      2026
+    ],
+    "feature_sets": [
+      "no5",
+      "all",
+      "no5_derived",
+      "all_derived"
+    ],
+    "optimize_metric": "f1",
+    "overall_best": {
+      "model": "lightgbm_meta",
+      "feature_set": "all",
+      "split_strategy": "GroupKFold",
+      "grid": "paper",
+      "seeds_json": "[42, 123, 2026]",
+      "n_seeds": 3,
+      "elapsed_seconds": 24.744,
+      "params_json": "{\"colsample_bytree\": 0.8, \"learning_rate\": 0.015, \"max_depth\": 5, \"min_child_samples\": 10, \"n_estimators\": 1000, \"num_leaves\": 15, \"reg_alpha\": 0.05, \"reg_lambda\": 0.1, \"subsample\": 1.0}",
+      "threshold": 0.5457294678,
+      "accuracy": 0.9308798043,
+      "precision": 0.8838970217,
+      "recall": 0.9413978495,
+      "f1": 0.9117417339,
+      "roc_auc": 0.977232388,
+      "avg_precision": 0.9573320144,
+      "brier": 0.0540373254,
+      "tn": 5629,
+      "fp": 460,
+      "fn": 218,
+      "tp": 3502,
+      "seed_mean_f1": 0.9114524181,
+      "seed_std_f1": 0.0003075664,
+      "seed_mean_roc_auc": 0.9771959954,
+      "seed_std_roc_auc": 3.28192e-05
+    },
+    "best_by_model": {
+      "extra_trees_meta": {
+        "feature_set": "all",
+        "params": {
+          "max_depth": null,
+          "max_features": "log2",
+          "min_samples_leaf": 2,
+          "n_estimators": 500
+        },
+        "metrics": {
+          "roc_auc": 0.9783554470691904,
+          "f1": 0.9100695811999475,
+          "precision": 0.8894021041827046,
+          "recall": 0.9317204301075269,
+          "threshold": 0.5376330389948872
+        }
+      },
+      "lightgbm_meta": {
+        "feature_set": "all",
+        "params": {
+          "colsample_bytree": 0.8,
+          "learning_rate": 0.015,
+          "max_depth": 5,
+          "min_child_samples": 10,
+          "n_estimators": 1000,
+          "num_leaves": 15,
+          "reg_alpha": 0.05,
+          "reg_lambda": 0.1,
+          "subsample": 1.0
+        },
+        "metrics": {
+          "roc_auc": 0.9772323880362436,
+          "f1": 0.9117417339234575,
+          "precision": 0.883897021706209,
+          "recall": 0.9413978494623656,
+          "threshold": 0.5457294677502006
+        }
+      }
+    }
+  },
+  "notes": [
+    "Final selection is based on OOF predictions, not full-fit predictions.",
+    "Agent 5 remains low-signal unless explicitly included by the meta feature set.",
+    "Mission split metrics should be reported beside global metrics."
+  ]
+}

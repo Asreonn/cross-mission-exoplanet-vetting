@@ -1,0 +1,33 @@
+{
+  "n_adjudicated": 98,
+  "n_became_planets": 54,
+  "n_became_false_positives": 44,
+  "base_rate": 0.551,
+  "roc_auc": 0.896,
+  "roc_auc_ci": [
+    0.8271,
+    0.9496
+  ],
+  "average_precision": 0.9112,
+  "threshold": 0.9,
+  "precision": 0.9355,
+  "recall": 0.537,
+  "confusion": {
+    "tn": 42,
+    "fp": 2,
+    "fn": 25,
+    "tp": 29
+  },
+  "precision_at_top_20": 0.95,
+  "lift_at_top_20": 1.72,
+  "mean_score_became_planet": 0.7922,
+  "mean_score_became_false_positive": 0.2728,
+  "cv_comparison": {
+    "cv_tess_roc_auc": 0.9363,
+    "forward_roc_auc": 0.896,
+    "cv_inside_forward_ci": true,
+    "interpretation": "cross-validation is consistent with forward performance"
+  },
+  "snapshot_date": "2025-09-28",
+  "caveat": "TFOPWG selects which candidates to follow up; the adjudicated subset is not a random sample of the candidate pool."
+}

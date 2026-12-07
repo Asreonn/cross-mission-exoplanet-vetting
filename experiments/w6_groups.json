@@ -1,0 +1,372 @@
+{
+  "seeds": [
+    42,
+    1337,
+    2023
+  ],
+  "pooled_threshold_p99": 0.9841443920461709,
+  "pooled_p99": {
+    "scope": "ALL",
+    "n": 10976,
+    "n_positive": 4592,
+    "roc_auc": 0.9808037624549177,
+    "pr_auc": 0.972968207467068,
+    "best_f1": 0.9184882093248627,
+    "recall_at_p980": 0.6602787456445993,
+    "recall_at_p990": 0.5256968641114983,
+    "recall_at_p995": 0.3682491289198606,
+    "p99_threshold": 0.9841443920461709,
+    "p99_tp": 2414,
+    "p99_fp": 24,
+    "p99_fn": 2178,
+    "p99_tn": 6360,
+    "roc_auc_ci": [
+      0.9788448824908991,
+      0.9829111125167568
+    ],
+    "pr_auc_ci": [
+      0.9694085006550036,
+      0.9765197769927126
+    ],
+    "recall_at_p990_ci": [
+      0.4241523175717719,
+      0.6183927364920365
+    ]
+  },
+  "groups": [
+    {
+      "family": "mission",
+      "group": "Kepler",
+      "n": 7585,
+      "n_planet": 2746,
+      "n_fp": 4839,
+      "fn": 1150,
+      "fp": 21,
+      "recall_at_p99": 0.5812090313182812,
+      "planet_rate": 0.36203032300593274
+    },
+    {
+      "family": "mission",
+      "group": "K2",
+      "n": 829,
+      "n_planet": 579,
+      "n_fp": 250,
+      "fn": 88,
+      "fp": 0,
+      "recall_at_p99": 0.8480138169257341,
+      "planet_rate": 0.6984318455971049
+    },
+    {
+      "family": "mission",
+      "group": "TESS",
+      "n": 2562,
+      "n_planet": 1267,
+      "n_fp": 1295,
+      "fn": 940,
+      "fp": 3,
+      "recall_at_p99": 0.2580899763220205,
+      "planet_rate": 0.49453551912568305
+    },
+    {
+      "family": "radius",
+      "group": "radius>2.0",
+      "n": 7197,
+      "n_planet": 2966,
+      "n_fp": 4231,
+      "fn": 1434,
+      "fp": 13,
+      "recall_at_p99": 0.5165205664194201,
+      "planet_rate": 0.4121161595109073
+    },
+    {
+      "family": "radius",
+      "group": "radius<=2.0",
+      "n": 3181,
+      "n_planet": 1606,
+      "n_fp": 1575,
+      "fn": 727,
+      "fp": 11,
+      "recall_at_p99": 0.5473225404732254,
+      "planet_rate": 0.5048726815466834
+    },
+    {
+      "family": "radius",
+      "group": "radius>4.0",
+      "n": 4727,
+      "n_planet": 1212,
+      "n_fp": 3515,
+      "fn": 875,
+      "fp": 2,
+      "recall_at_p99": 0.27805280528052806,
+      "planet_rate": 0.2563994076581341
+    },
+    {
+      "family": "radius",
+      "group": "radius<=4.0",
+      "n": 5651,
+      "n_planet": 3360,
+      "n_fp": 2291,
+      "fn": 1286,
+      "fp": 22,
+      "recall_at_p99": 0.6172619047619048,
+      "planet_rate": 0.594585029198372
+    },
+    {
+      "family": "radius",
+      "group": "radius>8.0",
+      "n": 3893,
+      "n_planet": 870,
+      "n_fp": 3023,
+      "fn": 683,
+      "fp": 1,
+      "recall_at_p99": 0.2149425287356322,
+      "planet_rate": 0.22347803750321088
+    },
+    {
+      "family": "radius",
+      "group": "radius<=8.0",
+      "n": 6485,
+      "n_planet": 3702,
+      "n_fp": 2783,
+      "fn": 1478,
+      "fp": 23,
+      "recall_at_p99": 0.6007563479200432,
+      "planet_rate": 0.5708558211256747
+    },
+    {
+      "family": "radius",
+      "group": "radius_missing",
+      "n": 598,
+      "n_planet": 20,
+      "n_fp": 578,
+      "fn": 17,
+      "fp": 0,
+      "recall_at_p99": 0.15,
+      "planet_rate": 0.033444816053511704
+    },
+    {
+      "family": "period",
+      "group": "period_short(log<1.93)",
+      "n": 5488,
+      "n_planet": 1846,
+      "n_fp": 3642,
+      "fn": 1095,
+      "fp": 6,
+      "recall_at_p99": 0.4068255687973998,
+      "planet_rate": 0.3363702623906705
+    },
+    {
+      "family": "period",
+      "group": "period_long(log>1.93)",
+      "n": 5488,
+      "n_planet": 2746,
+      "n_fp": 2742,
+      "fn": 1083,
+      "fp": 18,
+      "recall_at_p99": 0.6056081573197378,
+      "planet_rate": 0.5003644314868805
+    },
+    {
+      "family": "period",
+      "group": "period_missing",
+      "n": 35,
+      "n_planet": 18,
+      "n_fp": 17,
+      "fn": 16,
+      "fp": 0,
+      "recall_at_p99": 0.1111111111111111,
+      "planet_rate": 0.5142857142857142
+    },
+    {
+      "family": "snr",
+      "group": "snr_missing",
+      "n": 3650,
+      "n_planet": 1848,
+      "n_fp": 1802,
+      "fn": 1030,
+      "fp": 3,
+      "recall_at_p99": 0.44264069264069267,
+      "planet_rate": 0.5063013698630137
+    },
+    {
+      "family": "snr",
+      "group": "snr_low(<= 30.5)",
+      "n": 3667,
+      "n_planet": 1451,
+      "n_fp": 2216,
+      "fn": 741,
+      "fp": 14,
+      "recall_at_p99": 0.48931771192281187,
+      "planet_rate": 0.3956913007908372
+    },
+    {
+      "family": "snr",
+      "group": "snr_high(> 30.5)",
+      "n": 3659,
+      "n_planet": 1293,
+      "n_fp": 2366,
+      "fn": 407,
+      "fp": 7,
+      "recall_at_p99": 0.6852281515854601,
+      "planet_rate": 0.3533752391363761
+    },
+    {
+      "family": "snr",
+      "group": "snr_verylow(<5)",
+      "n": 62,
+      "n_planet": 0,
+      "n_fp": 62,
+      "fn": 0,
+      "fp": 0,
+      "recall_at_p99": NaN,
+      "planet_rate": 0.0
+    },
+    {
+      "family": "multiplicity",
+      "group": "sys_multi",
+      "n": 2094,
+      "n_planet": 1793,
+      "n_fp": 301,
+      "fn": 223,
+      "fp": 11,
+      "recall_at_p99": 0.875627440044618,
+      "planet_rate": 0.8562559694364852
+    },
+    {
+      "family": "multiplicity",
+      "group": "sys_single",
+      "n": 8882,
+      "n_planet": 2799,
+      "n_fp": 6083,
+      "fn": 1955,
+      "fp": 13,
+      "recall_at_p99": 0.30153626295105396,
+      "planet_rate": 0.3151317270884936
+    },
+    {
+      "family": "host_temp",
+      "group": "star_cool",
+      "n": 5316,
+      "n_planet": 2861,
+      "n_fp": 2455,
+      "fn": 1207,
+      "fp": 19,
+      "recall_at_p99": 0.5781195386228591,
+      "planet_rate": 0.5381866064710309
+    },
+    {
+      "family": "host_temp",
+      "group": "star_hot",
+      "n": 5304,
+      "n_planet": 1711,
+      "n_fp": 3593,
+      "fn": 962,
+      "fp": 5,
+      "recall_at_p99": 0.4377556984219754,
+      "planet_rate": 0.3225867269984917
+    },
+    {
+      "family": "host_temp",
+      "group": "star_temp_missing",
+      "n": 356,
+      "n_planet": 20,
+      "n_fp": 336,
+      "fn": 9,
+      "fp": 0,
+      "recall_at_p99": 0.55,
+      "planet_rate": 0.056179775280898875
+    },
+    {
+      "family": "missingness",
+      "group": "high_missingness(n>=6)",
+      "n": 3264,
+      "n_planet": 1464,
+      "n_fp": 1800,
+      "fn": 982,
+      "fp": 3,
+      "recall_at_p99": 0.3292349726775956,
+      "planet_rate": 0.4485294117647059
+    },
+    {
+      "family": "missingness",
+      "group": "low_missingness(n<=1)",
+      "n": 7339,
+      "n_planet": 2783,
+      "n_fp": 4556,
+      "fn": 1153,
+      "fp": 21,
+      "recall_at_p99": 0.585698886094143,
+      "planet_rate": 0.37920697642730616
+    },
+    {
+      "family": "missingness",
+      "group": "no_availability_flags",
+      "n": 2781,
+      "n_planet": 1268,
+      "n_fp": 1513,
+      "fn": 941,
+      "fp": 3,
+      "recall_at_p99": 0.2578864353312303,
+      "planet_rate": 0.45595109672779577
+    },
+    {
+      "family": "combo",
+      "group": "Kepler_lowsnr",
+      "n": 259,
+      "n_planet": 2,
+      "n_fp": 257,
+      "fn": 2,
+      "fp": 0,
+      "recall_at_p99": 0.0,
+      "planet_rate": 0.007722007722007722
+    },
+    {
+      "family": "combo",
+      "group": "TESS_lowsnr",
+      "n": 2562,
+      "n_planet": 1267,
+      "n_fp": 1295,
+      "fn": 940,
+      "fp": 3,
+      "recall_at_p99": 0.2580899763220205,
+      "planet_rate": 0.49453551912568305
+    },
+    {
+      "family": "combo",
+      "group": "Kepler_highsnr",
+      "n": 7326,
+      "n_planet": 2744,
+      "n_fp": 4582,
+      "fn": 1148,
+      "fp": 21,
+      "recall_at_p99": 0.5816326530612245,
+      "planet_rate": 0.3745563745563746
+    },
+    {
+      "family": "combo",
+      "group": "K2_lowsnr",
+      "n": 829,
+      "n_planet": 579,
+      "n_fp": 250,
+      "fn": 88,
+      "fp": 0,
+      "recall_at_p99": 0.8480138169257341,
+      "planet_rate": 0.6984318455971049
+    }
+  ],
+  "n_missing_distribution": {
+    "1": 7339,
+    "2": 71,
+    "3": 104,
+    "4": 48,
+    "5": 150,
+    "6": 86,
+    "7": 163,
+    "8": 121,
+    "9": 2401,
+    "10": 154,
+    "11": 56,
+    "12": 64,
+    "13": 219
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "ours": {
+    "ALL": {
+      "n": 10976,
+      "roc_auc": 0.9806,
+      "recall_at_p99": 0.5305,
+      "r99_lo": 0.4271,
+      "r99_hi": 0.6026,
+      "roc_auc_lo": 0.9786,
+      "roc_auc_hi": 0.9827
+    },
+    "Kepler": {
+      "n": 7585,
+      "roc_auc": 0.986,
+      "recall_at_p99": 0.5055,
+      "r99_lo": 0.4213,
+      "r99_hi": 0.6411,
+      "roc_auc_lo": 0.9836,
+      "roc_auc_hi": 0.988
+    },
+    "K2": {
+      "n": 829,
+      "roc_auc": 0.9983,
+      "recall_at_p99": 0.9775,
+      "r99_lo": 0.9194,
+      "r99_hi": 0.9967,
+      "roc_auc_lo": 0.9963,
+      "roc_auc_hi": 0.9993
+    },
+    "TESS": {
+      "n": 2562,
+      "roc_auc": 0.9406,
+      "recall_at_p99": 0.2612,
+      "r99_lo": 0.0888,
+      "r99_hi": 0.4093,
+      "roc_auc_lo": 0.9317,
+      "roc_auc_hi": 0.9493
+    },
+    "lomo": {
+      "Kepler": 0.9241,
+      "K2": 0.8767,
+      "TESS": 0.7516
+    }
+  },
+  "all_checks_passed": true,
+  "headline_positioning": {
+    "catalog_peer_group": "ROC-AUC 0.9806 [0.9786, 0.9827] vs best published catalog-only 0.92 +- 0.01",
+    "kepler_vs_light_curve": "R@P0.99 0.5055 [0.4213, 0.6411] vs ExoMiner 0.936, WATSON-Net 0.903 +- 0.053 -- overlapping, but different test populations",
+    "our_weakness": "TESS R@P0.99 0.2612"
+  },
+  "input_cost": {
+    "measured_on": "2026-07-19",
+    "available": true,
+    "light_curve_bytes_total": 51409877044,
+    "light_curve_files": 118343,
+    "light_curve_targets": 8177,
+    "light_curve_bytes_per_target": 6287131.8,
+    "catalog_bytes_per_object": 2789.8,
+    "model_input_bytes_per_object": 275.5,
+    "ratio_vs_raw_catalog": 2254.0,
+    "ratio_vs_model_input": 22821.0
+  }
+}

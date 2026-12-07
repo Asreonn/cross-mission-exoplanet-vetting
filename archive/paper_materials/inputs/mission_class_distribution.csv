@@ -1,0 +1,4 @@
+source_mission,false_positive_rows,confirmed_rows,total_rows,confirmed_rate
+K2,250,579,829,0.6984318455971049
+Kepler,4839,2746,7585,0.36203032300593274
+TESS,1295,1267,2562,0.49453551912568305

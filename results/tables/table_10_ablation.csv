@@ -1,0 +1,10 @@
+variant,key,delta_r99,t_r99,delta_pr_auc,pr_auc_passes_2se,delta_r99_tess,tess_passes_2se
+Hard-FN x5,C1_hardfn,0.003219118,0.339880860,0.000069494,False,0.003847672,False
+Class weight 1.5,C2_posw,0.004828677,1.007488565,0.000030239,False,0.007695343,False
++5 depth features,C3_depth,-0.006683763,-0.874401921,0.000063405,False,-0.017857143,False
+Four-model mean,C4_blend,0.045422305,7.261017063,0.001545662,True,0.038279400,False
+Optuna LightGBM,C5_tuned,-0.022806635,-2.219657269,0.000129893,False,-0.001085241,False
+Depth + hard-FN,C3C1,-0.014431471,-1.875706264,0.000126763,False,0.014897395,False
+Depth + tuned LightGBM,C3C5,-0.010475775,-1.047704267,0.000188667,True,0.002762431,False
+Hard-FN + tuned LightGBM,C1C5,-0.037538193,-2.188762619,-0.000129832,False,-0.010063141,False
+Rank blend,rank_blend_v3,0.017623309,2.128721619,0.001760227,True,0.012430939,False

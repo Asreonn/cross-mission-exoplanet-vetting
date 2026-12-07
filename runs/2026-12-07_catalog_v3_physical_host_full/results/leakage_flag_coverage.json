@@ -1,0 +1,44 @@
+[
+  {
+    "flag": "fp_flag_co",
+    "mission": "Kepler",
+    "n_present": 7585,
+    "n_raised": 1889,
+    "planet_rate_when_raised": 0.0
+  },
+  {
+    "flag": "fp_flag_co",
+    "mission": "K2",
+    "n_present": 0,
+    "n_raised": 0,
+    "planet_rate_when_raised": null
+  },
+  {
+    "flag": "fp_flag_co",
+    "mission": "TESS",
+    "n_present": 0,
+    "n_raised": 0,
+    "planet_rate_when_raised": null
+  },
+  {
+    "flag": "fp_flag_ss",
+    "mission": "Kepler",
+    "n_present": 7585,
+    "n_raised": 2224,
+    "planet_rate_when_raised": 0.006294964028776978
+  },
+  {
+    "flag": "fp_flag_ss",
+    "mission": "K2",
+    "n_present": 0,
+    "n_raised": 0,
+    "planet_rate_when_raised": null
+  },
+  {
+    "flag": "fp_flag_ss",
+    "mission": "TESS",
+    "n_present": 0,
+    "n_raised": 0,
+    "planet_rate_when_raised": null
+  }
+]

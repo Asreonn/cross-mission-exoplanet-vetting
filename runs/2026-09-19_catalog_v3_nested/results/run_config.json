@@ -1,0 +1,15 @@
+{
+  "run": "2026-09-19_catalog_v3_nested",
+  "status": "NESTED_STACKING_LOCKED_EVAL",
+  "recipe": {
+    "agent_stacking": "nested inner-OOF on outer-train; refit for outer-test",
+    "branch_a": "mean(lgbm31,xgb,cat,et) on nested 110",
+    "branch_b": "LightGBM on nested 115 with hard-FN x5 from inner GKFold(3)",
+    "score": "0.5*rank(A)+0.5*rank(B)"
+  },
+  "seeds": [
+    42
+  ],
+  "folds": "GroupKFold(5) on host_star_id",
+  "n_rows": 10976
+}

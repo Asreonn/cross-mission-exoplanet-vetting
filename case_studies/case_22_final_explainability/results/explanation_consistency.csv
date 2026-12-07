@@ -1,0 +1,5 @@
+confusion_class,feature,mean,median,p90,n
+FN,agent_8_false_positive_oof_veto_risk,0.011445384325407959,0.0,0.0,87
+FP,agent_8_false_positive_oof_veto_risk,0.005488397540888843,0.0,0.0,351
+TN,agent_8_false_positive_oof_veto_risk,0.1952713509842028,0.0,0.991994120048055,6033
+TP,agent_8_false_positive_oof_veto_risk,0.003247593238758314,0.0,0.0,4505

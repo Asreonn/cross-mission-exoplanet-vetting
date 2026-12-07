@@ -1,0 +1,22 @@
+{
+  "selected_agents": [
+    "agent_1_orbital_periodicity",
+    "agent_2_transit_photometry",
+    "agent_3_host_star",
+    "agent_4_planet_plausibility",
+    "agent_5_contamination",
+    "agent_6_multi_system",
+    "agent_7_signal_quality",
+    "agent_8_false_positive"
+  ],
+  "grid": "paper",
+  "folds": 5,
+  "max_combinations": 40,
+  "seeds": [
+    42,
+    123,
+    2026
+  ],
+  "optimize_metric": "roc_auc",
+  "source": "selected Pipeline 2 architecture families"
+}

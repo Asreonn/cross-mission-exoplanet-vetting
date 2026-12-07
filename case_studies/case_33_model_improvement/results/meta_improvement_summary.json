@@ -1,0 +1,32 @@
+{
+  "n_seeds": 5,
+  "n_rows": 10976,
+  "n_features": 146,
+  "incumbent": {
+    "roc_auc": 0.99358,
+    "roc_auc_std": 5e-05,
+    "r99": 0.8185,
+    "r99_std": 0.0108
+  },
+  "seed_noise": {
+    "roc_auc": 7e-05,
+    "r99": 0.0108
+  },
+  "best_auc_variant": "deeper trees",
+  "best_auc": 0.99413,
+  "best_r99_variant": "row subsampling",
+  "best_r99": 0.8338,
+  "auc_winners": [
+    "deeper trees",
+    "slower + more rounds",
+    "stronger regularisation",
+    "row subsampling",
+    "histgb equivalent"
+  ],
+  "r99_winners": [
+    "deeper trees",
+    "row subsampling",
+    "histgb equivalent"
+  ],
+  "incumbent_should_be_replaced": true
+}

@@ -1,0 +1,17 @@
+meta_model,agent,importance
+logistic_meta,agent_1_orbital_periodicity,2.0646513712559695
+logistic_meta,agent_2_transit_photometry,1.2582111558208895
+logistic_meta,agent_3_host_star,2.0545164826648703
+logistic_meta,agent_4_planet_plausibility,2.4138974053518774
+logistic_meta,agent_5_contamination,0.05092226342293116
+logistic_meta,agent_6_multi_system,2.3667721809977023
+logistic_meta,agent_7_signal_quality,0.8893248622378306
+logistic_meta,agent_8_false_positive,6.447796320718868
+lightgbm_meta,agent_1_orbital_periodicity,911.0
+lightgbm_meta,agent_2_transit_photometry,909.0
+lightgbm_meta,agent_3_host_star,1187.0
+lightgbm_meta,agent_4_planet_plausibility,1098.0
+lightgbm_meta,agent_5_contamination,985.0
+lightgbm_meta,agent_6_multi_system,816.0
+lightgbm_meta,agent_7_signal_quality,837.0
+lightgbm_meta,agent_8_false_positive,757.0

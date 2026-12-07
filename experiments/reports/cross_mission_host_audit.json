@@ -1,0 +1,365 @@
+{
+  "radius_arcsec": 3.0,
+  "n_hosts_by_mission": {
+    "K2": 1559,
+    "Kepler": 8214,
+    "TESS": 7408
+  },
+  "n_cross_mission_coord_pairs": 259,
+  "n_k2_tess_tic_id_matches": 155,
+  "n_coord_pairs_both_in_phase2": 199,
+  "n_tic_pairs_both_in_phase2": 106,
+  "n_hosts_in_any_coord_pair": 517,
+  "matches_head": [
+    {
+      "mission_a": "K2",
+      "id_a": "210363145",
+      "mission_b": "TESS",
+      "id_b": "435339847",
+      "sep_arcsec": 0.0
+    },
+    {
+      "mission_a": "K2",
+      "id_a": "206103150",
+      "mission_b": "TESS",
+      "id_b": "102264230",
+      "sep_arcsec": 0.0
+    },
+    {
+      "mission_a": "K2",
+      "id_a": "211418729",
+      "mission_b": "TESS",
+      "id_b": "366576758",
+      "sep_arcsec": 0.0
+    },
+    {
+      "mission_a": "K2",
+      "id_a": "247418783",
+      "mission_b": "TESS",
+      "id_b": "27039476",
+      "sep_arcsec": 0.0
+    },
+    {
+      "mission_a": "K2",
+      "id_a": "204129699",
+      "mission_b": "TESS",
+      "id_b": "50171060",
+      "sep_arcsec": 0.00033002039071821276
+    },
+    {
+      "mission_a": "K2",
+      "id_a": "247047370",
+      "mission_b": "TESS",
+      "id_b": "68893269",
+      "sep_arcsec": 0.0003420506193802258
+    },
+    {
+      "mission_a": "K2",
+      "id_a": "210558622",
+      "mission_b": "TESS",
+      "id_b": "243014114",
+      "sep_arcsec": 0.00034544664822688635
+    },
+    {
+      "mission_a": "K2",
+      "id_a": "210550063",
+      "mission_b": "TESS",
+      "id_b": "243030574",
+      "sep_arcsec": 0.00034567652341819323
+    },
+    {
+      "mission_a": "K2",
+      "id_a": "248874928",
+      "mission_b": "TESS",
+      "id_b": "149496868",
+      "sep_arcsec": 0.0003514180545630001
+    },
+    {
+      "mission_a": "K2",
+      "id_a": "211319617",
+      "mission_b": "TESS",
+      "id_b": "366411016",
+      "sep_arcsec": 0.0003542584700002162
+    },
+    {
+      "mission_a": "K2",
+      "id_a": "201528828",
+      "mission_b": "TESS",
+      "id_b": "149969625",
+      "sep_arcsec": 0.000359948580680388
+    },
+    {
+      "mission_a": "K2",
+      "id_a": "201498078",
+      "mission_b": "TESS",
+      "id_b": "281731203",
+      "sep_arcsec": 0.0003599866566632629
+    },
+    {
+      "mission_a": "K2",
+      "id_a": "211351816",
+      "mission_b": "TESS",
+      "id_b": "366568760",
+      "sep_arcsec": 0.00035999999798844216
+    },
+    {
+      "mission_a": "K2",
+      "id_a": "211359660",
+      "mission_b": "TESS",
+      "id_b": "366631954",
+      "sep_arcsec": 0.00035999999798844216
+    },
+    {
+      "mission_a": "K2",
+      "id_a": "201683540",
+      "mission_b": "TESS",
+      "id_b": "301624989",
+      "sep_arcsec": 0.00035999999941969176
+    },
+    {
+      "mission_a": "K2",
+      "id_a": "212204403",
+      "mission_b": "TESS",
+      "id_b": "117275513",
+      "sep_arcsec": 0.00048687162977715896
+    },
+    {
+      "mission_a": "K2",
+      "id_a": "212300977",
+      "mission_b": "TESS",
+      "id_b": "294301883",
+      "sep_arcsec": 0.0004974701135837041
+    },
+    {
+      "mission_a": "K2",
+      "id_a": "245950175",
+      "mission_b": "TESS",
+      "id_b": "4610830",
+      "sep_arcsec": 0.000504587091995893
+    },
+    {
+      "mission_a": "K2",
+      "id_a": "212779563",
+      "mission_b": "TESS",
+      "id_b": "187278212",
+      "sep_arcsec": 0.0005076590214671652
+    },
+    {
+      "mission_a": "K2",
+      "id_a": "248480671",
+      "mission_b": "TESS",
+      "id_b": "277833995",
+      "sep_arcsec": 0.0005088719543966315
+    },
+    {
+      "mission_a": "K2",
+      "id_a": "212099230",
+      "mission_b": "TESS",
+      "id_b": "178266267",
+      "sep_arcsec": 0.0006675451769347549
+    },
+    {
+      "mission_a": "K2",
+      "id_a": "211442297",
+      "mission_b": "TESS",
+      "id_b": "7020254",
+      "sep_arcsec": 0.0007035213483954496
+    },
+    {
+      "mission_a": "K2",
+      "id_a": "220192485",
+      "mission_b": "TESS",
+      "id_b": "248387177",
+      "sep_arcsec": 0.000719990778297114
+    },
+    {
+      "mission_a": "K2",
+      "id_a": "211089792",
+      "mission_b": "TESS",
+      "id_b": "56399553",
+      "sep_arcsec": 0.0007199999959768843
+    },
+    {
+      "mission_a": "K2",
+      "id_a": "228732031",
+      "mission_b": "TESS",
+      "id_b": "176868951",
+      "sep_arcsec": 0.0007200000017018827
+    },
+    {
+      "mission_a": "K2",
+      "id_a": "249223471",
+      "mission_b": "TESS",
+      "id_b": "292202337",
+      "sep_arcsec": 0.0007435239927207693
+    },
+    {
+      "mission_a": "K2",
+      "id_a": "210957318",
+      "mission_b": "TESS",
+      "id_b": "26017005",
+      "sep_arcsec": 0.0007572062455779992
+    },
+    {
+      "mission_a": "K2",
+      "id_a": "210797580",
+      "mission_b": "TESS",
+      "id_b": "456945304",
+      "sep_arcsec": 0.0007670294179832712
+    },
+    {
+      "mission_a": "K2",
+      "id_a": "218621322",
+      "mission_b": "TESS",
+      "id_b": "377240984",
+      "sep_arcsec": 0.000771997095577346
+    },
+    {
+      "mission_a": "K2",
+      "id_a": "211399359",
+      "mission_b": "TESS",
+      "id_b": "366622912",
+      "sep_arcsec": 0.0007917892805659473
+    },
+    {
+      "mission_a": "K2",
+      "id_a": "228707509",
+      "mission_b": "TESS",
+      "id_b": "98753307",
+      "sep_arcsec": 0.0008020562044490315
+    },
+    {
+      "mission_a": "K2",
+      "id_a": "211311380",
+      "mission_b": "TESS",
+      "id_b": "366443426",
+      "sep_arcsec": 0.0008025145815732285
+    },
+    {
+      "mission_a": "K2",
+      "id_a": "246199087",
+      "mission_b": "TESS",
+      "id_b": "278892590",
+      "sep_arcsec": 0.0008043621017127204
+    },
+    {
+      "mission_a": "K2",
+      "id_a": "208833261",
+      "mission_b": "TESS",
+      "id_b": "238586172",
+      "sep_arcsec": 0.000980247680266378
+    },
+    {
+      "mission_a": "K2",
+      "id_a": "210754505",
+      "mission_b": "TESS",
+      "id_b": "17150865",
+      "sep_arcsec": 0.0009903792529176321
+    },
+    {
+      "mission_a": "K2",
+      "id_a": "201862715",
+      "mission_b": "TESS",
+      "id_b": "380619414",
+      "sep_arcsec": 0.001014902025173609
+    },
+    {
+      "mission_a": "K2",
+      "id_a": "248472140",
+      "mission_b": "TESS",
+      "id_b": "374200604",
+      "sep_arcsec": 0.0010178455463978587
+    },
+    {
+      "mission_a": "K2",
+      "id_a": "246471491",
+      "mission_b": "TESS",
+      "id_b": "262715204",
+      "sep_arcsec": 0.001018102561011082
+    },
+    {
+      "mission_a": "K2",
+      "id_a": "247098361",
+      "mission_b": "TESS",
+      "id_b": "68577662",
+      "sep_arcsec": 0.0010232628412127384
+    },
+    {
+      "mission_a": "K2",
+      "id_a": "205904628",
+      "mission_b": "TESS",
+      "id_b": "69747919",
+      "sep_arcsec": 0.0010270732217831828
+    },
+    {
+      "mission_a": "K2",
+      "id_a": "201505350",
+      "mission_b": "TESS",
+      "id_b": "281885301",
+      "sep_arcsec": 0.0010799401393653063
+    },
+    {
+      "mission_a": "K2",
+      "id_a": "246876040",
+      "mission_b": "TESS",
+      "id_b": "436575927",
+      "sep_arcsec": 0.0010799999996903248
+    },
+    {
+      "mission_a": "K2",
+      "id_a": "218131080",
+      "mission_b": "TESS",
+      "id_b": "11270200",
+      "sep_arcsec": 0.0010799999996903248
+    },
+    {
+      "mission_a": "K2",
+      "id_a": "210897587",
+      "mission_b": "TESS",
+      "id_b": "17307715",
+      "sep_arcsec": 0.0010799999996903248
+    },
+    {
+      "mission_a": "K2",
+      "id_a": "206061524",
+      "mission_b": "TESS",
+      "id_b": "188500604",
+      "sep_arcsec": 0.0010799999996903248
+    },
+    {
+      "mission_a": "K2",
+      "id_a": "216231580",
+      "mission_b": "TESS",
+      "id_b": "128168083",
+      "sep_arcsec": 0.0010799999996903248
+    },
+    {
+      "mission_a": "K2",
+      "id_a": "245944983",
+      "mission_b": "TESS",
+      "id_b": "8995204",
+      "sep_arcsec": 0.0010799999996903248
+    },
+    {
+      "mission_a": "K2",
+      "id_a": "246851721",
+      "mission_b": "TESS",
+      "id_b": "411839167",
+      "sep_arcsec": 0.0010974295823384655
+    },
+    {
+      "mission_a": "K2",
+      "id_a": "210402237",
+      "mission_b": "TESS",
+      "id_b": "435339558",
+      "sep_arcsec": 0.001110070948406827
+    },
+    {
+      "mission_a": "K2",
+      "id_a": "220709978",
+      "mission_b": "TESS",
+      "id_b": "257774438",
+      "sep_arcsec": 0.0011169598271556132
+    }
+  ]
+}

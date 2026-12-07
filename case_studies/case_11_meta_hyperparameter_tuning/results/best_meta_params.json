@@ -1,0 +1,83 @@
+{
+  "dataset": "<project>/case_studies/case_10_selected_agent_hyperparameter_tuning/results/tuned_agent_oof_predictions.csv",
+  "grid": "paper",
+  "folds": 5,
+  "max_combinations": 40,
+  "seeds": [
+    42,
+    123,
+    2026
+  ],
+  "feature_sets": [
+    "no5",
+    "all",
+    "no5_derived",
+    "all_derived"
+  ],
+  "optimize_metric": "f1",
+  "overall_best": {
+    "model": "lightgbm_meta",
+    "feature_set": "all",
+    "split_strategy": "GroupKFold",
+    "grid": "paper",
+    "seeds_json": "[42, 123, 2026]",
+    "n_seeds": 3,
+    "elapsed_seconds": 24.744,
+    "params_json": "{\"colsample_bytree\": 0.8, \"learning_rate\": 0.015, \"max_depth\": 5, \"min_child_samples\": 10, \"n_estimators\": 1000, \"num_leaves\": 15, \"reg_alpha\": 0.05, \"reg_lambda\": 0.1, \"subsample\": 1.0}",
+    "threshold": 0.5457294678,
+    "accuracy": 0.9308798043,
+    "precision": 0.8838970217,
+    "recall": 0.9413978495,
+    "f1": 0.9117417339,
+    "roc_auc": 0.977232388,
+    "avg_precision": 0.9573320144,
+    "brier": 0.0540373254,
+    "tn": 5629,
+    "fp": 460,
+    "fn": 218,
+    "tp": 3502,
+    "seed_mean_f1": 0.9114524181,
+    "seed_std_f1": 0.0003075664,
+    "seed_mean_roc_auc": 0.9771959954,
+    "seed_std_roc_auc": 3.28192e-05
+  },
+  "best_by_model": {
+    "extra_trees_meta": {
+      "feature_set": "all",
+      "params": {
+        "max_depth": null,
+        "max_features": "log2",
+        "min_samples_leaf": 2,
+        "n_estimators": 500
+      },
+      "metrics": {
+        "roc_auc": 0.9783554470691904,
+        "f1": 0.9100695811999475,
+        "precision": 0.8894021041827046,
+        "recall": 0.9317204301075269,
+        "threshold": 0.5376330389948872
+      }
+    },
+    "lightgbm_meta": {
+      "feature_set": "all",
+      "params": {
+        "colsample_bytree": 0.8,
+        "learning_rate": 0.015,
+        "max_depth": 5,
+        "min_child_samples": 10,
+        "n_estimators": 1000,
+        "num_leaves": 15,
+        "reg_alpha": 0.05,
+        "reg_lambda": 0.1,
+        "subsample": 1.0
+      },
+      "metrics": {
+        "roc_auc": 0.9772323880362436,
+        "f1": 0.9117417339234575,
+        "precision": 0.883897021706209,
+        "recall": 0.9413978494623656,
+        "threshold": 0.5457294677502006
+      }
+    }
+  }
+}

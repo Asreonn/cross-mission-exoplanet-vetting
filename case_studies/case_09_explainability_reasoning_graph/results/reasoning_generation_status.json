@@ -1,0 +1,8 @@
+{
+  "schema": "<project>/case_studies/case_09_explainability_reasoning_graph/results/reasoning_graph_schema.json",
+  "rules": "<project>/case_studies/case_09_explainability_reasoning_graph/results/reasoning_rules.md",
+  "sample_scores_found": true,
+  "runtime_label_access": false,
+  "score_source": "<project>/case_studies/case_03_meta_ensemble/results/base_agent_test_scores.csv",
+  "sample_explanations": "<project>/case_studies/case_09_explainability_reasoning_graph/results/sample_explanations.csv"
+}

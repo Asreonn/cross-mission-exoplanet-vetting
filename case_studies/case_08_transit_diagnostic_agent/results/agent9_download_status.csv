@@ -1,0 +1,25 @@
+row_index,status,error,path
+8063,error,ValueError: no lightcurve search result,
+8592,ok,,<project>/raw_data/light_curves/agent9/views/row_008592_TESS_300038935.npz
+8593,ok,,<project>/raw_data/light_curves/agent9/views/row_008593_TESS_290131778.npz
+8790,ok,,<project>/raw_data/light_curves/agent9/views/row_008790_TESS_420112589.npz
+8791,ok,,<project>/raw_data/light_curves/agent9/views/row_008791_TESS_198390247.npz
+8792,ok,,<project>/raw_data/light_curves/agent9/views/row_008792_TESS_198390247.npz
+8793,ok,,<project>/raw_data/light_curves/agent9/views/row_008793_TESS_199376584.npz
+8949,ok,,<project>/raw_data/light_curves/agent9/views/row_008949_TESS_179317684.npz
+8950,ok,,<project>/raw_data/light_curves/agent9/views/row_008950_TESS_317597583.npz
+8951,ok,,<project>/raw_data/light_curves/agent9/views/row_008951_TESS_51024887.npz
+8952,ok,,<project>/raw_data/light_curves/agent9/views/row_008952_TESS_165551882.npz
+8953,ok,,<project>/raw_data/light_curves/agent9/views/row_008953_TESS_201186294.npz
+9043,ok,,<project>/raw_data/light_curves/agent9/views/row_009043_TESS_287080092.npz
+9044,ok,,<project>/raw_data/light_curves/agent9/views/row_009044_TESS_289580577.npz
+9045,ok,,<project>/raw_data/light_curves/agent9/views/row_009045_TESS_367858035.npz
+9046,ok,,<project>/raw_data/light_curves/agent9/views/row_009046_TESS_408636441.npz
+9047,ok,,<project>/raw_data/light_curves/agent9/views/row_009047_TESS_272086159.npz
+9048,ok,,<project>/raw_data/light_curves/agent9/views/row_009048_TESS_420112587.npz
+9049,ok,,<project>/raw_data/light_curves/agent9/views/row_009049_TESS_67666096.npz
+9050,ok,,<project>/raw_data/light_curves/agent9/views/row_009050_TESS_8767448.npz
+9051,ok,,<project>/raw_data/light_curves/agent9/views/row_009051_TESS_137906197.npz
+9052,ok,,<project>/raw_data/light_curves/agent9/views/row_009052_TESS_262530407.npz
+9053,ok,,<project>/raw_data/light_curves/agent9/views/row_009053_TESS_457138169.npz
+10113,ok,,<project>/raw_data/light_curves/agent9/views/row_010113_TESS_356868487.npz

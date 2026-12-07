@@ -1,0 +1,7 @@
+system,year,tier,input,mission,metric,value,uncertainty,population,source
+ExoMiner,2022,light_curve,Light curves + diagnostics,Kepler,recall_at_p99,0.936,,Kepler DR25 TCE test set,"Valizadegan et al. 2022, ApJ 926, 120 (arXiv:2111.10009)"
+WATSON-Net,2025,light_curve,Light curves (CNN),Kepler,recall_at_p99,0.903,0.053,"Kepler Q1-Q17 DR25, 10-fold CV test sets","WATSON-Net, arXiv:2511.08768"
+Best pre-ExoMiner classifier,2022,light_curve,Light curves,Kepler,recall_at_p99,0.763,,as reported by Valizadegan et al. 2022 for comparison,"Valizadegan et al. 2022, ApJ 926, 120"
+Instrument-agnostic prioritization (LGBM),2026,catalog,6 catalog features,Kepler+TESS,roc_auc,0.92,0.01,joint Kepler+TESS training and test,arXiv:2606.07769
+Instrument-agnostic prioritization (cross-mission),2026,catalog,6 catalog features,Kepler->TESS,roc_auc,0.8,,"train on Kepler, test on TESS",arXiv:2606.07769
+Kepler-trained RF for TESS validation,2025,catalog,11 catalog + stellar features,Kepler,f1,0.846,,Kepler test set (accuracy 0.839),arXiv:2512.00967

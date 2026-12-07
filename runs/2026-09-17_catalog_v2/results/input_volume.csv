@@ -1,0 +1,9 @@
+evidence_class,source,n_units,unit,total_bytes,bytes_per_unit
+catalog,kepler.csv,9709,object,11729879,1208.1449170872386
+catalog,k2.csv,8425,object,897414,106.5179821958457
+catalog,tess.csv,7792,object,4382812,562.4758726899383
+light_curve_pixel,raw_data/light_curves,746,product file,1509608256,2023603.560321716
+light_curve_pixel,raw_data/k2_lightcurves,0,product file,0,0.0
+catalog,ALL,25926,object,17010105,656.1021754223559
+light_curve_pixel,ALL,629,target,1509608256,2400013.1255961843
+ratio,light_curve_pixel / catalog,0,x,0,3657.9868433620295

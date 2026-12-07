@@ -1,0 +1,16 @@
+{
+  "n_seeds": 5,
+  "baseline_r99": 0.5275,
+  "baseline_r99_std": 0.0857,
+  "seed_noise_sd": 0.0857,
+  "best_r99_variant": "lightgbm tuned",
+  "best_r99_mean": 0.634,
+  "best_auc_variant": "lightgbm tuned",
+  "best_auc_mean": 0.99869,
+  "any_variant_beats_noise": true,
+  "winners": [
+    "lightgbm tuned",
+    "lightgbm + scale_pos_weight"
+  ],
+  "still_below_exominer": true
+}

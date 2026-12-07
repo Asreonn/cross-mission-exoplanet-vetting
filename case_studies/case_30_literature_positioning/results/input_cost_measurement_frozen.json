@@ -1,0 +1,23 @@
+{
+  "_comment": [
+    "FROZEN MEASUREMENT: this file is maintained by hand and is not overwritten by any script.",
+    "Source: the full run of 2026-07-19, when the complete light-curve archive downloaded for",
+    "A9/A10 was present under raw_data/light_curves.",
+    "Most of that archive was later deleted to free disk space (by 2026-08-17 only 174 targets,",
+    "1.5 GB, remained), so the measurement cannot be reproduced from a local checkout.",
+    "The '~2,250x smaller input' figure rests on this record; the number computed from the",
+    "partial archive (3,125x, 174 targets) is NOT used.",
+    "To re-measure, download the complete archive with",
+    "pipeline_2/scripts/download_mast_missing_products.py"
+  ],
+  "measured_on": "2026-07-19",
+  "available": true,
+  "light_curve_bytes_total": 51409877044,
+  "light_curve_files": 118343,
+  "light_curve_targets": 8177,
+  "light_curve_bytes_per_target": 6287131.8,
+  "catalog_bytes_per_object": 2789.8,
+  "model_input_bytes_per_object": 275.5,
+  "ratio_vs_raw_catalog": 2254.0,
+  "ratio_vs_model_input": 22821.0
+}

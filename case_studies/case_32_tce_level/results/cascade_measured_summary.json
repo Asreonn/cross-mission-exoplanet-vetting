@@ -1,0 +1,35 @@
+{
+  "n_tces": 32618,
+  "n_cheap_features": 35,
+  "n_expensive_features": 8,
+  "expensive_features": [
+    "tce_dikco_msky",
+    "tce_dikco_msky_err",
+    "tce_dicco_msky",
+    "tce_dicco_msky_err",
+    "tce_cap_stat",
+    "tce_hap_stat",
+    "tce_dikco_msky_sig",
+    "tce_dicco_msky_sig"
+  ],
+  "roc_auc_cheap_only": 0.9953,
+  "roc_auc_full_coverage": 0.9982,
+  "r99_cheap_only": 0.4052,
+  "r99_full_coverage": 0.5889,
+  "cascade_at_10pct": {
+    "r99": 0.5889,
+    "r99_ci": [
+      0.3876,
+      0.759
+    ],
+    "n_pixel_fetches": 3262,
+    "pct_of_full_recovered": 100.0,
+    "pixel_saving": 10.0
+  },
+  "knee_95pct_of_full": {
+    "pixel_coverage": 0.1,
+    "r99": 0.5889,
+    "pixel_saving": 10.0
+  },
+  "is_measured_not_oracle": true
+}

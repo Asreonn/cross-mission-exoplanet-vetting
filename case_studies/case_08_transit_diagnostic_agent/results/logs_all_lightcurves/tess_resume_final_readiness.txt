@@ -1,0 +1,10 @@
+source_mission  rows_total  rows_with_raw_lightcurve  raw_coverage_pct  rows_with_agent9_view  view_coverage_pct  unique_hosts_total  unique_hosts_with_raw_lightcurve
+            K2         829                       674            81.303                    824             99.397                 664                               542
+        Kepler        7585                      7576            99.881                   7585            100.000                6639                              6632
+          TESS        2562                         0             0.000                   2539             99.102                2433                                 0
+phase3_rows: 10976
+raw_kepler_hosts: 6632
+raw_k2_hosts: 1321
+raw_tess_hosts: 0
+agent9_view_rows: 10948
+report: <project>/raw_data/light_curves/lightcurve_readiness_report.md

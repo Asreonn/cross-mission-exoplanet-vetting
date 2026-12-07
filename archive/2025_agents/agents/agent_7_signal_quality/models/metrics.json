@@ -1,0 +1,47 @@
+{
+  "agent_name": "agent_7_signal_quality",
+  "display_name": "Sinyal Kalitesi Uzman\u0131",
+  "accuracy": 0.6870540265035678,
+  "precision": 0.703125,
+  "recall": 0.3024193548387097,
+  "f1_score": 0.42293233082706766,
+  "roc_auc": 0.7955902281194273,
+  "avg_precision": 0.6589682707583272,
+  "cv_mean": 0.7619625991772426,
+  "cv_std": 0.005039845985970279,
+  "confusion_matrix": [
+    [
+      1123,
+      95
+    ],
+    [
+      519,
+      225
+    ]
+  ],
+  "n_train_samples": 7847,
+  "n_test_samples": 1962,
+  "n_features": 3,
+  "train_time_seconds": 2.2371225357055664,
+  "training_date": "2025-10-14T23:10:04.934380",
+  "hyperparameters": {
+    "boosting_type": "gbdt",
+    "n_estimators": 2000,
+    "learning_rate": 0.01,
+    "max_depth": 12,
+    "num_leaves": 100,
+    "min_child_samples": 15,
+    "min_child_weight": 0.001,
+    "min_split_gain": 0.01,
+    "subsample": 0.85,
+    "subsample_freq": 1,
+    "colsample_bytree": 0.85,
+    "reg_alpha": 0.1,
+    "reg_lambda": 0.1,
+    "scale_pos_weight": 1.64,
+    "is_unbalance": false,
+    "n_jobs": -1,
+    "random_state": 42,
+    "verbose": -1
+  }
+}

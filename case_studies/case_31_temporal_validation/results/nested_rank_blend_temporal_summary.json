@@ -1,0 +1,28 @@
+{
+  "seed": 42,
+  "n_labeled_training": 10976,
+  "n_snapshot_candidates_scored": 4679,
+  "adjudicated": {
+    "n": 98,
+    "planets": 54,
+    "false_positives": 44,
+    "roc_auc": 0.9053030303030303,
+    "roc_auc_ci_row_bootstrap": [
+      0.8427192419521,
+      0.9557781623287613
+    ],
+    "average_precision": 0.9219329435009124
+  },
+  "adjudicated_new_tic": {
+    "n": 97,
+    "planets": 53,
+    "false_positives": 44,
+    "roc_auc": 0.9082332761578045,
+    "roc_auc_ci_row_bootstrap": [
+      0.8448710571184995,
+      0.9579106756338899
+    ],
+    "average_precision": 0.923575492727236
+  },
+  "interpretation": "Single-seed temporal transfer check on a selectively adjudicated subset. Scores are ranked within the entire frozen PC batch before attaching later verdicts. The new-TIC subset excludes TESS catalog overlaps with training. Cross-mission physical-host separation was not tested for this subset."
+}

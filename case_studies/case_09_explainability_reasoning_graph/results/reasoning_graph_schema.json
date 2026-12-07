@@ -1,0 +1,19 @@
+{
+  "record_type": "candidate_reasoning_graph",
+  "runtime_label_access": false,
+  "fields": {
+    "candidate_id": "Candidate or host identifier.",
+    "final_probability": "Calibrated final planet probability from the meta layer.",
+    "decision_band": "Human-readable confidence band.",
+    "evidence": [
+      {
+        "agent": "Expert agent name.",
+        "score": "Calibrated score produced by that agent.",
+        "bucket": "strong_support, weak_support, uncertain, weak_concern, or strong_concern.",
+        "message": "Scientific explanation text for the score."
+      }
+    ],
+    "top_supporting_evidence": "Highest positive evidence entries.",
+    "top_concerns": "Lowest score evidence entries."
+  }
+}

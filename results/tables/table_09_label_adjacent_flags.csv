@@ -1,0 +1,17 @@
+scope,architecture,arm,n_features,roc_auc,recall_at_p99
+ALL,flat_baseline,without_flags,40,0.977206,0.442383
+Kepler,flat_baseline,without_flags,40,0.983631,0.411143
+K2,flat_baseline,without_flags,40,0.996218,0.963093
+TESS,flat_baseline,without_flags,40,0.930623,0.164167
+ALL,flat_baseline,with_flags,44,0.990252,0.735705
+Kepler,flat_baseline,with_flags,44,0.996814,0.918063
+K2,flat_baseline,with_flags,44,0.995051,0.957821
+TESS,flat_baseline,with_flags,44,0.932819,0.170481
+ALL,agent_stack,without_flags,110,0.980343,0.483413
+Kepler,agent_stack,without_flags,110,0.986142,0.482520
+K2,agent_stack,without_flags,110,0.997448,0.975395
+TESS,agent_stack,without_flags,110,0.938816,0.194949
+ALL,agent_stack,with_flags,114,0.991584,0.763204
+Kepler,agent_stack,with_flags,114,0.997299,0.927895
+K2,agent_stack,with_flags,114,0.997786,0.975395
+TESS,agent_stack,with_flags,114,0.939849,0.247040

@@ -1,0 +1,241 @@
+================================================================================
+NASA EXOPLANET AGENTS - TRAINING SUMMARY
+================================================================================
+
+Training Date: 2025-10-14 23:10:10
+Total Training Time: 8.62 minutes
+Successfully Trained: 8/8 agents
+
+================================================================================
+HYPERPARAMETERS
+================================================================================
+
+  boosting_type: gbdt
+  n_estimators: 2000
+  learning_rate: 0.01
+  max_depth: 12
+  num_leaves: 100
+  min_child_samples: 15
+  min_child_weight: 0.001
+  min_split_gain: 0.01
+  subsample: 0.85
+  subsample_freq: 1
+  colsample_bytree: 0.85
+  reg_alpha: 0.1
+  reg_lambda: 0.1
+  scale_pos_weight: 1.64
+  is_unbalance: False
+  n_jobs: -1
+  random_state: 42
+
+================================================================================
+DATA STATISTICS
+================================================================================
+
+Total Dataset Size: 9,809 samples
+Target Distribution:
+  Confirmed Planets (1): 3,720 (37.9%)
+  False Positives (0): 6,089 (62.1%)
+
+Train/Test Split: 80% / 20%
+
+================================================================================
+AGENT PERFORMANCE METRICS
+================================================================================
+
+
+────────────────────────────────────────────────────────────────────────────────
+Agent: Yörüngesel Periyodiklik Uzmanı
+────────────────────────────────────────────────────────────────────────────────
+
+Features Used: 6
+Training Samples: 7,847
+Testing Samples: 1,962
+Training Time: 10.02 seconds
+
+Performance Metrics:
+  Accuracy:           0.7859
+  Precision:          0.6792
+  Recall:             0.8253
+  F1 Score:           0.7451
+  ROC AUC:            0.8748
+  Average Precision:  0.7701
+  CV AUC (mean±std):  0.8668 ± 0.0079
+
+Confusion Matrix:
+  [[TN= 928  FP= 290]
+   [FN= 130  TP= 614]]
+
+────────────────────────────────────────────────────────────────────────────────
+Agent: Geçiş Fotometri Uzmanı
+────────────────────────────────────────────────────────────────────────────────
+
+Features Used: 7
+Training Samples: 7,847
+Testing Samples: 1,962
+Training Time: 2.29 seconds
+
+Performance Metrics:
+  Accuracy:           0.7589
+  Precision:          0.8073
+  Recall:             0.4785
+  F1 Score:           0.6008
+  ROC AUC:            0.8772
+  Average Precision:  0.7864
+  CV AUC (mean±std):  0.8742 ± 0.0069
+
+Confusion Matrix:
+  [[TN=1133  FP=  85]
+   [FN= 388  TP= 356]]
+
+────────────────────────────────────────────────────────────────────────────────
+Agent: Ev Sahibi Yıldız Uzmanı
+────────────────────────────────────────────────────────────────────────────────
+
+Features Used: 9
+Training Samples: 7,847
+Testing Samples: 1,962
+Training Time: 11.45 seconds
+
+Performance Metrics:
+  Accuracy:           0.7717
+  Precision:          0.6693
+  Recall:             0.7863
+  F1 Score:           0.7231
+  ROC AUC:            0.8596
+  Average Precision:  0.7836
+  CV AUC (mean±std):  0.8492 ± 0.0017
+
+Confusion Matrix:
+  [[TN= 929  FP= 289]
+   [FN= 159  TP= 585]]
+
+────────────────────────────────────────────────────────────────────────────────
+Agent: Gezegen Olanaklılık Uzmanı
+────────────────────────────────────────────────────────────────────────────────
+
+Features Used: 3
+Training Samples: 7,847
+Testing Samples: 1,962
+Training Time: 4.51 seconds
+
+Performance Metrics:
+  Accuracy:           0.7808
+  Precision:          0.6733
+  Recall:             0.8199
+  F1 Score:           0.7394
+  ROC AUC:            0.8737
+  Average Precision:  0.7774
+  CV AUC (mean±std):  0.8662 ± 0.0059
+
+Confusion Matrix:
+  [[TN= 922  FP= 296]
+   [FN= 134  TP= 610]]
+
+────────────────────────────────────────────────────────────────────────────────
+Agent: Kirlenme Analisti
+────────────────────────────────────────────────────────────────────────────────
+
+Features Used: 9
+Training Samples: 7,847
+Testing Samples: 1,962
+Training Time: 23.00 seconds
+
+Performance Metrics:
+  Accuracy:           0.7125
+  Precision:          0.6030
+  Recall:             0.7083
+  F1 Score:           0.6514
+  ROC AUC:            0.7817
+  Average Precision:  0.7032
+  CV AUC (mean±std):  0.7589 ± 0.0082
+
+Confusion Matrix:
+  [[TN= 871  FP= 347]
+   [FN= 217  TP= 527]]
+
+────────────────────────────────────────────────────────────────────────────────
+Agent: Çoklu Sistem Uzmanı
+────────────────────────────────────────────────────────────────────────────────
+
+Features Used: 3
+Training Samples: 7,847
+Testing Samples: 1,962
+Training Time: 0.43 seconds
+
+Performance Metrics:
+  Accuracy:           0.6208
+  Precision:          0.0000
+  Recall:             0.0000
+  F1 Score:           0.0000
+  ROC AUC:            0.6570
+  Average Precision:  0.5466
+  CV AUC (mean±std):  0.6592 ± 0.0059
+
+Confusion Matrix:
+  [[TN=1218  FP=   0]
+   [FN= 744  TP=   0]]
+
+────────────────────────────────────────────────────────────────────────────────
+Agent: Sinyal Kalitesi Uzmanı
+────────────────────────────────────────────────────────────────────────────────
+
+Features Used: 3
+Training Samples: 7,847
+Testing Samples: 1,962
+Training Time: 2.24 seconds
+
+Performance Metrics:
+  Accuracy:           0.6871
+  Precision:          0.7031
+  Recall:             0.3024
+  F1 Score:           0.4229
+  ROC AUC:            0.7956
+  Average Precision:  0.6590
+  CV AUC (mean±std):  0.7620 ± 0.0050
+
+Confusion Matrix:
+  [[TN=1123  FP=  95]
+   [FN= 519  TP= 225]]
+
+────────────────────────────────────────────────────────────────────────────────
+Agent: Yanlış Pozitif Kontrolcüsü
+────────────────────────────────────────────────────────────────────────────────
+
+Features Used: 5
+Training Samples: 7,847
+Testing Samples: 1,962
+Training Time: 0.32 seconds
+
+Performance Metrics:
+  Accuracy:           0.6208
+  Precision:          0.0000
+  Recall:             0.0000
+  F1 Score:           0.0000
+  ROC AUC:            0.8033
+  Average Precision:  0.6099
+  CV AUC (mean±std):  0.8000 ± 0.0142
+
+Confusion Matrix:
+  [[TN=1218  FP=   0]
+   [FN= 744  TP=   0]]
+
+================================================================================
+MODEL FILES LOCATION
+================================================================================
+
+Each agent's outputs are saved in:
+  agents/agent_X_name/
+    ├── models/
+    │   ├── lightgbm_model.pkl
+    │   ├── metrics.json
+    │   └── feature_importance.csv
+    └── plots/
+        ├── confusion_matrix.png
+        ├── roc_curve.png
+        ├── precision_recall_curve.png
+        └── feature_importance.png
+
+================================================================================
+END OF SUMMARY
+================================================================================

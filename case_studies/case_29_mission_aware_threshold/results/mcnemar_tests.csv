@@ -1,0 +1,5 @@
+scope,mission_aware_only_correct,global_only_correct,p_value
+ALL,64,65,1.0
+Kepler,20,16,0.6177
+K2,2,2,1.0
+TESS,42,47,0.6718

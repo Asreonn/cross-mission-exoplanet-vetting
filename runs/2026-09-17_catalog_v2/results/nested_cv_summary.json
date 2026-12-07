@@ -1,0 +1,26 @@
+{
+  "canonical_threshold": 0.4624989890623761,
+  "threshold_rule": "median of the five inner-loop thresholds",
+  "model_votes": {
+    "lightgbm_meta": 5
+  },
+  "selection_stable": true,
+  "picks_by_fold": [
+    "lightgbm_meta",
+    "lightgbm_meta",
+    "lightgbm_meta",
+    "lightgbm_meta",
+    "lightgbm_meta"
+  ],
+  "outer_folds": 5,
+  "inner_folds": 3,
+  "n_bootstrap": 400,
+  "seed": 42,
+  "n_meta_features": 110,
+  "candidates": [
+    "logistic_meta",
+    "lightgbm_meta",
+    "extra_trees_meta"
+  ],
+  "dataset": "<project>/pipeline_2/results/meta_dataset_oof.csv"
+}

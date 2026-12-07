@@ -1,0 +1,215 @@
+{
+  "grid": "paper",
+  "folds": 5,
+  "max_combinations": 40,
+  "seeds": [
+    42,
+    123,
+    2026
+  ],
+  "optimize_metric": "roc_auc",
+  "agents": {
+    "agent_1_orbital_periodicity": {
+      "model": "catboost",
+      "params": {
+        "depth": 8,
+        "iterations": 800,
+        "l2_leaf_reg": 3,
+        "learning_rate": 0.03
+      },
+      "features": [
+        "period",
+        "period_error",
+        "duration",
+        "semi_major_axis",
+        "eccentricity",
+        "eccentricity_available"
+      ],
+      "low_signal": false,
+      "role": "decision_evidence",
+      "metrics": {
+        "roc_auc": 0.8837910819263363,
+        "f1": 0.7617804154302671,
+        "precision": 0.6820403825717322,
+        "recall": 0.8626344086021506,
+        "threshold": 0.4728530195285597
+      }
+    },
+    "agent_2_transit_photometry": {
+      "model": "catboost",
+      "params": {
+        "depth": 8,
+        "iterations": 500,
+        "l2_leaf_reg": 6,
+        "learning_rate": 0.015
+      },
+      "features": [
+        "depth",
+        "impact_parameter",
+        "rp_rs_ratio",
+        "a_rs_ratio",
+        "impact_parameter_available",
+        "rp_rs_ratio_available",
+        "a_rs_ratio_available"
+      ],
+      "low_signal": false,
+      "role": "decision_evidence",
+      "metrics": {
+        "roc_auc": 0.8859069854505833,
+        "f1": 0.7524860670964922,
+        "precision": 0.6339532314490886,
+        "recall": 0.9255376344086022,
+        "threshold": 0.4752176761659849
+      }
+    },
+    "agent_3_host_star": {
+      "model": "catboost",
+      "params": {
+        "depth": 8,
+        "iterations": 800,
+        "l2_leaf_reg": 3,
+        "learning_rate": 0.015
+      },
+      "features": [
+        "star_temp",
+        "star_radius",
+        "star_logg",
+        "star_mass",
+        "star_density",
+        "star_metallicity",
+        "star_mass_available",
+        "star_metallicity_available",
+        "star_density_available"
+      ],
+      "low_signal": false,
+      "role": "decision_evidence",
+      "metrics": {
+        "roc_auc": 0.8439634224946448,
+        "f1": 0.7198480531813866,
+        "precision": 0.6445578231292517,
+        "recall": 0.8150537634408602,
+        "threshold": 0.4685672173502147
+      }
+    },
+    "agent_4_planet_plausibility": {
+      "model": "catboost",
+      "params": {
+        "depth": 8,
+        "iterations": 800,
+        "l2_leaf_reg": 3,
+        "learning_rate": 0.015
+      },
+      "features": [
+        "planet_radius",
+        "equilibrium_temp",
+        "insolation_flux"
+      ],
+      "low_signal": false,
+      "role": "decision_evidence",
+      "metrics": {
+        "roc_auc": 0.8848873210460605,
+        "f1": 0.7721666278799162,
+        "precision": 0.6807550266721378,
+        "recall": 0.8919354838709678,
+        "threshold": 0.47404306008642233
+      }
+    },
+    "agent_5_contamination": {
+      "model": "catboost",
+      "params": {
+        "depth": 8,
+        "iterations": 500,
+        "l2_leaf_reg": 6,
+        "learning_rate": 0.015
+      },
+      "features": [
+        "g_magnitude",
+        "r_magnitude",
+        "j_magnitude",
+        "h_magnitude",
+        "k_magnitude",
+        "g_minus_r",
+        "j_minus_h",
+        "h_minus_k",
+        "distance"
+      ],
+      "low_signal": true,
+      "role": "decision_evidence",
+      "metrics": {
+        "roc_auc": 0.6743423492389766,
+        "f1": 0.5891259463179629,
+        "precision": 0.4331983805668016,
+        "recall": 0.9204301075268817,
+        "threshold": 0.36726743823072194
+      }
+    },
+    "agent_6_multi_system": {
+      "model": "random_forest",
+      "params": {
+        "max_depth": null,
+        "max_features": "sqrt",
+        "min_samples_leaf": 4,
+        "n_estimators": 1200
+      },
+      "features": [
+        "num_planets_in_system",
+        "ttv_flag",
+        "ttv_flag_available"
+      ],
+      "low_signal": false,
+      "role": "multiplicity_evidence",
+      "metrics": {
+        "roc_auc": 0.6563015538331947,
+        "f1": 0.5499297804715796,
+        "precision": 0.3792435518401468,
+        "recall": 1.0,
+        "threshold": 0.39830685837523366
+      }
+    },
+    "agent_7_signal_quality": {
+      "model": "catboost",
+      "params": {
+        "depth": 6,
+        "iterations": 800,
+        "l2_leaf_reg": 3,
+        "learning_rate": 0.015
+      },
+      "features": [
+        "snr",
+        "snr_available",
+        "period_error"
+      ],
+      "low_signal": false,
+      "role": "decision_evidence",
+      "metrics": {
+        "roc_auc": 0.8015354896985044,
+        "f1": 0.6896627971254837,
+        "precision": 0.5857276995305164,
+        "recall": 0.8384408602150538,
+        "threshold": 0.47027363106864467
+      }
+    },
+    "agent_8_false_positive": {
+      "model": "logistic_regression",
+      "params": {
+        "C": 0.25,
+        "penalty": "l2"
+      },
+      "features": [
+        "fp_flag_co",
+        "fp_flag_ss",
+        "fp_flag_co_available",
+        "fp_flag_ss_available"
+      ],
+      "low_signal": false,
+      "role": "false_positive_risk_evidence",
+      "metrics": {
+        "roc_auc": 0.7961887468500398,
+        "f1": 0.7316590864148704,
+        "precision": 0.5786675007819831,
+        "recall": 0.9946236559139785,
+        "threshold": 0.622171126272972
+      }
+    }
+  }
+}

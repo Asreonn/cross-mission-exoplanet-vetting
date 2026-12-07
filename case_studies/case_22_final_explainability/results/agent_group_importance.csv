@@ -1,0 +1,13 @@
+feature_group,importance_mean,top_feature,feature_count,surrogate_r2
+A7 signal quality,0.15233094742847003,agent_7_signal_quality_oof_probability,1,0.8555929222291371
+A4 plausibility,0.08591766399691121,agent_4_planet_plausibility_oof_probability,1,0.8555929222291371
+A8 false-positive,0.07000992014855263,agent_8_false_positive_oof_probability,4,0.8555929222291371
+A1 periodicity,0.05356376457372436,agent_1_orbital_periodicity_oof_probability,1,0.8555929222291371
+A3 host star,0.04889178287456693,agent_3_host_star_oof_probability,1,0.8555929222291371
+engineered physics,0.0185855800567285,stellar_density_duration_residual_abs,12,0.8555929222291371
+A5 contamination,0.013451746583104884,agent_5_contamination_oof_probability,1,0.8555929222291371
+A6 multi-system,0.010559069891288454,agent_6_multi_system_oof_centered_evidence,7,0.8555929222291371
+transit scalars,0.008239509653294452,log_snr,6,0.8555929222291371
+A2 photometry/fusion,0.007586850651905452,agent_2_transit_photometry_oof_probability,1,0.8555929222291371
+system context,0.004957324648578653,sys_mean_duration,9,0.8555929222291371
+stellar context,0.0009811121135770763,star_logg,1,0.8555929222291371

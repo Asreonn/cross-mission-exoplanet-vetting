@@ -1,0 +1,147 @@
+{
+  "architecture": "residual_multiview",
+  "view_transform": "signal",
+  "augmentation_enabled": true,
+  "cache_dataset": false,
+  "gpu_memory_limit_mb": 4096,
+  "final_epochs": 40,
+  "repeat_seeds": [
+    42
+  ],
+  "repeat_count": 1,
+  "n_downloaded": 10971,
+  "downloaded_unique_rows": 10971,
+  "total_phase3_rows": 10976,
+  "missing_training_rows": 5,
+  "missing_training_rows_path": "<project>/case_studies/case_08_transit_diagnostic_agent/results/agent9_missing_training_rows.csv",
+  "training_dataset_index_path": "<project>/case_studies/case_08_transit_diagnostic_agent/results/agent9_training_dataset_index.csv",
+  "discarded_view_artifacts": 16,
+  "discarded_view_artifacts_path": "<project>/case_studies/case_08_transit_diagnostic_agent/results/agent9_discarded_view_artifacts.csv",
+  "split_strategy": "GroupKFold",
+  "fold_metrics": [
+    {
+      "fold": 1,
+      "repeat_count": 1,
+      "roc_auc": 0.8533365625031978,
+      "avg_precision": 0.7699741296741351,
+      "accuracy": 0.705239179954442,
+      "precision": 0.5915208613728129,
+      "recall": 0.956474428726877,
+      "f1": 0.730977130977131
+    },
+    {
+      "fold": 2,
+      "repeat_count": 1,
+      "roc_auc": 0.8676438468363934,
+      "avg_precision": 0.8190929641061305,
+      "accuracy": 0.7105742935278031,
+      "precision": 0.5978037062457103,
+      "recall": 0.9467391304347826,
+      "f1": 0.7328565418594868
+    },
+    {
+      "fold": 3,
+      "repeat_count": 1,
+      "roc_auc": 0.8562223120653943,
+      "avg_precision": 0.7872020825969107,
+      "accuracy": 0.7060164083865087,
+      "precision": 0.5875512995896033,
+      "recall": 0.9533851276359601,
+      "f1": 0.7270418958950486
+    },
+    {
+      "fold": 4,
+      "repeat_count": 1,
+      "roc_auc": 0.8571145204726993,
+      "avg_precision": 0.7874073678394984,
+      "accuracy": 0.7835004557885141,
+      "precision": 0.7368421052631579,
+      "recall": 0.7720042417815483,
+      "f1": 0.7540134645261523
+    },
+    {
+      "fold": 5,
+      "repeat_count": 1,
+      "roc_auc": 0.8553887616732159,
+      "avg_precision": 0.7843032725669697,
+      "accuracy": 0.7748404740200547,
+      "precision": 0.7062937062937062,
+      "recall": 0.7794928335170893,
+      "f1": 0.7410901467505241
+    }
+  ],
+  "repeat_metrics": [
+    {
+      "fold": 1,
+      "seed": 42,
+      "roc_auc": 0.8533365625031978,
+      "avg_precision": 0.7699741296741351
+    },
+    {
+      "fold": 2,
+      "seed": 42,
+      "roc_auc": 0.8676438468363934,
+      "avg_precision": 0.8190929641061305
+    },
+    {
+      "fold": 3,
+      "seed": 42,
+      "roc_auc": 0.8562223120653943,
+      "avg_precision": 0.7872020825969107
+    },
+    {
+      "fold": 4,
+      "seed": 42,
+      "roc_auc": 0.8571145204726993,
+      "avg_precision": 0.7874073678394984
+    },
+    {
+      "fold": 5,
+      "seed": 42,
+      "roc_auc": 0.8553887616732159,
+      "avg_precision": 0.7843032725669697
+    }
+  ],
+  "oof_roc_auc": 0.8374996030904656,
+  "oof_avg_precision": 0.7645209822181342,
+  "oof_accuracy_at_0_5": 0.7360313553914867,
+  "oof_precision_at_0_5": 0.6324679386925243,
+  "oof_recall_at_0_5": 0.8810457516339869,
+  "oof_f1_at_0_5": 0.7363437727603788,
+  "best_oof_threshold_by_f1": {
+    "threshold": 0.507,
+    "accuracy": 0.7381277914501868,
+    "precision": 0.6353033884948779,
+    "recall": 0.8782135076252723,
+    "f1": 0.7372656607224508,
+    "predicted_positive": 6345
+  },
+  "threshold_sweep_path": "<project>/case_studies/case_08_transit_diagnostic_agent/results/agent9_threshold_sweep.csv",
+  "mission_oof_metrics": {
+    "K2": {
+      "n": 824,
+      "roc_auc": 0.8712592706937321,
+      "avg_precision": 0.9138367994382918,
+      "accuracy_at_0_5": 0.8203883495145631,
+      "f1_at_0_5": 0.8669064748201439
+    },
+    "Kepler": {
+      "n": 7585,
+      "roc_auc": 0.8392481156156123,
+      "avg_precision": 0.7060426099412407,
+      "accuracy_at_0_5": 0.7348714568226763,
+      "f1_at_0_5": 0.704047093451067
+    },
+    "TESS": {
+      "n": 2562,
+      "roc_auc": 0.8406024019283687,
+      "avg_precision": 0.8343954857892906,
+      "accuracy_at_0_5": 0.7123341139734582,
+      "f1_at_0_5": 0.7604809879753006
+    }
+  },
+  "pipeline_exported": true,
+  "pipeline_export_missing_rows": 5,
+  "pipeline_export_note": "Rows without CNN-ready light-curve views are exported with NaN Agent 9 evidence; Pipeline 2 fills missing numeric evidence with its configured missing-value sentinel.",
+  "pipeline_export_dir": "<project>/pipeline_2/agents/agent_9_transit_diagnostic/results"
+}

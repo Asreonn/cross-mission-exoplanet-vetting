@@ -1,0 +1,50 @@
+{
+  "agent_name": "agent_9_transit_diagnostic",
+  "runtime_agent": true,
+  "purpose": "Learn raw transit morphology evidence unavailable in catalog-only agents.",
+  "literature_basis": [
+    {
+      "method": "AstroNet-style folded light-curve CNN",
+      "adaptation": "Separate global and local phase-folded flux encoders."
+    },
+    {
+      "method": "TESS vetting CNN",
+      "adaptation": "Secondary-eclipse view for eclipsing-binary rejection."
+    },
+    {
+      "method": "ExoMiner-style diagnostic branches",
+      "adaptation": "Odd/even, centroid, and morphology scores exposed as expert evidence."
+    }
+  ],
+  "required_inputs": {
+    "candidate_id": "Stable candidate identifier.",
+    "global_phase": "1D global phase coordinates covering the full orbital period.",
+    "global_flux": "1D normalized global folded light-curve flux array.",
+    "local_phase": "1D local phase coordinates around the primary transit.",
+    "local_flux": "1D normalized local transit-window flux array.",
+    "secondary_flux": "Optional 1D local view around the strongest secondary-eclipse location.",
+    "odd_flux": "Optional 1D odd-transit folded flux array.",
+    "even_flux": "Optional 1D even-transit folded flux array.",
+    "centroid_x": "Optional 1D centroid x-shift array during transit.",
+    "centroid_y": "Optional 1D centroid y-shift array during transit.",
+    "diagnostic_scalars": "Optional non-label vetting scalars such as odd/even delta and centroid shift."
+  },
+  "outputs": {
+    "agent_9_transit_diagnostic_oof_probability": "OOF probability used for validation-time meta training.",
+    "agent_9_transit_diagnostic_full_probability": "Runtime-style probability produced by the final diagnostic model.",
+    "transit_morphology_score": "Probability that morphology is planet-like.",
+    "odd_even_consistency_score": "Consistency of odd/even transit depths.",
+    "secondary_eclipse_risk": "Risk score for binary-like secondary eclipse.",
+    "centroid_shift_risk": "Risk score for off-target source, when centroid exists.",
+    "diagnostic_embedding": "Dense vector consumed by the meta-reasoning layer."
+  },
+  "pipeline_prediction_files": {
+    "oof": "pipeline_2/agents/agent_9_transit_diagnostic/results/oof_predictions.csv",
+    "full": "pipeline_2/agents/agent_9_transit_diagnostic/results/full_model_predictions.csv"
+  },
+  "non_goals": [
+    "Do not use final disposition labels as runtime inputs.",
+    "Do not replace catalog expert agents.",
+    "Do not claim ExoMiner-level raw transit validation without real light-curve arrays."
+  ]
+}

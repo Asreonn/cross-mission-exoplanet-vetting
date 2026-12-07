@@ -1,0 +1,2 @@
+measured_on,available,light_curve_bytes_total,light_curve_files,light_curve_targets,light_curve_bytes_per_target,catalog_bytes_per_object,model_input_bytes_per_object,ratio_vs_raw_catalog,ratio_vs_model_input
+2026-07-19,True,51409877044,118343,8177,6287131.8,2789.8,275.5,2254.0,22821.0

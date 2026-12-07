@@ -1,0 +1,47 @@
+{
+  "agent_name": "agent_5_contamination",
+  "display_name": "Kirlenme Analisti",
+  "accuracy": 0.7125382262996942,
+  "precision": 0.602974828375286,
+  "recall": 0.7083333333333334,
+  "f1_score": 0.6514215080346106,
+  "roc_auc": 0.7817129261789997,
+  "avg_precision": 0.703245759389219,
+  "cv_mean": 0.758895769220688,
+  "cv_std": 0.008174920779441047,
+  "confusion_matrix": [
+    [
+      871,
+      347
+    ],
+    [
+      217,
+      527
+    ]
+  ],
+  "n_train_samples": 7847,
+  "n_test_samples": 1962,
+  "n_features": 9,
+  "train_time_seconds": 23.001083374023438,
+  "training_date": "2025-10-14T23:08:36.798354",
+  "hyperparameters": {
+    "boosting_type": "gbdt",
+    "n_estimators": 2000,
+    "learning_rate": 0.01,
+    "max_depth": 12,
+    "num_leaves": 100,
+    "min_child_samples": 15,
+    "min_child_weight": 0.001,
+    "min_split_gain": 0.01,
+    "subsample": 0.85,
+    "subsample_freq": 1,
+    "colsample_bytree": 0.85,
+    "reg_alpha": 0.1,
+    "reg_lambda": 0.1,
+    "scale_pos_weight": 1.64,
+    "is_unbalance": false,
+    "n_jobs": -1,
+    "random_state": 42,
+    "verbose": -1
+  }
+}

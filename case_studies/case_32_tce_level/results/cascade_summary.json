@@ -1,0 +1,16 @@
+{
+  "catalog_only_r99": 0.6756,
+  "p99_threshold": 0.998,
+  "n_planets_missed": 887,
+  "n_blocking_false_positives": 18,
+  "missed_median_snr": 27.74,
+  "caught_median_snr": 25.82,
+  "misses_are_weak_signals": false,
+  "cascade_at_10pct": {
+    "r99_oracle_ceiling": 0.992,
+    "n_objects_fetched": 3263,
+    "lc_reduction_vs_full": 10.0,
+    "IS_ORACLE_UPPER_BOUND": true,
+    "caveat": "assumes perfect light-curve vetting on the selected slice; no real vetter achieves this, so the figure bounds the architecture rather than reporting an achieved result"
+  }
+}

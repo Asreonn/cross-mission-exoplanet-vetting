@@ -1,0 +1,6 @@
+{
+  "python": "python3.12",
+  "runtime_agent": false,
+  "purpose": "offline scientific audit only",
+  "input": "processed_data/phase3_final.csv"
+}

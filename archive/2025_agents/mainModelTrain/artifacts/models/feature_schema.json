@@ -1,0 +1,14 @@
+{
+  "features": [
+    "agent_1_orbital_periodicity_probability",
+    "agent_2_transit_photometry_probability",
+    "agent_3_host_star_probability",
+    "agent_4_planet_plausibility_probability",
+    "agent_5_contamination_probability",
+    "agent_6_multi_system_probability",
+    "agent_7_signal_quality_probability",
+    "agent_8_false_positive_probability",
+    "agent_9_transit_diagnostic_probability",
+    "planet_density_plausible"
+  ]
+}

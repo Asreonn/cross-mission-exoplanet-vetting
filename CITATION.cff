@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+message: "If you use this code or these results, please cite the paper."
+title: "Cross-mission exoplanet candidate vetting from catalog data"
+type: software
+license: MIT
+repository-code: "https://github.com/Asreonn/cross-mission-exoplanet-vetting"
+authors:
+  - family-names: "Yılmaz"
+    given-names: "Asrın Gökhan"
+    affiliation: "Isparta University of Applied Sciences, Department of Mechatronics Engineering"
+  - family-names: "Kumral"
+    given-names: "Cem Deniz"
+    affiliation: "Isparta University of Applied Sciences, Department of Computer Technologies"
+  - family-names: "Aksoy"
+    given-names: "Bekir"
+    affiliation: "Isparta University of Applied Sciences, Department of Mechatronics Engineering"
+  - family-names: "Ersoy"
+    given-names: "Mevlüt"
+    affiliation: "Süleyman Demirel University, Department of Computer Engineering"
+preferred-citation:
+  type: article
+  title: "A Cross-Mission Assessment of Catalog-Level Exoplanet Candidate Vetting Across Kepler, K2 and TESS"
+  journal: "Advances in Space Research"
+  authors:
+    - family-names: "Yılmaz"
+      given-names: "Asrın Gökhan"
+    - family-names: "Kumral"
+      given-names: "Cem Deniz"
+    - family-names: "Aksoy"
+      given-names: "Bekir"
+    - family-names: "Ersoy"
+      given-names: "Mevlüt"

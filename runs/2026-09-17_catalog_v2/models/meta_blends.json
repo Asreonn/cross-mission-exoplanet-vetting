@@ -1,0 +1,25 @@
+{
+  "base_oof_columns": [
+    "logistic_meta_oof",
+    "lightgbm_meta_oof",
+    "extra_trees_meta_oof"
+  ],
+  "blend_columns": [
+    "logistic_meta_oof",
+    "lightgbm_meta_oof",
+    "extra_trees_meta_oof",
+    "mean_tree_meta_oof",
+    "auc_weighted_meta_oof",
+    "rank_mean_meta_oof"
+  ],
+  "auc_weights": {
+    "logistic_meta_oof": 0.9747670229035131,
+    "lightgbm_meta_oof": 0.9806174435435279,
+    "extra_trees_meta_oof": 0.977260291953752
+  },
+  "rank_average_models": [
+    "logistic_meta_oof",
+    "lightgbm_meta_oof",
+    "extra_trees_meta_oof"
+  ]
+}

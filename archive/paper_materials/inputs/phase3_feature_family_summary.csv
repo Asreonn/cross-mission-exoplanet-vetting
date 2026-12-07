@@ -1,0 +1,10 @@
+family,features,mean_missing_fraction,numeric_features
+stellar_photometric,14,0.21274989587671803,14
+availability_indicator,12,0.0,12
+orbital_geometry,6,0.21045918367346939,6
+transit_photometry,4,0.18160076530612246,4
+id_label,3,0.0,2
+planet_physics,3,0.1315597667638484,3
+false_positive_flag,2,0.30894679300291544,2
+system_context,2,0.46223578717201164,2
+other_engineered,1,0.6987973760932945,1

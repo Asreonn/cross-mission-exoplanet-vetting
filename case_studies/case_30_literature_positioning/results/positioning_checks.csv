@@ -1,0 +1,7 @@
+check,passed,detail
+Kepler R@P0.99 CI stays below ExoMiner 0.936 (catalog-only is behind),True,"[0.4213, 0.6411] vs 0.936"
+Kepler R@P0.99 CI stays below WATSON-Net 0.903 - 0.053 = 0.850,True,"[0.4213, 0.6411] vs 0.850"
+Kepler-only R@P0.99 no longer exceeds the pooled figure,True,Kepler 0.5055 <= ALL 0.5305
+TESS is the component dragging the pooled number,True,TESS 0.2612 < ALL 0.5305
+our ROC-AUC exceeds the catalog-only peer (0.92 +- 0.01),True,our CI low 0.9786 vs peer high ~0.93
+worst LOMO transfer recorded against the peer's cross-mission 0.80,True,worst LOMO 0.7516 vs 0.80 -- behind

@@ -1,0 +1,24 @@
+{
+  "run": "2026-09-18_catalog_v3_rankblend",
+  "status": "reported evaluation",
+  "canonical_parent": "2026-09-17_catalog_v2",
+  "recipe": {
+    "step1": "mean of 4 meta-level OOF probability vectors: lgbm(num_leaves=31), xgboost default, catboost default, extratrees(min_samples_leaf=1,n_estimators=1200), all on the canonical 110 features",
+    "step2": "C3C1 = canonical LightGBM on 110 features + 5 depth features, with 5x sample weight on label-1 rows below the fold-local inner-OOF P>=0.99 threshold (inner GroupKFold(3) within each outer training partition)",
+    "step3": "final score = mean of the percentile ranks of step1 and step2, per seed; then average over 8 seeds"
+  },
+  "seeds": [
+    7,
+    42,
+    101,
+    314,
+    555,
+    1337,
+    2023,
+    2024
+  ],
+  "folds": "five grouped folds on mission-native host identifiers",
+  "n_rows": 10976,
+  "leak_checks": "harness assert_features_allowed; recorded mission-ID shuffled-label ROC-AUC 0.4946 (score vector unavailable)",
+  "physical_host_shuffle_control": "runs/2026-09-19_catalog_v3_physical_host/results/shuffle_control/"
+}

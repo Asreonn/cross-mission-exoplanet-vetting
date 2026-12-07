@@ -1,0 +1,1269 @@
+{
+  "canonical_run": "2026-09-17_catalog_v2",
+  "folds": "GroupKFold(5) on host_star_id",
+  "n_rows": 10976,
+  "features": [
+    "period",
+    "period_error",
+    "duration",
+    "depth",
+    "planet_radius",
+    "equilibrium_temp",
+    "insolation_flux",
+    "semi_major_axis",
+    "impact_parameter",
+    "rp_rs_ratio",
+    "a_rs_ratio",
+    "eccentricity",
+    "star_temp",
+    "star_logg",
+    "star_radius",
+    "star_mass",
+    "star_metallicity",
+    "star_density",
+    "j_magnitude",
+    "h_magnitude",
+    "k_magnitude",
+    "g_magnitude",
+    "r_magnitude",
+    "snr",
+    "distance",
+    "ttv_flag",
+    "num_planets_in_system",
+    "g_minus_r",
+    "j_minus_h",
+    "h_minus_k",
+    "impact_parameter_available",
+    "eccentricity_available",
+    "star_mass_available",
+    "star_metallicity_available",
+    "ttv_flag_available",
+    "snr_available",
+    "semi_major_axis_available",
+    "rp_rs_ratio_available",
+    "a_rs_ratio_available",
+    "star_density_available",
+    "log_period",
+    "log_depth",
+    "log_snr",
+    "transit_duty_cycle",
+    "log_transit_duty_cycle",
+    "depth_rprs_residual_abs",
+    "radius_rprs_residual_abs",
+    "impact_grazing_risk",
+    "impact_plausibility_margin",
+    "a_rs_plausibility_margin",
+    "stellar_density_duration_residual_abs",
+    "insolation_temp_residual_abs",
+    "planet_density_log",
+    "planet_density_plausible",
+    "g_minus_k",
+    "r_minus_k",
+    "j_minus_k",
+    "optical_ir_color_span",
+    "color_curvature_gr_jh",
+    "mean_optical_mag",
+    "mean_ir_mag",
+    "optical_ir_excess",
+    "log_distance",
+    "abs_g_proxy",
+    "abs_k_proxy",
+    "faint_distance_risk",
+    "log_period_error",
+    "relative_period_error_log",
+    "period_precision_score",
+    "snr_duration_ratio_log",
+    "snr_period_error_ratio_log",
+    "snr_duty_cycle_ratio_log",
+    "depth_snr_interaction_log",
+    "sys_sibling_count",
+    "sys_is_multi",
+    "sys_max_snr",
+    "sys_min_radius",
+    "sys_period_ratio_min",
+    "sys_period_ratio_max",
+    "sys_depth_std",
+    "sys_radius_range",
+    "sys_mean_depth",
+    "sys_mean_duration",
+    "sys_log_sibling_count",
+    "sys_period_ratio_min_log",
+    "sys_period_ratio_max_log",
+    "sys_snr_to_max",
+    "sys_depth_to_mean",
+    "sys_duration_to_mean",
+    "sys_radius_to_min",
+    "sys_period_rank_pct",
+    "agent_6_multi_system_count_evidence",
+    "agent_6_multi_system_ttv_evidence",
+    "agent_6_multi_system_singleton_risk",
+    "agent_1_orbital_periodicity_oof_probability",
+    "agent_2_transit_photometry_oof_probability",
+    "agent_3_host_star_oof_probability",
+    "agent_4_planet_plausibility_oof_probability",
+    "agent_5_contamination_oof_probability",
+    "agent_6_multi_system_oof_probability",
+    "agent_7_signal_quality_oof_probability",
+    "agent_8_false_positive_oof_probability",
+    "agent_6_multi_system_oof_centered_evidence",
+    "agent_6_multi_system_oof_uncertainty",
+    "agent_6_multi_system_oof_gated_evidence",
+    "agent_6_multi_system_singleton_oof_veto_risk",
+    "agent_8_false_positive_oof_risk",
+    "agent_8_false_positive_oof_confidence",
+    "agent_8_false_positive_oof_gated_evidence",
+    "agent_8_false_positive_oof_veto_risk"
+  ],
+  "results": [
+    {
+      "variant": "w8_baseline_reference",
+      "note": "cached strict-OOF LightGBM baseline, mean of seeds 42/1337/2023",
+      "n_features": 110,
+      "seeds": [
+        42,
+        1337,
+        2023
+      ],
+      "metrics_mean_vector": [
+        {
+          "scope": "ALL",
+          "n": 10976,
+          "n_positive": 4592,
+          "roc_auc": 0.9808037624549177,
+          "pr_auc": 0.972968207467068,
+          "recall_at_p990": 0.5256968641114983
+        },
+        {
+          "scope": "Kepler",
+          "n": 7585,
+          "n_positive": 2746,
+          "roc_auc": 0.986140467405896,
+          "pr_auc": 0.9753378356274525,
+          "recall_at_p990": 0.5211216314639475
+        },
+        {
+          "scope": "K2",
+          "n": 829,
+          "n_positive": 579,
+          "roc_auc": 0.9982107081174438,
+          "pr_auc": 0.9992090264079476,
+          "recall_at_p990": 0.9671848013816926
+        },
+        {
+          "scope": "TESS",
+          "n": 2562,
+          "n_positive": 1267,
+          "roc_auc": 0.9411311187159649,
+          "pr_auc": 0.9383984978153488,
+          "recall_at_p990": 0.2833464877663773
+        }
+      ],
+      "per_seed": [],
+      "seed_spread": {},
+      "w8_extra": {
+        "brier": {
+          "Kepler": 0.04107702721575923,
+          "K2": 0.0137071426309035,
+          "TESS": 0.09739170796883025,
+          "ALL": 0.0521547037617252
+        },
+        "ece": {
+          "Kepler": 0.014559435588010195,
+          "K2": 0.013917308710826299,
+          "TESS": 0.026646394503555604,
+          "ALL": 0.0158347084511948
+        }
+      }
+    },
+    {
+      "variant": "w8_platt_global",
+      "note": "strictly OOF platt calibration, per_mission=False",
+      "n_features": 110,
+      "seeds": [
+        42,
+        1337,
+        2023
+      ],
+      "metrics_mean_vector": [
+        {
+          "scope": "ALL",
+          "n": 10976,
+          "n_positive": 4592,
+          "roc_auc": 0.980718244053077,
+          "pr_auc": 0.9728265592937051,
+          "recall_at_p990": 0.5315766550522648
+        },
+        {
+          "scope": "Kepler",
+          "n": 7585,
+          "n_positive": 2746,
+          "roc_auc": 0.9860969691660696,
+          "pr_auc": 0.975228504487587,
+          "recall_at_p990": 0.5061908230152949
+        },
+        {
+          "scope": "K2",
+          "n": 829,
+          "n_positive": 579,
+          "roc_auc": 0.9981830742659757,
+          "pr_auc": 0.9991966429961073,
+          "recall_at_p990": 0.9671848013816926
+        },
+        {
+          "scope": "TESS",
+          "n": 2562,
+          "n_positive": 1267,
+          "roc_auc": 0.9407623882762004,
+          "pr_auc": 0.9378669249500005,
+          "recall_at_p990": 0.27624309392265195
+        }
+      ],
+      "per_seed": [],
+      "seed_spread": {},
+      "w8_extra": {
+        "pooled_before": {
+          "roc_auc": 0.9808037624549177,
+          "pr_auc": 0.972968207467068,
+          "recall_at_p990": 0.5256968641114983
+        },
+        "brier": {
+          "Kepler": 0.040674058442614576,
+          "K2": 0.01359242804896945,
+          "TESS": 0.09631862590254228,
+          "ALL": 0.05161708962300843
+        },
+        "ece": {
+          "Kepler": 0.0063560130549065105,
+          "K2": 0.017288447782107877,
+          "TESS": 0.01909481420987692,
+          "ALL": 0.005583671323022674
+        },
+        "cross_mission_flip_rate": {
+          "mean": 0.0041789112465587175,
+          "per_seed": [
+            0.004192728990179185,
+            0.004121656047684306,
+            0.004193590915707167
+          ],
+          "mean_vector": 0.004207669032664212
+        },
+        "pooled_metric_delta_vs_uncalibrated": {
+          "mean": {
+            "roc_auc": -8.503230801318318e-05,
+            "pr_auc": -0.0001387870881132125,
+            "recall_at_p990": 0.003810975609756101
+          },
+          "per_seed": [
+            {
+              "roc_auc": -8.227777632241473e-05,
+              "pr_auc": -0.00013154160061101816,
+              "recall_at_p990": 0.003919860627177751
+            },
+            {
+              "roc_auc": -8.347169098732454e-05,
+              "pr_auc": -0.0001403386048294264,
+              "recall_at_p990": 0.0008710801393728707
+            },
+            {
+              "roc_auc": -8.886136290220392e-05,
+              "pr_auc": -0.0001416199736494761,
+              "recall_at_p990": 0.004573170731707266
+            }
+          ],
+          "mean_vector": {
+            "roc_auc": -8.551840184078952e-05,
+            "pr_auc": -0.00014164817336292934,
+            "recall_at_p990": 0.005879790940766516
+          }
+        }
+      }
+    },
+    {
+      "variant": "w8_isotonic_global",
+      "note": "strictly OOF isotonic calibration, per_mission=False",
+      "n_features": 110,
+      "seeds": [
+        42,
+        1337,
+        2023
+      ],
+      "metrics_mean_vector": [
+        {
+          "scope": "ALL",
+          "n": 10976,
+          "n_positive": 4592,
+          "roc_auc": 0.9798386018399657,
+          "pr_auc": 0.9708686055463494,
+          "recall_at_p990": 0.47931184668989546
+        },
+        {
+          "scope": "Kepler",
+          "n": 7585,
+          "n_positive": 2746,
+          "roc_auc": 0.9852222255836779,
+          "pr_auc": 0.9729534097350447,
+          "recall_at_p990": 0.44464675892206845
+        },
+        {
+          "scope": "K2",
+          "n": 829,
+          "n_positive": 579,
+          "roc_auc": 0.9981968911917098,
+          "pr_auc": 0.9991695689137733,
+          "recall_at_p990": 0.9654576856649395
+        },
+        {
+          "scope": "TESS",
+          "n": 2562,
+          "n_positive": 1267,
+          "roc_auc": 0.9386042486279267,
+          "pr_auc": 0.9346412166398265,
+          "recall_at_p990": 0.27545382794001577
+        }
+      ],
+      "per_seed": [],
+      "seed_spread": {},
+      "w8_extra": {
+        "pooled_before": {
+          "roc_auc": 0.9808037624549177,
+          "pr_auc": 0.972968207467068,
+          "recall_at_p990": 0.5256968641114983
+        },
+        "brier": {
+          "Kepler": 0.041107451273923956,
+          "K2": 0.013583054192858084,
+          "TESS": 0.09798007148409889,
+          "ALL": 0.05230369105146263
+        },
+        "ece": {
+          "Kepler": 0.007651557071105259,
+          "K2": 0.017006750112637307,
+          "TESS": 0.01780671405191492,
+          "ALL": 0.005305201971031374
+        },
+        "cross_mission_flip_rate": {
+          "mean": 0.02987756204220756,
+          "per_seed": [
+            0.028850155791243504,
+            0.031010931262767945,
+            0.029345116525687373
+          ],
+          "mean_vector": 0.030304044589131413
+        },
+        "pooled_metric_delta_vs_uncalibrated": {
+          "mean": {
+            "roc_auc": -0.0009158945791089557,
+            "pr_auc": -0.0020658756308080117,
+            "recall_at_p990": -0.06304442508710802
+          },
+          "per_seed": [
+            {
+              "roc_auc": -0.0008344099032424612,
+              "pr_auc": -0.001798346826931474,
+              "recall_at_p990": -0.04703832752613235
+            },
+            {
+              "roc_auc": -0.0009912902901855203,
+              "pr_auc": -0.0022587229931912978,
+              "recall_at_p990": -0.10823170731707316
+            },
+            {
+              "roc_auc": -0.0008727175080558425,
+              "pr_auc": -0.0021068307823906007,
+              "recall_at_p990": -0.05052264808362372
+            }
+          ],
+          "mean_vector": {
+            "roc_auc": -0.0009651606149519987,
+            "pr_auc": -0.0020996019207186745,
+            "recall_at_p990": -0.04638501742160284
+          }
+        }
+      }
+    },
+    {
+      "variant": "w8_platt_per_mission",
+      "note": "strictly OOF platt calibration, per_mission=True",
+      "n_features": 110,
+      "seeds": [
+        42,
+        1337,
+        2023
+      ],
+      "metrics_mean_vector": [
+        {
+          "scope": "ALL",
+          "n": 10976,
+          "n_positive": 4592,
+          "roc_auc": 0.9805311746810407,
+          "pr_auc": 0.9726363474190266,
+          "recall_at_p990": 0.5226480836236934
+        },
+        {
+          "scope": "Kepler",
+          "n": 7585,
+          "n_positive": 2746,
+          "roc_auc": 0.9860497833591989,
+          "pr_auc": 0.975135789611368,
+          "recall_at_p990": 0.5218499635833941
+        },
+        {
+          "scope": "K2",
+          "n": 829,
+          "n_positive": 579,
+          "roc_auc": 0.9977547495682211,
+          "pr_auc": 0.9990007408284214,
+          "recall_at_p990": 0.9654576856649395
+        },
+        {
+          "scope": "TESS",
+          "n": 2562,
+          "n_positive": 1267,
+          "roc_auc": 0.9398183164560433,
+          "pr_auc": 0.9361975047926596,
+          "recall_at_p990": 0.244672454617206
+        }
+      ],
+      "per_seed": [],
+      "seed_spread": {},
+      "w8_extra": {
+        "pooled_before": {
+          "roc_auc": 0.9808037624549177,
+          "pr_auc": 0.972968207467068,
+          "recall_at_p990": 0.5256968641114983
+        },
+        "brier": {
+          "Kepler": 0.04076623578956727,
+          "K2": 0.015401776453870305,
+          "TESS": 0.09680033803148448,
+          "ALL": 0.0519298867693868
+        },
+        "ece": {
+          "Kepler": 0.006880275825120084,
+          "K2": 0.015569475355461044,
+          "TESS": 0.012812273100141023,
+          "ALL": 0.0037111533417562175
+        },
+        "cross_mission_flip_rate": {
+          "mean": 0.026886303367690285,
+          "per_seed": [
+            0.02683824204111435,
+            0.028033553180607552,
+            0.025673493344300857
+          ],
+          "mean_vector": 0.026999924904738376
+        },
+        "pooled_metric_delta_vs_uncalibrated": {
+          "mean": {
+            "roc_auc": -0.00026694226310550184,
+            "pr_auc": -0.00032041725714429536,
+            "recall_at_p990": 2.7755575615628914e-17
+          },
+          "per_seed": [
+            {
+              "roc_auc": -0.0002587042519187621,
+              "pr_auc": -0.00031112810130295987,
+              "recall_at_p990": -0.020905923344947674
+            },
+            {
+              "roc_auc": -0.0002711550762797277,
+              "pr_auc": -0.0003068178130452015,
+              "recall_at_p990": 0.018292682926829285
+            },
+            {
+              "roc_auc": -0.00026532195034645323,
+              "pr_auc": -0.00033186306618759875,
+              "recall_at_p990": 0.005662020905923382
+            }
+          ],
+          "mean_vector": {
+            "roc_auc": -0.00027258777387706434,
+            "pr_auc": -0.00033186004804142133,
+            "recall_at_p990": -0.0030487804878048808
+          }
+        }
+      }
+    },
+    {
+      "variant": "w8_isotonic_per_mission",
+      "note": "strictly OOF isotonic calibration, per_mission=True",
+      "n_features": 110,
+      "seeds": [
+        42,
+        1337,
+        2023
+      ],
+      "metrics_mean_vector": [
+        {
+          "scope": "ALL",
+          "n": 10976,
+          "n_positive": 4592,
+          "roc_auc": 0.9794379240784888,
+          "pr_auc": 0.9701166508782584,
+          "recall_at_p990": 0.4496951219512195
+        },
+        {
+          "scope": "Kepler",
+          "n": 7585,
+          "n_positive": 2746,
+          "roc_auc": 0.9850129373398072,
+          "pr_auc": 0.9724097343166037,
+          "recall_at_p990": 0.5069191551347414
+        },
+        {
+          "scope": "K2",
+          "n": 829,
+          "n_positive": 579,
+          "roc_auc": 0.9955716753022453,
+          "pr_auc": 0.9970258251061074,
+          "recall_at_p990": 0.9620034542314335
+        },
+        {
+          "scope": "TESS",
+          "n": 2562,
+          "n_positive": 1267,
+          "roc_auc": 0.936784365829354,
+          "pr_auc": 0.9306945585915938,
+          "recall_at_p990": 0.11523283346487766
+        }
+      ],
+      "per_seed": [],
+      "seed_spread": {},
+      "w8_extra": {
+        "pooled_before": {
+          "roc_auc": 0.9808037624549177,
+          "pr_auc": 0.972968207467068,
+          "recall_at_p990": 0.5256968641114983
+        },
+        "brier": {
+          "Kepler": 0.04136157851879318,
+          "K2": 0.017156549288158587,
+          "TESS": 0.09876176697289647,
+          "ALL": 0.05293166904240986
+        },
+        "ece": {
+          "Kepler": 0.008871561155920365,
+          "K2": 0.01366409901564789,
+          "TESS": 0.022546701897781865,
+          "ALL": 0.005870066133936813
+        },
+        "cross_mission_flip_rate": {
+          "mean": 0.07148267136435234,
+          "per_seed": [
+            0.0743496242166309,
+            0.07409984538133435,
+            0.0667425927287316
+          ],
+          "mean_vector": 0.07073862313071248
+        },
+        "pooled_metric_delta_vs_uncalibrated": {
+          "mean": {
+            "roc_auc": -0.0012870357445770864,
+            "pr_auc": -0.002679319884573622,
+            "recall_at_p990": -0.06064895470383276
+          },
+          "per_seed": [
+            {
+              "roc_auc": -0.0012468391962047187,
+              "pr_auc": -0.002599331497994295,
+              "recall_at_p990": -0.03353658536585363
+            },
+            {
+              "roc_auc": -0.0012889332160977984,
+              "pr_auc": -0.002541397434881909,
+              "recall_at_p990": -0.061628919860627185
+            },
+            {
+              "roc_auc": -0.0012465321895769321,
+              "pr_auc": -0.0027249940166086395,
+              "recall_at_p990": -0.07142857142857145
+            }
+          ],
+          "mean_vector": {
+            "roc_auc": -0.0013658383764288962,
+            "pr_auc": -0.002851556588809645,
+            "recall_at_p990": -0.07600174216027877
+          }
+        }
+      }
+    }
+  ],
+  "meta": {
+    "baseline_source": "w6_baseline_oof.npz",
+    "seeds": [
+      42,
+      1337,
+      2023
+    ],
+    "primary_vector": "mean of the three per-seed strict-OOF vectors",
+    "precision_floor": 0.99,
+    "note": "calibration/threshold study only; no ranking improvement is claimed"
+  },
+  "threshold_invariance": {
+    "ALL": {
+      "harness_recall_at_p990": 0.5256968641114983,
+      "explicit_threshold_sweep": 0.5256968641114983,
+      "monotone_transform": 0.5256968641114983,
+      "max_abs_diff": 0.0
+    },
+    "Kepler": {
+      "harness_recall_at_p990": 0.5211216314639475,
+      "explicit_threshold_sweep": 0.5211216314639475,
+      "monotone_transform": 0.5211216314639475,
+      "max_abs_diff": 0.0
+    },
+    "K2": {
+      "harness_recall_at_p990": 0.9671848013816926,
+      "explicit_threshold_sweep": 0.9671848013816926,
+      "monotone_transform": 0.9671848013816926,
+      "max_abs_diff": 0.0
+    },
+    "TESS": {
+      "harness_recall_at_p990": 0.2833464877663773,
+      "explicit_threshold_sweep": 0.2833464877663773,
+      "monotone_transform": 0.2833464877663773,
+      "max_abs_diff": 0.0
+    }
+  },
+  "monotone_single_map_invariance": {
+    "platt_global_single_map": {
+      "max_abs_diff": {
+        "ALL": {
+          "roc_auc": 0.0,
+          "pr_auc": 0.0,
+          "recall_at_p990": 0.0
+        },
+        "Kepler": {
+          "roc_auc": 0.0,
+          "pr_auc": 0.0,
+          "recall_at_p990": 0.0
+        },
+        "K2": {
+          "roc_auc": 0.0,
+          "pr_auc": 0.0,
+          "recall_at_p990": 0.0
+        },
+        "TESS": {
+          "roc_auc": 0.0,
+          "pr_auc": 0.0,
+          "recall_at_p990": 0.0
+        }
+      },
+      "cross_mission_flip_rate": 0.0
+    },
+    "isotonic_global_single_map": {
+      "max_abs_diff": {
+        "ALL": {
+          "roc_auc": 0.0005542834110539019,
+          "pr_auc": 0.0017105082971841101,
+          "recall_at_p990": 0.0
+        },
+        "Kepler": {
+          "roc_auc": 0.0005534360824972495,
+          "pr_auc": 0.001330906907713314,
+          "recall_at_p990": 0.011653313911143437
+        },
+        "K2": {
+          "roc_auc": 8.29015544041578e-05,
+          "pr_auc": 6.193258977560401e-05,
+          "recall_at_p990": 0.0
+        },
+        "TESS": {
+          "roc_auc": 0.0012847665570633326,
+          "pr_auc": 0.004114985843461039,
+          "recall_at_p990": 0.010260457774269927
+        }
+      },
+      "cross_mission_flip_rate": 0.039988783475795854
+    },
+    "platt_per_mission_single_map": {
+      "max_abs_diff": {
+        "ALL": {
+          "roc_auc": 7.613764376102061e-05,
+          "pr_auc": 0.00026267214907704783,
+          "recall_at_p990": 0.0008710801393727596
+        },
+        "Kepler": {
+          "roc_auc": 0.0,
+          "pr_auc": 0.0,
+          "recall_at_p990": 0.0
+        },
+        "K2": {
+          "roc_auc": 0.0,
+          "pr_auc": 0.0,
+          "recall_at_p990": 0.0
+        },
+        "TESS": {
+          "roc_auc": 0.0,
+          "pr_auc": 0.0,
+          "recall_at_p990": 0.0
+        }
+      },
+      "cross_mission_flip_rate": 0.026122520630816
+    },
+    "isotonic_per_mission_single_map": {
+      "max_abs_diff": {
+        "ALL": {
+          "roc_auc": 0.0011386875835058818,
+          "pr_auc": 0.0005093023235722693,
+          "recall_at_p990": 0.01720383275261317
+        },
+        "Kepler": {
+          "roc_auc": 0.0006647780302881934,
+          "pr_auc": 0.0013070795067187113,
+          "recall_at_p990": 0.011653313911143437
+        },
+        "K2": {
+          "roc_auc": 0.000414507772020678,
+          "pr_auc": 3.4306505375170104e-05,
+          "recall_at_p990": 0.005181347150259086
+        },
+        "TESS": {
+          "roc_auc": 0.0020511773471521,
+          "pr_auc": 0.00246822251939105,
+          "recall_at_p990": 0.0
+        }
+      },
+      "cross_mission_flip_rate": 0.06586529619550023
+    }
+  },
+  "baseline_seed_spread": {
+    "ALL": {
+      "recall_at_p990": [
+        0.5252613240418118,
+        0.5023954703832753,
+        0.5261324041811847
+      ],
+      "roc_auc": [
+        0.9807044969785089,
+        0.9807756884043735,
+        0.9806899994432947
+      ]
+    },
+    "Kepler": {
+      "recall_at_p990": [
+        0.5098324836125273,
+        0.5142024763292061,
+        0.5273124544792426
+      ],
+      "roc_auc": [
+        0.9861053978907417,
+        0.9860706294014687,
+        0.9861022371189896
+      ]
+    },
+    "K2": {
+      "recall_at_p990": [
+        0.9671848013816926,
+        0.9706390328151986,
+        0.9723661485319517
+      ],
+      "roc_auc": [
+        0.9982867012089809,
+        0.9982107081174438,
+        0.9981139896373057
+      ]
+    },
+    "TESS": {
+      "recall_at_p990": [
+        0.27308602999210735,
+        0.3370165745856354,
+        0.27387529597474347
+      ],
+      "roc_auc": [
+        0.9407361809887461,
+        0.9413614990568423,
+        0.9407057073986831
+      ]
+    }
+  },
+  "threshold_schemes": {
+    "global": {
+      "threshold": 0.9841443920461709,
+      "pooled_precision": 0.9901558654634947,
+      "pooled_recall": 0.5256968641114983,
+      "per_mission_recall": {
+        "Kepler": 0.5812090313182812,
+        "K2": 0.8480138169257341,
+        "TESS": 0.2580899763220205
+      },
+      "per_mission_precision": {
+        "Kepler": 0.987012987012987,
+        "K2": 1.0,
+        "TESS": 0.990909090909091
+      }
+    },
+    "per_mission_marginal": {
+      "thresholds": {
+        "Kepler": 0.9899356038508067,
+        "K2": 0.903611242132961,
+        "TESS": 0.9812998723041502
+      },
+      "pooled_precision": 0.9907251264755481,
+      "pooled_recall": 0.5117595818815331,
+      "per_mission_recall": {
+        "Kepler": 0.5211216314639475,
+        "K2": 0.9671848013816926,
+        "TESS": 0.2833464877663773
+      },
+      "per_mission_precision": {
+        "Kepler": 0.9903114186851211,
+        "K2": 0.9911504424778761,
+        "TESS": 0.9917127071823204
+      }
+    },
+    "per_mission_joint_pooled_p099": {
+      "thresholds": {
+        "Kepler": 0.9873632074684325,
+        "K2": 0.9220712998552273,
+        "TESS": 0.9754545480850471
+      },
+      "pooled_precision": 0.9901690916240661,
+      "pooled_recall": 0.5483449477351916,
+      "exact_tp": 2518,
+      "exact_fp": 25,
+      "per_mission_recall": {
+        "Kepler": 0.5553532410779315,
+        "K2": 0.9620034542314335,
+        "TESS": 0.3441199684293607
+      },
+      "per_mission_precision": {
+        "Kepler": 0.9889753566796369,
+        "K2": 0.9964221824686941,
+        "TESS": 0.9864253393665159
+      }
+    },
+    "recall_lost_by_global_vs_joint": {
+      "Kepler": 0.025855790240349674,
+      "K2": -0.11398963730569944,
+      "TESS": -0.08602999210734019
+    },
+    "recall_lost_by_global_vs_marginal": {
+      "Kepler": 0.060087399854333645,
+      "K2": -0.11917098445595853,
+      "TESS": -0.025256511444356755
+    }
+  },
+  "baseline_calibration": {
+    "metrics": [
+      {
+        "scope": "ALL",
+        "n": 10976,
+        "n_positive": 4592,
+        "roc_auc": 0.9808037624549177,
+        "pr_auc": 0.972968207467068,
+        "recall_at_p990": 0.5256968641114983
+      },
+      {
+        "scope": "Kepler",
+        "n": 7585,
+        "n_positive": 2746,
+        "roc_auc": 0.986140467405896,
+        "pr_auc": 0.9753378356274525,
+        "recall_at_p990": 0.5211216314639475
+      },
+      {
+        "scope": "K2",
+        "n": 829,
+        "n_positive": 579,
+        "roc_auc": 0.9982107081174438,
+        "pr_auc": 0.9992090264079476,
+        "recall_at_p990": 0.9671848013816926
+      },
+      {
+        "scope": "TESS",
+        "n": 2562,
+        "n_positive": 1267,
+        "roc_auc": 0.9411311187159649,
+        "pr_auc": 0.9383984978153488,
+        "recall_at_p990": 0.2833464877663773
+      }
+    ],
+    "brier": {
+      "Kepler": 0.04107702721575923,
+      "K2": 0.0137071426309035,
+      "TESS": 0.09739170796883025,
+      "ALL": 0.0521547037617252
+    },
+    "ece": {
+      "Kepler": 0.014559435588010195,
+      "K2": 0.013917308710826299,
+      "TESS": 0.026646394503555604,
+      "ALL": 0.0158347084511948
+    }
+  },
+  "calibration": {
+    "platt_global": {
+      "kind": "platt",
+      "per_mission": false,
+      "pooled_before": {
+        "roc_auc": 0.9808037624549177,
+        "pr_auc": 0.972968207467068,
+        "recall_at_p990": 0.5256968641114983
+      },
+      "pooled_after": {
+        "scope": "ALL",
+        "n": 10976,
+        "n_positive": 4592,
+        "roc_auc": 0.980718244053077,
+        "pr_auc": 0.9728265592937051,
+        "recall_at_p990": 0.5315766550522648
+      },
+      "per_mission_after": {
+        "Kepler": {
+          "scope": "Kepler",
+          "n": 7585,
+          "n_positive": 2746,
+          "roc_auc": 0.9860969691660696,
+          "pr_auc": 0.975228504487587,
+          "recall_at_p990": 0.5061908230152949
+        },
+        "K2": {
+          "scope": "K2",
+          "n": 829,
+          "n_positive": 579,
+          "roc_auc": 0.9981830742659757,
+          "pr_auc": 0.9991966429961073,
+          "recall_at_p990": 0.9671848013816926
+        },
+        "TESS": {
+          "scope": "TESS",
+          "n": 2562,
+          "n_positive": 1267,
+          "roc_auc": 0.9407623882762004,
+          "pr_auc": 0.9378669249500005,
+          "recall_at_p990": 0.27624309392265195
+        }
+      },
+      "brier": {
+        "Kepler": 0.040674058442614576,
+        "K2": 0.01359242804896945,
+        "TESS": 0.09631862590254228,
+        "ALL": 0.05161708962300843
+      },
+      "ece": {
+        "Kepler": 0.0063560130549065105,
+        "K2": 0.017288447782107877,
+        "TESS": 0.01909481420987692,
+        "ALL": 0.005583671323022674
+      },
+      "cross_mission_flip_rate": {
+        "mean": 0.0041789112465587175,
+        "per_seed": [
+          0.004192728990179185,
+          0.004121656047684306,
+          0.004193590915707167
+        ],
+        "mean_vector": 0.004207669032664212
+      },
+      "pooled_metric_delta_vs_uncalibrated": {
+        "mean": {
+          "roc_auc": -8.503230801318318e-05,
+          "pr_auc": -0.0001387870881132125,
+          "recall_at_p990": 0.003810975609756101
+        },
+        "per_seed": [
+          {
+            "roc_auc": -8.227777632241473e-05,
+            "pr_auc": -0.00013154160061101816,
+            "recall_at_p990": 0.003919860627177751
+          },
+          {
+            "roc_auc": -8.347169098732454e-05,
+            "pr_auc": -0.0001403386048294264,
+            "recall_at_p990": 0.0008710801393728707
+          },
+          {
+            "roc_auc": -8.886136290220392e-05,
+            "pr_auc": -0.0001416199736494761,
+            "recall_at_p990": 0.004573170731707266
+          }
+        ],
+        "mean_vector": {
+          "roc_auc": -8.551840184078952e-05,
+          "pr_auc": -0.00014164817336292934,
+          "recall_at_p990": 0.005879790940766516
+        }
+      }
+    },
+    "isotonic_global": {
+      "kind": "isotonic",
+      "per_mission": false,
+      "pooled_before": {
+        "roc_auc": 0.9808037624549177,
+        "pr_auc": 0.972968207467068,
+        "recall_at_p990": 0.5256968641114983
+      },
+      "pooled_after": {
+        "scope": "ALL",
+        "n": 10976,
+        "n_positive": 4592,
+        "roc_auc": 0.9798386018399657,
+        "pr_auc": 0.9708686055463494,
+        "recall_at_p990": 0.47931184668989546
+      },
+      "per_mission_after": {
+        "Kepler": {
+          "scope": "Kepler",
+          "n": 7585,
+          "n_positive": 2746,
+          "roc_auc": 0.9852222255836779,
+          "pr_auc": 0.9729534097350447,
+          "recall_at_p990": 0.44464675892206845
+        },
+        "K2": {
+          "scope": "K2",
+          "n": 829,
+          "n_positive": 579,
+          "roc_auc": 0.9981968911917098,
+          "pr_auc": 0.9991695689137733,
+          "recall_at_p990": 0.9654576856649395
+        },
+        "TESS": {
+          "scope": "TESS",
+          "n": 2562,
+          "n_positive": 1267,
+          "roc_auc": 0.9386042486279267,
+          "pr_auc": 0.9346412166398265,
+          "recall_at_p990": 0.27545382794001577
+        }
+      },
+      "brier": {
+        "Kepler": 0.041107451273923956,
+        "K2": 0.013583054192858084,
+        "TESS": 0.09798007148409889,
+        "ALL": 0.05230369105146263
+      },
+      "ece": {
+        "Kepler": 0.007651557071105259,
+        "K2": 0.017006750112637307,
+        "TESS": 0.01780671405191492,
+        "ALL": 0.005305201971031374
+      },
+      "cross_mission_flip_rate": {
+        "mean": 0.02987756204220756,
+        "per_seed": [
+          0.028850155791243504,
+          0.031010931262767945,
+          0.029345116525687373
+        ],
+        "mean_vector": 0.030304044589131413
+      },
+      "pooled_metric_delta_vs_uncalibrated": {
+        "mean": {
+          "roc_auc": -0.0009158945791089557,
+          "pr_auc": -0.0020658756308080117,
+          "recall_at_p990": -0.06304442508710802
+        },
+        "per_seed": [
+          {
+            "roc_auc": -0.0008344099032424612,
+            "pr_auc": -0.001798346826931474,
+            "recall_at_p990": -0.04703832752613235
+          },
+          {
+            "roc_auc": -0.0009912902901855203,
+            "pr_auc": -0.0022587229931912978,
+            "recall_at_p990": -0.10823170731707316
+          },
+          {
+            "roc_auc": -0.0008727175080558425,
+            "pr_auc": -0.0021068307823906007,
+            "recall_at_p990": -0.05052264808362372
+          }
+        ],
+        "mean_vector": {
+          "roc_auc": -0.0009651606149519987,
+          "pr_auc": -0.0020996019207186745,
+          "recall_at_p990": -0.04638501742160284
+        }
+      }
+    },
+    "platt_per_mission": {
+      "kind": "platt",
+      "per_mission": true,
+      "pooled_before": {
+        "roc_auc": 0.9808037624549177,
+        "pr_auc": 0.972968207467068,
+        "recall_at_p990": 0.5256968641114983
+      },
+      "pooled_after": {
+        "scope": "ALL",
+        "n": 10976,
+        "n_positive": 4592,
+        "roc_auc": 0.9805311746810407,
+        "pr_auc": 0.9726363474190266,
+        "recall_at_p990": 0.5226480836236934
+      },
+      "per_mission_after": {
+        "Kepler": {
+          "scope": "Kepler",
+          "n": 7585,
+          "n_positive": 2746,
+          "roc_auc": 0.9860497833591989,
+          "pr_auc": 0.975135789611368,
+          "recall_at_p990": 0.5218499635833941
+        },
+        "K2": {
+          "scope": "K2",
+          "n": 829,
+          "n_positive": 579,
+          "roc_auc": 0.9977547495682211,
+          "pr_auc": 0.9990007408284214,
+          "recall_at_p990": 0.9654576856649395
+        },
+        "TESS": {
+          "scope": "TESS",
+          "n": 2562,
+          "n_positive": 1267,
+          "roc_auc": 0.9398183164560433,
+          "pr_auc": 0.9361975047926596,
+          "recall_at_p990": 0.244672454617206
+        }
+      },
+      "brier": {
+        "Kepler": 0.04076623578956727,
+        "K2": 0.015401776453870305,
+        "TESS": 0.09680033803148448,
+        "ALL": 0.0519298867693868
+      },
+      "ece": {
+        "Kepler": 0.006880275825120084,
+        "K2": 0.015569475355461044,
+        "TESS": 0.012812273100141023,
+        "ALL": 0.0037111533417562175
+      },
+      "cross_mission_flip_rate": {
+        "mean": 0.026886303367690285,
+        "per_seed": [
+          0.02683824204111435,
+          0.028033553180607552,
+          0.025673493344300857
+        ],
+        "mean_vector": 0.026999924904738376
+      },
+      "pooled_metric_delta_vs_uncalibrated": {
+        "mean": {
+          "roc_auc": -0.00026694226310550184,
+          "pr_auc": -0.00032041725714429536,
+          "recall_at_p990": 2.7755575615628914e-17
+        },
+        "per_seed": [
+          {
+            "roc_auc": -0.0002587042519187621,
+            "pr_auc": -0.00031112810130295987,
+            "recall_at_p990": -0.020905923344947674
+          },
+          {
+            "roc_auc": -0.0002711550762797277,
+            "pr_auc": -0.0003068178130452015,
+            "recall_at_p990": 0.018292682926829285
+          },
+          {
+            "roc_auc": -0.00026532195034645323,
+            "pr_auc": -0.00033186306618759875,
+            "recall_at_p990": 0.005662020905923382
+          }
+        ],
+        "mean_vector": {
+          "roc_auc": -0.00027258777387706434,
+          "pr_auc": -0.00033186004804142133,
+          "recall_at_p990": -0.0030487804878048808
+        }
+      }
+    },
+    "isotonic_per_mission": {
+      "kind": "isotonic",
+      "per_mission": true,
+      "pooled_before": {
+        "roc_auc": 0.9808037624549177,
+        "pr_auc": 0.972968207467068,
+        "recall_at_p990": 0.5256968641114983
+      },
+      "pooled_after": {
+        "scope": "ALL",
+        "n": 10976,
+        "n_positive": 4592,
+        "roc_auc": 0.9794379240784888,
+        "pr_auc": 0.9701166508782584,
+        "recall_at_p990": 0.4496951219512195
+      },
+      "per_mission_after": {
+        "Kepler": {
+          "scope": "Kepler",
+          "n": 7585,
+          "n_positive": 2746,
+          "roc_auc": 0.9850129373398072,
+          "pr_auc": 0.9724097343166037,
+          "recall_at_p990": 0.5069191551347414
+        },
+        "K2": {
+          "scope": "K2",
+          "n": 829,
+          "n_positive": 579,
+          "roc_auc": 0.9955716753022453,
+          "pr_auc": 0.9970258251061074,
+          "recall_at_p990": 0.9620034542314335
+        },
+        "TESS": {
+          "scope": "TESS",
+          "n": 2562,
+          "n_positive": 1267,
+          "roc_auc": 0.936784365829354,
+          "pr_auc": 0.9306945585915938,
+          "recall_at_p990": 0.11523283346487766
+        }
+      },
+      "brier": {
+        "Kepler": 0.04136157851879318,
+        "K2": 0.017156549288158587,
+        "TESS": 0.09876176697289647,
+        "ALL": 0.05293166904240986
+      },
+      "ece": {
+        "Kepler": 0.008871561155920365,
+        "K2": 0.01366409901564789,
+        "TESS": 0.022546701897781865,
+        "ALL": 0.005870066133936813
+      },
+      "cross_mission_flip_rate": {
+        "mean": 0.07148267136435234,
+        "per_seed": [
+          0.0743496242166309,
+          0.07409984538133435,
+          0.0667425927287316
+        ],
+        "mean_vector": 0.07073862313071248
+      },
+      "pooled_metric_delta_vs_uncalibrated": {
+        "mean": {
+          "roc_auc": -0.0012870357445770864,
+          "pr_auc": -0.002679319884573622,
+          "recall_at_p990": -0.06064895470383276
+        },
+        "per_seed": [
+          {
+            "roc_auc": -0.0012468391962047187,
+            "pr_auc": -0.002599331497994295,
+            "recall_at_p990": -0.03353658536585363
+          },
+          {
+            "roc_auc": -0.0012889332160977984,
+            "pr_auc": -0.002541397434881909,
+            "recall_at_p990": -0.061628919860627185
+          },
+          {
+            "roc_auc": -0.0012465321895769321,
+            "pr_auc": -0.0027249940166086395,
+            "recall_at_p990": -0.07142857142857145
+          }
+        ],
+        "mean_vector": {
+          "roc_auc": -0.0013658383764288962,
+          "pr_auc": -0.002851556588809645,
+          "recall_at_p990": -0.07600174216027877
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,9 @@
+agent,n,positives,oof_roc_auc
+agent_1_orbital_periodicity,10976,4592,0.922658
+agent_2_transit_photometry,10976,4592,0.916629
+agent_3_host_star,10976,4592,0.888090
+agent_4_planet_plausibility,10976,4592,0.928412
+agent_5_contamination,10976,4592,0.839719
+agent_6_multi_system,10976,4592,0.701053
+agent_7_signal_quality,10976,4592,0.924166
+agent_8_false_positive,10976,4592,0.935983

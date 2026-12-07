@@ -1,0 +1,9 @@
+agent,oof_roc_auc_ALL,oof_roc_auc_Kepler,oof_roc_auc_K2,oof_roc_auc_TESS
+agent_1_orbital_periodicity,0.921074,0.941836,0.973729,0.782631
+agent_2_transit_photometry,0.915919,0.942197,0.981814,0.730858
+agent_3_host_star,0.888042,0.903972,0.942141,0.760705
+agent_4_planet_plausibility,0.931053,0.935365,0.981772,0.876030
+agent_5_contamination,0.837050,0.832454,0.900780,0.777462
+agent_6_multi_system,0.720228,0.748087,0.738756,0.592586
+agent_7_signal_quality,0.924492,0.958668,0.955304,0.759438
+agent_8_false_positive,0.934891,0.954004,0.975163,0.800635

@@ -1,0 +1,7 @@
+{
+  "manifest": "<project>/case_studies/case_08_transit_diagnostic_agent/results/agent9_manifest_missing_retry.csv",
+  "output_dir": "<project>/raw_data/light_curves/agent9/views",
+  "status": "<project>/case_studies/case_08_transit_diagnostic_agent/results/agent9_download_status.csv",
+  "requested": 24,
+  "ok": 23
+}

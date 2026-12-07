@@ -1,0 +1,10 @@
+{
+  "n_seeds": 5,
+  "single_best_r99": 0.8338,
+  "single_best_auc": 0.99408,
+  "top_r99_variant": "rank-mean of 3 winners",
+  "top_r99": 0.8354,
+  "seed_noise_r99": 0.0077,
+  "ensembling_helps": false,
+  "variants_beating_single_best": []
+}

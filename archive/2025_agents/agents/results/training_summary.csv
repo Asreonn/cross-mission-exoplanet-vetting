@@ -1,0 +1,9 @@
+Agent,Accuracy,Precision,Recall,F1,ROC AUC,Features,Train Time
+Yörüngesel Periyodiklik Uzmanı,0.7859,0.6792,0.8253,0.7451,0.8748,6,10.0s
+Geçiş Fotometri Uzmanı,0.7589,0.8073,0.4785,0.6008,0.8772,7,2.3s
+Ev Sahibi Yıldız Uzmanı,0.7717,0.6693,0.7863,0.7231,0.8596,9,11.5s
+Gezegen Olanaklılık Uzmanı,0.7808,0.6733,0.8199,0.7394,0.8737,3,4.5s
+Kirlenme Analisti,0.7125,0.6030,0.7083,0.6514,0.7817,9,23.0s
+Çoklu Sistem Uzmanı,0.6208,0.0000,0.0000,0.0000,0.6570,3,0.4s
+Sinyal Kalitesi Uzmanı,0.6871,0.7031,0.3024,0.4229,0.7956,3,2.2s
+Yanlış Pozitif Kontrolcüsü,0.6208,0.0000,0.0000,0.0000,0.8033,5,0.3s

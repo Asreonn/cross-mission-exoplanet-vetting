@@ -1,0 +1,40 @@
+{
+  "n_cases": 48,
+  "cases_per_category": 12,
+  "decision_threshold": 0.5297827514928781,
+  "label_vs_nasa": {
+    "AGREE": 47,
+    "no_nasa_record": 1
+  },
+  "dissent_vs_error": {
+    "overall_error_rate": 0.0694,
+    "error_rate_no_dissent": 0.0063,
+    "error_rate_4plus_dissent": 0.2251,
+    "error_rate_ratio": 36.0,
+    "share_of_errors_with_3plus_dissent": 0.5722,
+    "share_of_objects_with_3plus_dissent": 0.2058
+  },
+  "triage_signal_comparison": {
+    "dissent_error_auc": 0.796,
+    "uncertainty_error_auc": 0.8784,
+    "uncertainty_is_stronger_ranker": true,
+    "within_most_uncertain_quintile": {
+      "spearman_rho": 0.0484,
+      "p_value": 0.0233,
+      "n": 2195,
+      "n_errors": 593
+    }
+  },
+  "mean_dissenting_agents_by_category": {
+    "FN": 3.5,
+    "FP": 0.92,
+    "TN": 0.08,
+    "TP": 0.0
+  },
+  "mean_agent_agreement_by_category": {
+    "FN": 0.562,
+    "FP": 0.885,
+    "TN": 0.99,
+    "TP": 1.0
+  }
+}

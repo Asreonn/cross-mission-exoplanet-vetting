@@ -1,0 +1,26 @@
+{
+  "python": "python3.12",
+  "tensorflow": "2.21.0",
+  "split": "group",
+  "epochs": 180,
+  "batch_size": 128,
+  "learning_rate": 0.001,
+  "patience": 20,
+  "min_delta": 0.0005,
+  "seeds": [
+    42,
+    123,
+    2026
+  ],
+  "agents": [
+    "agent_1_orbital_periodicity",
+    "agent_2_transit_photometry",
+    "agent_3_host_star",
+    "agent_4_planet_plausibility",
+    "agent_5_contamination",
+    "agent_6_multi_system",
+    "agent_7_signal_quality",
+    "agent_8_false_positive"
+  ],
+  "elapsed_seconds": 918.227
+}

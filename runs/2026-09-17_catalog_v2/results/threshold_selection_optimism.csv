@@ -1,0 +1,9 @@
+quantity,value,threshold
+f1_threshold_chosen_on_all_oof,0.9179939733103745,0.5297827514928781
+f1_threshold_chosen_out_of_fold,0.9159258862589696,0.5007610541779985
+optimism,0.002068087051404821,
+lowest_fold_threshold,0.4563265765073652,0.4563265765073652
+highest_fold_threshold,0.5315866148895065,0.5315866148895065
+threshold_spread_across_folds,0.07526003838214135,
+roc_auc_threshold_free,0.9806174435435279,
+recall_at_p99_threshold_free_curve,0.5304878048780488,

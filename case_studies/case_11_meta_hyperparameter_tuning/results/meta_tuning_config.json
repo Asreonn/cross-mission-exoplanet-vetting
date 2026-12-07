@@ -1,0 +1,22 @@
+{
+  "dataset": "<project>/case_studies/case_10_selected_agent_hyperparameter_tuning/results/tuned_agent_oof_predictions.csv",
+  "folds": 5,
+  "grid": "paper",
+  "max_combinations": 40,
+  "seeds": [
+    42,
+    123,
+    2026
+  ],
+  "feature_sets": [
+    "no5",
+    "all",
+    "no5_derived",
+    "all_derived"
+  ],
+  "models": [
+    "lightgbm_meta",
+    "extra_trees_meta"
+  ],
+  "optimize_metric": "f1"
+}

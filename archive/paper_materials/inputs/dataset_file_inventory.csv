@@ -1,0 +1,10 @@
+group,name,path,exists,rows,columns,size_bytes,sha256
+raw,Kepler raw catalog,raw_data/kepler.csv,True,9709,1,11729879,f7c23dc01060dacbaaf4afedcd3459c35634842f85934c47777fc2062268630d
+raw,K2 raw catalog,raw_data/k2.csv,True,3998,0,897414,e1038158f40adc10b89d9be558392fdb2996b8a624dc03a56aa113b5832db061
+raw,K2 planets/candidates catalog,raw_data/k2pandc.csv,True,4045,362,14507662,41fc961d364538648b03425d1f391fdc4d52dff9a51458896f23cf353e6c3c0a
+raw,TESS raw catalog,raw_data/tess.csv,True,7792,1,4382812,f11b7daca916501f83735a63df31bace61ba33b2125918df94f97d636a2fa8ee
+processed,Phase 1 merged catalog,processed_data/phase1_merged.csv,True,10976,31,1862939,2fa32e467623b0a50c24556f4db47d395d44bedae51841d99038fbc59a21643e
+processed,Phase 2 cleaned catalog,processed_data/phase2_cleaned.csv,True,10976,47,2586021,9ed9441047fc34aafdda2575cf20b511a7b962811e67b057a327603e72410323
+processed,Phase 2 enriched catalog,processed_data/phase2_enriched.csv,True,10976,47,2621590,d6d206d700feb9950a127aa53d78ffcdb0205e16230c8ce2eb40de89e4e49981
+processed,Phase 3 final supervised catalog,processed_data/phase3_final.csv,True,10976,47,2586021,9ed9441047fc34aafdda2575cf20b511a7b962811e67b057a327603e72410323
+model_input,Pipeline 2 OOF meta dataset,pipeline_2/results/meta_dataset_oof.csv,True,10976,150,21165909,e4de3e380c5642e569b970dd723798bbaf638dbc9dfd3a52c940e962f6e53b69

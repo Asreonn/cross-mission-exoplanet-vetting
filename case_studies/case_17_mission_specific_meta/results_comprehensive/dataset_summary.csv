@@ -1,0 +1,5 @@
+scope,path,rows,positives,negatives,positive_rate
+ALL,case_studies/case_17_mission_specific_meta/results_comprehensive/datasets/meta_dataset_ALL.csv,10976,4592,6384,0.41836734693877553
+Kepler,case_studies/case_17_mission_specific_meta/results_comprehensive/datasets/meta_dataset_Kepler.csv,7585,2746,4839,0.36203032300593274
+K2,case_studies/case_17_mission_specific_meta/results_comprehensive/datasets/meta_dataset_K2.csv,829,579,250,0.6984318455971049
+TESS,case_studies/case_17_mission_specific_meta/results_comprehensive/datasets/meta_dataset_TESS.csv,2562,1267,1295,0.49453551912568305

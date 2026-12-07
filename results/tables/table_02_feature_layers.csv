@@ -1,0 +1,11 @@
+layer,columns
+raw_catalog,40
+engineered,33
+system_context,18
+domain_evidence,3
+agent_oof_evidence,8
+agent_probabilities,8
+label_adjacent_excluded,12
+meta_input_total,110
+branch_b_depth_extra,5
+branch_b_total,115

@@ -1,0 +1,21 @@
+{
+  "n": 32618,
+  "n_stars": 16230,
+  "positive_rate": 0.0838,
+  "roc_auc": 0.9987,
+  "average_precision": 0.9851,
+  "recall_at_p99": 0.6761,
+  "r99_ci": [
+    0.3207,
+    0.7689
+  ],
+  "n_features": 46,
+  "model": "LGBMClassifier (case 33 selected)",
+  "multi_seed_r99_mean": 0.634,
+  "multi_seed_r99_std": 0.0228,
+  "note": "the single-seed value below is one draw; case 33 reports the 5-seed mean 0.634 +- 0.023, which is what the paper should quote",
+  "exominer_r99": 0.936,
+  "watson_r99": 0.903,
+  "beats_exominer": false,
+  "ci_overlaps_exominer": false
+}

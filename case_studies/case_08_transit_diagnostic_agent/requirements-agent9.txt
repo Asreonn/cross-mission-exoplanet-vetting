@@ -1,0 +1,3 @@
+lightkurve
+astropy
+astroquery

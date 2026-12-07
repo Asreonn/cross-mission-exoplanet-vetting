@@ -1,0 +1,5 @@
+dataset,path,rows,columns,missing_cells,missing_cell_fraction,target_0,target_1,positive_rate,missions
+Phase 1 merged catalog,processed_data/phase1_merged.csv,10976,31,73226,0.21520854885733096,6384,4592,0.41836734693877553,"K2,Kepler,TESS"
+Phase 2 cleaned catalog,processed_data/phase2_cleaned.csv,10976,47,83456,0.16177656472923516,6384,4592,0.41836734693877553,"K2,Kepler,TESS"
+Phase 2 enriched catalog,processed_data/phase2_enriched.csv,10976,47,81416,0.15782209540351094,6384,4592,0.41836734693877553,"K2,Kepler,TESS"
+Phase 3 final supervised catalog,processed_data/phase3_final.csv,10976,47,83456,0.16177656472923516,6384,4592,0.41836734693877553,"K2,Kepler,TESS"

@@ -1,0 +1,14 @@
+# Case 19 Mission Calibration
+
+| n | positives | negatives | threshold | accuracy | precision | recall | f1 | avg_precision | roc_auc | brier | ece | tn | fp | fn | tp | label | scope | selection | model | calibration_method | log_loss |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 10976 | 4592 | 6384 | 0.500000 | 0.963830 | 0.954299 | 0.959495 | 0.956890 | 0.990951 | 0.993533 | 0.027842 | 0.002650 | 6173 | 211 | 186 | 4406 | ALL / discovery_f2 | ALL | discovery_f2 | mean_tree_meta | platt_cv | 0.098840 |
+| 10976 | 4592 | 6384 | 0.500000 | 0.962555 | 0.949087 | 0.962108 | 0.955553 | 0.989878 | 0.993281 | 0.027633 | 0.003784 | 6147 | 237 | 174 | 4418 | ALL / validation_precision_guard | ALL | validation_precision_guard | lightgbm_deeper_meta | isotonic_cv | 0.098397 |
+| 829 | 579 | 250 | 0.500000 | 0.981906 | 0.977966 | 0.996546 | 0.987169 | 0.997724 | 0.995330 | 0.016628 | 0.010517 | 237 | 13 | 2 | 577 | K2 / discovery_f2 | K2 | discovery_f2 | extra_trees_meta | platt_cv | 0.063316 |
+| 829 | 579 | 250 | 0.500000 | 0.980700 | 0.974705 | 0.998273 | 0.986348 | 0.994819 | 0.992404 | 0.016199 | 0.006314 | 235 | 15 | 1 | 578 | K2 / validation_precision_guard | K2 | validation_precision_guard | auc_weighted_meta | isotonic_cv | 0.083471 |
+| 7585 | 2746 | 4839 | 0.500000 | 0.983652 | 0.975344 | 0.979607 | 0.977471 | 0.994594 | 0.997111 | 0.013060 | 0.002211 | 4771 | 68 | 56 | 2690 | Kepler / discovery_f2 | Kepler | discovery_f2 | auc_weighted_meta | isotonic_cv | 0.053816 |
+| 7585 | 2746 | 4839 | 0.500000 | 0.984179 | 0.975380 | 0.981063 | 0.978214 | 0.995512 | 0.997527 | 0.013213 | 0.002201 | 4771 | 68 | 52 | 2694 | Kepler / validation_precision_guard | Kepler | validation_precision_guard | lightgbm_wide_meta | beta_cv | 0.052886 |
+| 10976 | 4592 | 6384 | 0.500000 | 0.965561 | 0.956654 | 0.961237 | 0.958940 | 0.991277 | 0.993823 | 0.027003 | 0.001808 | 6184 | 200 | 178 | 4414 | ROUTED_ALL / router_discovery_f2 | ROUTED_ALL | router_discovery_f2 | mission_router | beta_cv | 0.096260 |
+| 10976 | 4592 | 6384 | 0.500000 | 0.965106 | 0.953458 | 0.963632 | 0.958518 | 0.987979 | 0.992279 | 0.027875 | 0.003189 | 6168 | 216 | 167 | 4425 | ROUTED_ALL / router_validation_precision_guard | ROUTED_ALL | router_validation_precision_guard | mission_router | isotonic_cv | 0.103407 |
+| 2562 | 1267 | 1295 | 0.500000 | 0.905543 | 0.904499 | 0.904499 | 0.904499 | 0.963320 | 0.964917 | 0.072354 | 0.009064 | 1174 | 121 | 121 | 1146 | TESS / discovery_f2 | TESS | discovery_f2 | auc_weighted_meta | beta_cv | 0.239850 |
+| 2562 | 1267 | 1295 | 0.500000 | 0.906323 | 0.902745 | 0.908445 | 0.905586 | 0.964661 | 0.965718 | 0.072220 | 0.011488 | 1171 | 124 | 116 | 1151 | TESS / validation_precision_guard | TESS | validation_precision_guard | lightgbm_meta | platt_cv | 0.237633 |

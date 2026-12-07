@@ -1,0 +1,15 @@
+{
+  "radius_arcsec": 3.0,
+  "n_archive_hosts": 17181,
+  "n_mission_native_hosts_labeled": 9736,
+  "n_physical_groups_labeled": 9537,
+  "n_merged_groups": 198,
+  "n_labeled_rows": 10976,
+  "n_labeled_rows_in_merged_groups": 493,
+  "n_coord_edges": 259,
+  "n_tic_edges": 155,
+  "n_gaia_edges": 0,
+  "n_cross_mission_native_pair_slots_in_merged_groups": 200,
+  "delta_groups": 199,
+  "output_csv": "processed_data/physical_host_groups.csv"
+}

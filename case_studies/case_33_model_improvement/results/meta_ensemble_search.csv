@@ -1,0 +1,6 @@
+variant,roc_auc_mean,roc_auc_std,r99_mean,r99_std
+rank-mean of 3 winners,0.99425,7e-05,0.8354,0.0088
+logit-mean of 3 winners,0.99426,9e-05,0.8348,0.0059
+mean of 3 winners,0.99422,6e-05,0.8341,0.0083
+row subsampling (part-2 best),0.99408,4e-05,0.8338,0.0077
+aggressive subsampling,0.99415,2e-05,0.8282,0.0025

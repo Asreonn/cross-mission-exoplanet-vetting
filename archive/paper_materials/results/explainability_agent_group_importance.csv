@@ -1,0 +1,12 @@
+feature_group,importance_mean,top_feature,feature_count,surrogate_r2
+A7 signal quality,0.1502814146628414,agent_7_signal_quality_oof_probability,1,0.9689280062033389
+A8 false-positive,0.0789011401006728,agent_8_false_positive_oof_gated_evidence,8,0.9689280062033389
+A2 photometry/fusion,0.0569742745985019,agent_2_9_photometry_transit_oof_joint_evidence,6,0.9689280062033389
+engineered physics,0.0278414894228887,fp_clean_known_fraction,6,0.9689280062033389
+A3 host star,0.0230974213537149,agent_3_host_star_oof_probability,1,0.9689280062033389
+A4 plausibility,0.0210904059608804,agent_4_planet_plausibility_oof_probability,1,0.9689280062033389
+A1 periodicity,0.0181285378204824,agent_1_orbital_periodicity_oof_probability,3,0.9689280062033389
+A6 multi-system,0.0060882056117885,agent_6_multi_system_oof_centered_evidence,7,0.9689280062033389
+A9 transit diagnostic,0.0058020024958373,agent_9_lc_duration_phase,5,0.9689280062033389
+A5 contamination,0.004763087286553,agent_5_contamination_oof_probability,1,0.9689280062033389
+system context,0.000486773556496,sys_is_multi,6,0.9689280062033389

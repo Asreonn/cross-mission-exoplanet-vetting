@@ -1,0 +1,3 @@
+experiment,strategy,threshold,n_samples,global_bins,local_bins,epochs_ran,train_eval_seconds,accuracy,precision,recall,f1,roc_auc,avg_precision,tn,fp,fn,tp
+synthetic_multiview_transit_diagnostic_cnn,default_0_5,0.5,6000,201,61,80,49.312,1.0,1.0,1.0,1.0,1.0,1.0,600,0,0,600
+synthetic_multiview_transit_diagnostic_cnn,best_f1_validation,0.9999988079071045,6000,201,61,80,49.316,1.0,1.0,1.0,1.0,1.0,1.0,600,0,0,600

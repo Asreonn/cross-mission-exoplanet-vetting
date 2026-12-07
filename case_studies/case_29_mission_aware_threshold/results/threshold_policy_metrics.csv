@@ -1,0 +1,9 @@
+scope,policy,n,threshold_mean,precision,recall,f1
+ALL,global,10976,0.53,0.905,0.9255,0.9152
+ALL,mission_aware,10976,0.5256,0.8997,0.9321,0.9156
+Kepler,global,7585,0.5302,0.9167,0.9337,0.9251
+Kepler,mission_aware,7585,0.5688,0.9219,0.929,0.9254
+K2,global,829,0.5284,0.9845,0.9896,0.9871
+K2,mission_aware,829,0.4261,0.9812,0.9931,0.9871
+TESS,global,2562,0.5299,0.8451,0.8785,0.8615
+TESS,mission_aware,2562,0.4299,0.8219,0.9108,0.8641
