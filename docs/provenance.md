@@ -37,8 +37,8 @@ at the printed rounding.
 | Paper item | Source file | Written by |
 |---|---|---|
 | Table 1, sample counts | `manuscript/numbers.json` (`sample`); per-mission host IDs counted from the run's `meta_model_oof_predictions.csv` | `manuscript/build_numbers.py`, `data_prep/build_dataset.py` |
-| 9,537 physical host groups, 198 merged components, 493 rows; TIC 155 and 3″ 259 edges, Gaia 0 edges | `experiments/reports/physical_host_groups_summary.json`, `processed_data/physical_host_groups.csv` | `experiments/build_physical_host_groups.py` |
-| §3.1 medians (period 8.07 / 6.00 / 3.65 d; radius TESS 9.53, Kepler 2.62 R⊕) | `processed_data/phase2_enriched.csv` (the table the models read) | `data_prep/build_dataset.py` |
+| 9,537 physical host groups, 198 merged components (493 rows in merged groups before the 10 non-transit K2 planets are excluded; 489 in the evaluated sample); TIC 155 and 3″ 259 edges, Gaia 0 edges | `experiments/reports/physical_host_groups_summary.json`, `processed_data/physical_host_groups.csv` | `experiments/build_physical_host_groups.py` |
+| §3.1 medians (period 8.07 / 5.82 / 3.65 d; radius TESS 9.53, Kepler 2.62 R⊕) | `processed_data/phase2_enriched.csv` (the table the models read), evaluated transit candidates | `data_prep/build_dataset.py` |
 | Table 2, feature layers | `manuscript/numbers.json` (`features`) | `manuscript/build_numbers.py` |
 | Tables 3–6 | method description | `pipeline_2/scripts/config.py`, `experiments/physical_host_full.py`, `experiments/harness/harness.py` |
 | Table 7, rank blend and host-blocked CIs | `runs/2026-12-07_catalog_v4_physical_host/results/summary.json` → `numbers.json` (`mean_vector.rank_blend_v3`) | `experiments/physical_host_full.py --stage fit/report` |
