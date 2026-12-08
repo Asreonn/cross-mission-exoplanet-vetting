@@ -3,6 +3,9 @@ message: "If you use this code or these results, please cite the paper."
 title: "Cross-mission exoplanet candidate vetting from catalog data"
 type: software
 license: MIT
+doi: "10.5281/zenodo.24959044"
+version: "1.0.0"
+date-released: "2026-12-08"
 repository-code: "https://github.com/Asreonn/cross-mission-exoplanet-vetting"
 authors:
   - family-names: "Yılmaz"

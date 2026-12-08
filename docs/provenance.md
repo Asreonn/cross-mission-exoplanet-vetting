@@ -13,7 +13,7 @@ The manuscript reports one evaluation: the **physical-host nested evaluation**
   transit candidates of the catalog (`phase1_all_candidates.csv`, adjudicated or not), so they
   do not depend on any disposition.
 - Agents: the eight configured fixed-weight ensembles (Table 4) are rebuilt inside every outer
-  training partition — inner `GroupKFold(5)` OOF on outer-train hosts supplies the
+  training partition: inner `GroupKFold(5)` OOF on outer-train hosts supplies the
   meta-training features; each agent is then refit on all outer-train hosts and scores the
   outer-test fold once.
 - Branch B hard-FN weights: inner `GroupKFold(3)` on outer-train physical hosts, with an inner

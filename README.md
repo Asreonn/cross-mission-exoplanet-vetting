@@ -1,5 +1,7 @@
 # Cross-mission exoplanet candidate vetting from catalog data
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24959044.svg)](https://doi.org/10.5281/zenodo.24959044)
+
 Code, data snapshots and results for the manuscript
 
 > Yılmaz, A. G., Kumral, C. D., Aksoy, B., Ersoy, M. *A Cross-Mission Assessment of Catalog-Level
@@ -122,4 +124,5 @@ are NASA data and are redistributed unchanged.
 
 ## Citation
 
-See `CITATION.cff`. Please cite the paper and the NASA Exoplanet Archive tables above.
+See `CITATION.cff`. Please cite the paper, this archive (doi:10.5281/zenodo.24959044) and the NASA
+Exoplanet Archive tables above.

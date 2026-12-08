@@ -1,4 +1,4 @@
-# 2026-12-07_catalog_v4_physical_host — availability and agent-layer controls
+# 2026-12-07_catalog_v4_physical_host: availability and agent-layer controls
 
 Locked recipe on the same outer folds, seeds and nested agent features. Eight-seed mean-vector metrics; paired differences are variant minus reference.
 

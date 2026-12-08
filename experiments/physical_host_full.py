@@ -624,7 +624,7 @@ def stage_controls_report(data: dict, cache_dir: Path) -> dict:
     OUT_DIR.mkdir(parents=True, exist_ok=True)
     (OUT_DIR / "controls_summary.json").write_text(json.dumps(summary, indent=2, default=float)
                                                    + "\n", encoding="utf-8")
-    lines = [f"# {RUN_NAME} — availability and agent-layer controls", "",
+    lines = [f"# {RUN_NAME}: availability and agent-layer controls", "",
              "Locked recipe on the same outer folds, seeds and nested agent features. "
              "Eight-seed mean-vector metrics; paired differences are variant minus reference.",
              "", "| variant | ROC-AUC | PR-AUC | R@P0.98 | R@P0.99 | Kepler R@P0.99 | "
